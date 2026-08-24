@@ -1,0 +1,1043 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ConLicitação · SEO, GEO e dados estruturados · Agosto 2026</title>
+<meta name="description" content="Relatório de busca orgânica, presença em respostas generativas e arquitetura de dados estruturados do conlicitacao.com.br. Período de 22/05/2026 a 21/08/2026.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tinta:#10233A; --tinta-2:#26506E; --papel:#F3F6F2; --papel-2:#FFFFFF; --papel-3:#E9EFEA;
+  --verde:#0E8F63; --verde-2:#3AAE86; --verde-luz:#DCEFE6; --ambar:#B4670F; --ambar-luz:#FBEEDC;
+  --cinza:#5C6E7B; --linha:#D3DED7; --linha-2:#BCCCC2;
+  --fd:'Newsreader',Georgia,serif; --fb:'IBM Plex Sans',system-ui,sans-serif; --fm:'IBM Plex Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--fb);font-size:16.5px;line-height:1.62;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+p{margin:0 0 1.05em}
+a{color:var(--verde);text-decoration:none;border-bottom:1px solid rgba(14,143,99,.3)}
+a:hover{border-bottom-color:var(--verde)}
+:focus-visible{outline:2px solid var(--verde);outline-offset:3px}
+
+/* ---- masthead estilo edital ---- */
+.mast{background:var(--tinta);color:#EAF1EC;padding:30px 0 44px;border-bottom:5px solid var(--verde)}
+.selo{font-family:var(--fm);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--verde-2);
+  display:flex;flex-wrap:wrap;gap:8px 20px;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.16)}
+.selo b{color:#EAF1EC;font-weight:500}
+.tese{font-family:var(--fd);font-weight:500;font-size:clamp(38px,6.6vw,68px);line-height:1.02;letter-spacing:-.022em;margin:34px 0 0}
+.tese em{font-style:italic;color:var(--verde-2)}
+.sub{max-width:66ch;color:#B8C9C0;font-size:17px;margin-top:18px}
+.preamb{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.14);margin-top:34px}
+.preamb div{background:var(--tinta);padding:14px 16px}
+.preamb dt{font-family:var(--fm);font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--verde-2);margin:0 0 5px}
+.preamb dd{margin:0;font-size:14.5px;color:#DCE7DF;line-height:1.45}
+
+/* ---- numeros ---- */
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:1px;background:var(--linha);
+  border:1px solid var(--linha);margin:0}
+.nums>div{background:var(--papel-2);padding:18px 18px 16px}
+.nums .v{font-family:var(--fm);font-size:clamp(25px,3.2vw,33px);font-weight:600;letter-spacing:-.03em;line-height:1;color:var(--tinta)}
+.nums .v.up{color:var(--verde)}
+.nums .k{font-size:12.5px;color:var(--cinza);margin-top:9px;line-height:1.38}
+.nums .k b{color:var(--tinta);font-weight:600}
+
+/* ---- secoes ---- */
+section{padding:64px 0 8px;border-top:1px solid var(--linha)}
+section:first-of-type{border-top:0}
+.eyebrow{font-family:var(--fm);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--verde);
+  display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.eyebrow::after{content:"";flex:1;height:1px;background:var(--linha-2)}
+h2{font-family:var(--fd);font-weight:500;font-size:clamp(29px,4.2vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 20px;max-width:22ch}
+h3{font-family:var(--fd);font-weight:600;font-size:clamp(21px,2.6vw,26px);line-height:1.2;letter-spacing:-.012em;margin:44px 0 14px}
+h4{font-family:var(--fb);font-weight:600;font-size:16px;letter-spacing:.01em;margin:30px 0 10px}
+.lead{font-size:18.5px;line-height:1.58;max-width:70ch;color:#22384C}
+.corpo{max-width:74ch}
+
+/* ---- tabela ---- */
+.tw{overflow-x:auto;margin:24px 0 8px;border:1px solid var(--linha);background:var(--papel-2)}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
+th{background:var(--papel-3);text-align:left;padding:11px 13px;font-size:11px;font-family:var(--fm);
+  letter-spacing:.1em;text-transform:uppercase;color:var(--tinta-2);border-bottom:1px solid var(--linha-2);white-space:nowrap;font-weight:500}
+td{padding:10px 13px;border-bottom:1px solid var(--linha);vertical-align:top}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover td{background:#F8FBF9}
+td.n,th.n{text-align:right;font-family:var(--fm);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.u{font-family:var(--fm);font-size:12.5px;color:var(--tinta-2);word-break:break-all}
+tr.tot td{background:var(--papel-3);font-weight:600;border-top:1px solid var(--linha-2)}
+tr.grp td{background:var(--tinta);color:#DCE7DF;font-family:var(--fm);font-size:11px;letter-spacing:.13em;text-transform:uppercase}
+.cap{font-size:13px;color:var(--cinza);margin:10px 0 0;max-width:80ch;line-height:1.5}
+
+/* ---- caixas ---- */
+.box{border:1px solid var(--linha-2);background:var(--papel-2);padding:22px 24px;margin:28px 0;border-left:4px solid var(--verde)}
+.box.a{border-left-color:var(--ambar);background:var(--ambar-luz);border-color:#E7CFA9}
+.box.d{border-left-color:var(--tinta);background:var(--tinta);color:#DCE7DF;border-color:var(--tinta)}
+.box.d h4{color:#fff}
+.box.d strong{color:var(--verde-2)}
+.box h4{margin:0 0 10px;font-family:var(--fm);font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--verde)}
+.box.a h4{color:var(--ambar)}
+.box p:last-child{margin-bottom:0}
+
+/* ---- lista numerada de achados ---- */
+ol.ach{list-style:none;counter-reset:a;padding:0;margin:26px 0}
+ol.ach li{counter-increment:a;position:relative;padding:0 0 22px 62px;margin-bottom:22px;border-bottom:1px solid var(--linha)}
+ol.ach li:last-child{border-bottom:0;margin-bottom:0}
+ol.ach li::before{content:counter(a,decimal-leading-zero);position:absolute;left:0;top:1px;font-family:var(--fm);
+  font-size:13px;font-weight:600;color:var(--verde);background:var(--verde-luz);width:40px;height:29px;
+  display:flex;align-items:center;justify-content:center;letter-spacing:.04em}
+ol.ach b{font-weight:600}
+
+/* ---- sumario ---- */
+nav.idx{background:var(--papel-2);border:1px solid var(--linha);padding:22px 24px;margin:0 0 6px}
+nav.idx h4{margin:0 0 14px;font-family:var(--fm);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--cinza)}
+nav.idx ol{list-style:none;padding:0;margin:0;columns:2;column-gap:36px;font-size:14.5px}
+nav.idx li{margin-bottom:8px;break-inside:avoid;display:flex;gap:11px}
+nav.idx a{border:0;color:var(--tinta)}
+nav.idx a:hover{color:var(--verde)}
+nav.idx span{font-family:var(--fm);font-size:11.5px;color:var(--verde);padding-top:3px;min-width:20px}
+
+/* ---- severidade ---- */
+.sev{font-family:var(--fm);font-size:11px;font-weight:600;padding:3px 7px;letter-spacing:.05em;display:inline-block;white-space:nowrap}
+.s0{background:#FBE3E0;color:#9A2B1E}.s1{background:var(--ambar-luz);color:var(--ambar)}
+.s2{background:var(--verde-luz);color:#0A6B4A}.s3{background:var(--papel-3);color:var(--cinza)}
+.ok{background:var(--verde);color:#fff}
+
+/* ---- graficos ---- */
+.chart{width:100%;height:auto;display:block;margin:24px 0 0;background:var(--papel-2);border:1px solid var(--linha);padding:6px 4px}
+.gl{stroke:var(--linha);stroke-width:1}
+.li{fill:none;stroke:var(--verde);stroke-width:2}
+.lc{fill:none;stroke:var(--tinta);stroke-width:2.2}
+.ln{fill:none;stroke:var(--ambar);stroke-width:2}
+.lx{fill:none;stroke:var(--verde);stroke-width:2.2}
+.ax{font-family:var(--fm);font-size:10.5px;fill:var(--cinza)}
+.ar{text-anchor:end}.am{text-anchor:middle}
+.bl{font-family:var(--fm);font-size:12.5px;font-weight:600;fill:var(--tinta);text-anchor:middle}
+.sg text{font-family:var(--fm);font-size:14px;font-weight:600;fill:var(--tinta);dominant-baseline:middle}
+.sgl text{font-family:var(--fb);font-size:13.5px;fill:var(--cinza);dominant-baseline:middle}
+.sg{font-family:var(--fm);font-size:14px;font-weight:600;fill:var(--tinta)}
+.sgl{font-family:var(--fb);font-size:12.5px;fill:var(--cinza)}
+.leg{display:flex;gap:22px;flex-wrap:wrap;font-size:12.5px;color:var(--cinza);margin-top:12px;font-family:var(--fm)}
+.leg i{display:inline-block;width:22px;height:3px;vertical-align:middle;margin-right:7px}
+
+/* ---- codigo ---- */
+pre{background:var(--tinta);color:#CFE3D6;padding:20px 22px;overflow-x:auto;font-family:var(--fm);
+  font-size:12.5px;line-height:1.6;margin:20px 0;border-left:4px solid var(--verde)}
+code{font-family:var(--fm);font-size:.9em;background:var(--papel-3);padding:1px 5px;color:var(--tinta-2)}
+pre code{background:none;padding:0;color:inherit;font-size:inherit}
+
+/* ---- rodape ---- */
+footer{background:var(--tinta);color:#9FB5A8;padding:44px 0;margin-top:70px;font-size:13.5px}
+footer strong{color:#EAF1EC}
+footer .wrap>div{max-width:76ch}
+
+@media(max-width:720px){
+  body{font-size:16px}
+  nav.idx ol{columns:1}
+  section{padding:46px 0 6px}
+  .preamb{grid-template-columns:1fr 1fr}
+  ol.ach li{padding-left:0;padding-top:38px}
+  ol.ach li::before{top:0}
+}
+@media(prefers-reduced-motion:no-preference){
+  .lc,.li,.ln,.lx{stroke-dasharray:4000;stroke-dashoffset:4000;animation:dr 2.2s ease-out forwards}
+  @keyframes dr{to{stroke-dashoffset:0}}
+}
+@media print{.chart,pre{break-inside:avoid}section{break-inside:auto}}
+</style></head><body><header class="mast"><div class="wrap">
+<div class="selo">
+  <span>Relatório <b>SEO · GEO · Dados estruturados</b></span>
+  <span>Objeto <b>conlicitacao.com.br</b></span>
+  <span>Período <b>22/05/2026 a 21/08/2026</b></span>
+  <span>Emissão <b>24/08/2026</b></span>
+</div>
+<h1 class="tese">A vitrine cresceu.<br>O clique <em>mudou de lugar</em>.</h1>
+<p class="sub">Leitura de noventa dias de busca orgânica, do estado do índice, da presença do ConLicitação dentro das respostas geradas por inteligência artificial e da arquitetura de dados estruturados que sustenta a identidade da marca para máquina.</p>
+<dl class="preamb">
+  <div><dt>Fontes de dado</dt><dd>Search Console (desempenho e indexação), Semrush Position Tracking, HTML servido em produção</dd></div>
+  <div><dt>Base monitorada</dt><dd>332 termos · 1.361.360 buscas/mês somadas</dd></div>
+  <div><dt>Universo de páginas</dt><dd>8.287 endereços conhecidos pelo Google</dd></div>
+  <div><dt>Camada verificada</dt><dd>Home, arquivo do blog e página de artigo, com JSON-LD lido no código servido</dd></div>
+</dl>
+</div></header><div class="wrap"><div class="nums" style="margin-top:-1px">
+<div><div class="v">91.372</div><div class="k">cliques em 90 dias<br><b>5.851.751</b> impressões</div></div>
+<div><div class="v up">+24%</div><div class="k">cliques por dia<br>últimas 4 semanas contra as 4 primeiras</div></div>
+<div><div class="v up">−60%</div><div class="k">páginas fora do índice<br>de <b>18.334</b> para <b>7.349</b></div></div>
+<div><div class="v up">111</div><div class="k">termos com citação no AI&nbsp;Overview<br><b>33%</b> da base monitorada</div></div>
+<div><div class="v">5,88</div><div class="k">posição média ponderada<br>CTR de <b>1,56%</b></div></div>
+</div></div><div class="wrap"><nav class="idx" aria-label="Sumário"><h4>Neste documento</h4><ol><li><span>01</span><a href="#s1">Sumário executivo</a></li><li><span>02</span><a href="#s2">Como a busca se comportou</a></li><li><span>03</span><a href="#s2b">Analytics e comportamento</a></li><li><span>04</span><a href="#s3">Saúde do índice</a></li><li><span>05</span><a href="#s4">A maior oportunidade do trimestre</a></li><li><span>06</span><a href="#s5">Ranqueamento nos 332 termos</a></li><li><span>07</span><a href="#s7b">Projeto licitacaopublica.com.br</a></li><li><span>08</span><a href="#s6">Presença em resposta generativa</a></li><li><span>09</span><a href="#s6b">Painel de visibilidade em IA</a></li><li><span>10</span><a href="#s6c">Infraestrutura de acesso para IA</a></li><li><span>11</span><a href="#s7">A fronteira do próximo ciclo</a></li><li><span>12</span><a href="#s7c">Calendário editorial</a></li><li><span>13</span><a href="#s8">Dados estruturados · inventário</a></li><li><span>14</span><a href="#s9">Dados estruturados · entregas</a></li><li><span>15</span><a href="#s9b">Autoridade e perfil de links</a></li><li><span>16</span><a href="#s10">Frentes técnicas por severidade</a></li><li><span>17</span><a href="#s11">Setembro e os 90 dias</a></li><li><span>A1</span><a href="#a1">Planilha · fila de título e descrição</a></li><li><span>A2</span><a href="#a2">Planilha · citações em AI Overview</a></li><li><span>A3</span><a href="#a3">Planilha · alto volume fora do top 10</a></li><li><span>A4</span><a href="#a4">Planilha · fora do top 100</a></li></ol></nav></div><section id="s1"><div class="wrap"><div class="eyebrow">01 · Sumário executivo</div>
+<h2>O trimestre entregou crescimento e limpeza de índice ao mesmo tempo</h2>
+<p class="lead">Duas coisas raramente andam juntas. Crescer em clique costuma vir depois de meses de estabilidade, e reduzir inventário costuma custar tráfego no caminho. Aqui os dois movimentos aconteceram dentro da mesma janela de noventa dias, e a leitura abaixo separa o que já virou resultado do que ainda está parado esperando execução.</p>
+
+<ol class="ach">
+<li><b>Os cliques por dia subiram 24%.</b> As quatro primeiras semanas do período entregaram 893 cliques por dia. As quatro últimas entregaram 1.112. O CTR acompanhou, de 1,44% para 1,77%, com volume de impressão praticamente estável. Isso significa ganho de eficiência, sem depender de mais vitrine.</li>
+
+<li><b>O índice ficou 10.985 endereços mais limpo.</b> As páginas fora do índice caíram de 18.334 para 7.349, queda de 60%, enquanto as indexadas subiram de 805 para 938. O movimento mais forte aconteceu em 12 de junho, quando 10.758 endereços deixaram a fila de recusa de uma vez. Um site de 938 páginas indexadas com 7.349 conhecidas tem hoje uma relação muito mais saudável entre o que expõe e o que o Google aceita.</li>
+
+<li><b>O ConLicitação é citado no AI Overview em 111 dos 332 termos monitorados.</b> São 33% da base, e em 106 deles a citação aparece na primeira posição do bloco. Esse é o ativo mais valioso e menos visível do projeto. Nenhum relatório convencional de posição mostra isso, e ele explica boa parte do comportamento de CTR discutido adiante.</li>
+
+<li><b>O CTR de 1,56% tem causa estrutural identificada, com correção parcial disponível.</b> Metade das impressões vem de dois grupos que jamais convertem na taxa média de um blog. Páginas sobre portais de terceiros (PNCP, SICAF, BLL, Sintegra) somam 1.366.359 impressões com CTR de 0,19%, porque quem digita esses termos quer o portal oficial. Endereços institucionais servidos como sitelink de marca somam outras 514.721 impressões com CTR de 0,15%. Descontando os dois grupos, sobra a oportunidade real.</li>
+
+<li><b>Trinta páginas concentram 2.118.429 impressões com CTR de 1,02%.</b> Todas elas ranqueiam entre a terceira e a oitava posição, com intenção informacional legítima e conteúdo já publicado. Levar essas trinta páginas a 3% de taxa acrescentaria cerca de 41.871 cliques por trimestre. É reescrita de título e descrição, trabalho interno, sem consumir orçamento de artigo novo.</li>
+
+<li><b>Os dados estruturados têm a frente de maior retorno por hora disponível hoje.</b> A identidade da organização aparece em três nós distintos, com três identificadores diferentes, e o nó de artigo sai do plugin com todas as propriedades vazias. Consolidar isso amarra a marca como entidade única para o Google e para os motores generativos, exatamente onde o ConLicitação já vem sendo citado.</li>
+</ol>
+
+<div class="box d"><h4>A decisão do trimestre</h4>
+<p>Havendo fôlego para uma frente só em setembro, ela é <strong>a consolidação da camada de dados estruturados somada à reescrita de título e descrição das trinta páginas de maior impressão</strong>. As duas cabem dentro da operação atual, dispensam desenvolvimento pesado e reagem em quatro a seis semanas.</p>
+<p>A razão de estarem juntas é uma só. O ConLicitação já conquistou presença dentro das respostas geradas por IA em um terço da base monitorada. Consolidar a entidade e limpar a marcação protege esse ativo, enquanto a reescrita de título captura o clique que hoje escapa nas páginas onde o site já ocupa a primeira página do Google.</p></div>
+</div></section><section id="s2"><div class="wrap"><div class="eyebrow">02 · Comportamento na busca</div>
+<h2>Noventa dias em que a eficiência subiu sem custar vitrine</h2>
+<p class="lead">O gráfico abaixo cruza impressões diárias com cliques diários. As duas linhas usam escalas próprias, e o ponto de leitura está no formato delas. A linha de impressão ficou estável, enquanto a de clique inclinou para cima a partir de julho.</p>
+<svg viewBox="0 0 1000 320" class="chart" role="img" aria-label="Cliques e impressões diárias">
+<defs><linearGradient id="gi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E8F63" stop-opacity=".18"/><stop offset="1" stop-color="#0E8F63" stop-opacity="0"/></linearGradient></defs>
+<line x1="64" y1="46.0" x2="942" y2="46.0" class="gl"/><text x="55" y="50.0" class="ax ar">116k</text><text x="951" y="50.0" class="ax">2248</text><line x1="64" y1="106.0" x2="942" y2="106.0" class="gl"/><text x="55" y="110.0" class="ax ar">87k</text><text x="951" y="110.0" class="ax">1686</text><line x1="64" y1="166.0" x2="942" y2="166.0" class="gl"/><text x="55" y="170.0" class="ax ar">58k</text><text x="951" y="170.0" class="ax">1124</text><line x1="64" y1="226.0" x2="942" y2="226.0" class="gl"/><text x="55" y="230.0" class="ax ar">29k</text><text x="951" y="230.0" class="ax">562</text><line x1="64" y1="286.0" x2="942" y2="286.0" class="gl"/><text x="55" y="290.0" class="ax ar">0k</text><text x="951" y="290.0" class="ax">0</text><path d="M64.0,130.4 L73.6,236.0 L83.3,237.6 L92.9,90.9 L102.6,71.7 L112.2,80.9 L121.9,103.7 L131.5,137.4 L141.2,240.9 L150.8,240.5 L160.5,119.1 L170.1,112.1 L179.8,133.7 L189.4,229.5 L199.1,203.1 L208.7,241.0 L218.4,236.3 L228.0,110.0 L237.7,98.7 L247.3,119.3 L257.0,127.9 L266.6,154.3 L276.3,248.9 L285.9,244.9 L295.6,133.1 L305.2,122.4 L314.9,110.6 L324.5,115.0 L334.2,143.1 L343.8,242.4 L353.5,241.7 L363.1,110.8 L372.7,111.7 L382.4,142.1 L392.0,100.1 L401.7,130.8 L411.3,240.9 L421.0,239.1 L430.6,175.5 L440.3,101.0 L449.9,98.7 L459.6,102.5 L469.2,130.8 L478.9,242.9 L488.5,250.1 L498.2,103.5 L507.8,97.5 L517.5,94.6 L527.1,128.2 L536.8,143.8 L546.4,243.2 L556.1,240.3 L565.7,94.2 L575.4,92.2 L585.0,103.1 L594.7,103.9 L604.3,128.1 L614.0,245.2 L623.6,248.1 L633.3,113.2 L642.9,102.7 L652.5,109.1 L662.2,113.9 L671.8,146.5 L681.5,242.3 L691.1,248.4 L700.8,124.3 L710.4,110.3 L720.1,115.4 L729.7,133.0 L739.4,145.5 L749.0,238.7 L758.7,246.1 L768.3,122.9 L778.0,105.8 L787.6,117.0 L797.3,129.6 L806.9,155.9 L816.6,245.4 L826.2,249.1 L835.9,123.7 L845.5,112.2 L855.2,117.6 L864.8,117.4 L874.5,142.0 L884.1,243.5 L893.8,241.5 L903.4,107.3 L913.1,91.4 L922.7,104.3 L932.4,107.9 L942.0,141.2 L942.0,286.0 L64.0,286.0 Z" fill="url(#gi)"/><path d="M64.0,130.4 L73.6,236.0 L83.3,237.6 L92.9,90.9 L102.6,71.7 L112.2,80.9 L121.9,103.7 L131.5,137.4 L141.2,240.9 L150.8,240.5 L160.5,119.1 L170.1,112.1 L179.8,133.7 L189.4,229.5 L199.1,203.1 L208.7,241.0 L218.4,236.3 L228.0,110.0 L237.7,98.7 L247.3,119.3 L257.0,127.9 L266.6,154.3 L276.3,248.9 L285.9,244.9 L295.6,133.1 L305.2,122.4 L314.9,110.6 L324.5,115.0 L334.2,143.1 L343.8,242.4 L353.5,241.7 L363.1,110.8 L372.7,111.7 L382.4,142.1 L392.0,100.1 L401.7,130.8 L411.3,240.9 L421.0,239.1 L430.6,175.5 L440.3,101.0 L449.9,98.7 L459.6,102.5 L469.2,130.8 L478.9,242.9 L488.5,250.1 L498.2,103.5 L507.8,97.5 L517.5,94.6 L527.1,128.2 L536.8,143.8 L546.4,243.2 L556.1,240.3 L565.7,94.2 L575.4,92.2 L585.0,103.1 L594.7,103.9 L604.3,128.1 L614.0,245.2 L623.6,248.1 L633.3,113.2 L642.9,102.7 L652.5,109.1 L662.2,113.9 L671.8,146.5 L681.5,242.3 L691.1,248.4 L700.8,124.3 L710.4,110.3 L720.1,115.4 L729.7,133.0 L739.4,145.5 L749.0,238.7 L758.7,246.1 L768.3,122.9 L778.0,105.8 L787.6,117.0 L797.3,129.6 L806.9,155.9 L816.6,245.4 L826.2,249.1 L835.9,123.7 L845.5,112.2 L855.2,117.6 L864.8,117.4 L874.5,142.0 L884.1,243.5 L893.8,241.5 L903.4,107.3 L913.1,91.4 L922.7,104.3 L932.4,107.9 L942.0,141.2" class="li"/><path d="M64.0,143.7 L73.6,250.5 L83.3,252.5 L92.9,132.0 L102.6,120.2 L112.2,138.4 L121.9,141.4 L131.5,171.2 L141.2,258.8 L150.8,250.8 L160.5,135.6 L170.1,149.8 L179.8,171.0 L189.4,254.0 L199.1,231.0 L208.7,267.5 L218.4,262.2 L228.0,159.0 L237.7,144.9 L247.3,159.0 L257.0,168.2 L266.6,193.8 L276.3,271.3 L285.9,260.9 L295.6,166.7 L305.2,156.7 L314.9,160.0 L324.5,167.4 L334.2,189.0 L343.8,262.2 L353.5,264.9 L363.1,156.7 L372.7,165.2 L382.4,179.7 L392.0,155.0 L401.7,178.5 L411.3,262.7 L421.0,261.1 L430.6,204.3 L440.3,141.9 L449.9,140.3 L459.6,144.0 L469.2,157.7 L478.9,262.0 L488.5,269.1 L498.2,127.7 L507.8,134.5 L517.5,125.5 L527.1,157.2 L536.8,174.3 L546.4,265.5 L556.1,262.7 L565.7,124.8 L575.4,135.9 L585.0,137.3 L594.7,142.6 L604.3,160.9 L614.0,261.8 L623.6,263.3 L633.3,142.4 L642.9,119.9 L652.5,120.5 L662.2,129.0 L671.8,157.5 L681.5,264.1 L691.1,262.1 L700.8,132.5 L710.4,122.5 L720.1,130.9 L729.7,71.7 L739.4,139.4 L749.0,262.7 L758.7,257.6 L768.3,134.4 L778.0,131.5 L787.6,129.8 L797.3,137.8 L806.9,155.9 L816.6,263.4 L826.2,264.1 L835.9,128.3 L845.5,114.1 L855.2,124.0 L864.8,121.0 L874.5,152.9 L884.1,259.9 L893.8,265.4 L903.4,130.9 L913.1,122.7 L922.7,119.9 L932.4,132.5 L942.0,152.9" class="lc"/><text x="160.5" y="308" class="ax am">01/06</text><text x="295.6" y="308" class="ax am">15/06</text><text x="449.9" y="308" class="ax am">01/07</text><text x="585.0" y="308" class="ax am">15/07</text><text x="749.0" y="308" class="ax am">01/08</text><text x="884.1" y="308" class="ax am">15/08</text></svg>
+<div class="leg"><span><i style="background:#0E8F63"></i>impressões · eixo esquerdo</span><span><i style="background:#10233A"></i>cliques · eixo direito</span></div>
+<p class="cap">Cliques e impressões diárias, 22/05/2026 a 21/08/2026. A serrilha semanal é o padrão esperado de um público que pesquisa licitação em dia útil.</p>
+
+<div class="tw"><table><thead><tr><th class="">Mês</th><th class="n">Cliques/dia</th><th class="n">Impressões/dia</th><th class="n">CTR</th><th class="n">Posição média</th></tr></thead><tbody><tr><td class="">Maio (22 a 31)</td><td class="n">938</td><td class="n">62.667</td><td class="n">1,50%</td><td class="n">6,21</td></tr><tr><td class="">Junho</td><td class="n">837</td><td class="n">60.570</td><td class="n">1,38%</td><td class="n">5,92</td></tr><tr><td class="">Julho</td><td class="n">1.096</td><td class="n">66.916</td><td class="n">1,64%</td><td class="n">5,76</td></tr><tr><td class="">Agosto (1 a 21)</td><td class="n">1.091</td><td class="n">63.504</td><td class="n">1,72%</td><td class="n">5,88</td></tr></tbody></table></div>
+
+<div class="box"><h4>Leitura</h4>
+<p>Julho marcou a virada. O mês fechou com 1.096 cliques por dia contra 837 em junho, ganho de 31% com apenas 10% de aumento em impressão. Agosto sustentou o patamar e melhorou o CTR de novo, o que descarta a hipótese de pico isolado.</p>
+<p>A posição média fechou o período em 5,88, praticamente onde começou. Isso reforça a natureza do ganho. O site passou a ser escolhido com mais frequência dentro da mesma faixa de posição em que já aparecia.</p></div>
+
+<h3>De onde vêm as impressões</h3>
+<p class="corpo">Antes de discutir CTR vale saber o que compõe os 5.851.751 de impressão do período. A barra abaixo separa três naturezas de aparição, cada uma com teto de conversão próprio.</p>
+<svg viewBox="0 0 1000 210" class="chart" role="img" aria-label="Composição das impressões do trimestre">
+<rect x="0" y="0" width="116.5" height="46" fill="#0E8F63"/>
+<rect x="118.5" y="0" width="231.5" height="46" fill="#B4670F"/>
+<rect x="352" y="0" width="648" height="46" fill="#26506E"/>
+<g class="sg">
+<rect x="0" y="76" width="13" height="13" fill="#0E8F63"/><text x="22" y="87">0,68 mi · 12%</text>
+<rect x="0" y="118" width="13" height="13" fill="#B4670F"/><text x="22" y="129">1,37 mi · 23%</text>
+<rect x="0" y="160" width="13" height="13" fill="#26506E"/><text x="22" y="171">3,80 mi · 65%</text>
+</g>
+<g class="sgl">
+<text x="185" y="87">Consultas de marca e links de site</text>
+<text x="185" y="129">Páginas sobre sistemas e portais de terceiros</text>
+<text x="185" y="171">Demais páginas do site</text>
+</g>
+</svg>
+<p class="cap">Composição das impressões do período por natureza da página que aparece. A leitura de CTR precisa ser feita dentro de cada faixa, jamais na média do site inteiro.</p>
+
+<h3>Dispositivo e país</h3>
+<div class="tw"><table><thead><tr><th class="">Dispositivo</th><th class="n">Cliques</th><th class="n">Impressões</th><th class="n">CTR</th><th class="n">Posição</th></tr></thead><tbody><tr><td class="">Computador</td><td class="n">73.184</td><td class="n">4.449.630</td><td class="n">1,64%</td><td class="n">5,87</td></tr><tr><td class="">Celular</td><td class="n">17.828</td><td class="n">1.381.627</td><td class="n">1,29%</td><td class="n">5,92</td></tr><tr><td class="">Tablet</td><td class="n">360</td><td class="n">20.494</td><td class="n">1,76%</td><td class="n">5,75</td></tr></tbody></table></div><p class="cap">O computador responde por 80% dos cliques e converte 27% melhor que o celular na mesma faixa de posição. Para um público que pesquisa licitação dentro do horário comercial, esse desenho é coerente com o negócio.</p>
+<div class="tw"><table><thead><tr><th class="">País</th><th class="n">Cliques</th><th class="n">Impressões</th><th class="n">CTR</th><th class="n">Posição</th></tr></thead><tbody><tr><td class="">Brasil</td><td class="n">90.724</td><td class="n">5.430.591</td><td class="n">1,67%</td><td class="n">5,81</td></tr><tr><td class="">Estados Unidos</td><td class="n">203</td><td class="n">340.081</td><td class="n">0,06%</td><td class="n">6,54</td></tr><tr><td class="">Portugal</td><td class="n">67</td><td class="n">6.784</td><td class="n">0,99%</td><td class="n">7,27</td></tr><tr><td class="">Angola</td><td class="n">37</td><td class="n">4.895</td><td class="n">0,76%</td><td class="n">5,97</td></tr></tbody></table></div><p class="cap">O Brasil concentra 99,3% dos cliques. As 340.081 impressões vindas dos Estados Unidos com CTR de 0,060% são ruído de rastreamento e infraestrutura, sem valor comercial e sem ação recomendada.</p>
+
+<h3>As doze páginas que mais trazem gente</h3>
+<div class="tw"><table><thead><tr><th class="u">Página</th><th class="n">Impressões</th><th class="n">Cliques</th><th class="n">CTR</th><th class="n">Posição</th></tr></thead><tbody><tr><td class="u">/</td><td class="n">269.018</td><td class="n">18.375</td><td class="n">6,83%</td><td class="n">3,19</td></tr><tr><td class="u">/como-tirar-certidao-de-falencia-concordata-e-recuperacao-judicial/</td><td class="n">389.108</td><td class="n">14.739</td><td class="n">3,79%</td><td class="n">4,95</td></tr><tr><td class="u">/dispensa-de-licitacao/</td><td class="n">171.785</td><td class="n">2.072</td><td class="n">1,21%</td><td class="n">5,30</td></tr><tr><td class="u">/balanco-patrimonial-para-licitacao-na-forma-da-lei/</td><td class="n">96.995</td><td class="n">1.917</td><td class="n">1,98%</td><td class="n">5,06</td></tr><tr><td class="u">/checklist-de-documentos-para-habilitacao-em-licitacao/</td><td class="n">80.491</td><td class="n">1.888</td><td class="n">2,35%</td><td class="n">4,27</td></tr><tr><td class="u">/atestado-de-capacidade-tecnica/</td><td class="n">91.939</td><td class="n">1.882</td><td class="n">2,05%</td><td class="n">4,34</td></tr><tr><td class="u">/as-fases-da-licitacao-na-nova-lei-de-licitacao/</td><td class="n">126.385</td><td class="n">1.745</td><td class="n">1,38%</td><td class="n">5,68</td></tr><tr><td class="u">/nova-lei-de-licitacoes-2026/</td><td class="n">127.767</td><td class="n">1.556</td><td class="n">1,22%</td><td class="n">5,05</td></tr><tr><td class="u">/prazo-para-apresentacao-do-balanco-patrimonial/</td><td class="n">31.294</td><td class="n">1.188</td><td class="n">3,80%</td><td class="n">3,68</td></tr><tr><td class="u">/o-que-e-pregao-e-como-ele-funciona/</td><td class="n">101.219</td><td class="n">1.035</td><td class="n">1,02%</td><td class="n">3,82</td></tr><tr><td class="u">/empenho/</td><td class="n">161.482</td><td class="n">976</td><td class="n">0,60%</td><td class="n">4,88</td></tr><tr><td class="u">/o-que-e-licitacao/</td><td class="n">207.692</td><td class="n">942</td><td class="n">0,45%</td><td class="n">6,39</td></tr></tbody></table></div><p class="cap">A home e o artigo de certidão de falência somam 36% de todos os cliques orgânicos do trimestre. O artigo de certidão sozinho entrega mais clique que qualquer outra página interna, com CTR de 3,79% na quinta posição, e serve de referência de taxa saudável para o restante do acervo.</p>
+</div><div class="box d"><h4>O que este ciclo acrescentou à leitura</h4>
+<p>Três camadas novas entram no relatório a partir desta edição. O <strong>painel de visibilidade em IA</strong> mostra 152 páginas do domínio já usadas como fonte citada por assistentes, em 1.085 perguntas monitoradas. O <strong>Analytics</strong> separa o que é uso de plataforma do que é tráfego construído por busca, e mostra a orgânica como segunda maior origem de novo usuário do domínio. E o <strong>projeto licitacaopublica.com.br</strong> entra com primeira leitura completa, saindo de zero para 10.400 páginas indexadas dentro do trimestre.</p>
+<p>A quarta novidade é uma verificação que virou achado. O <code>robots.txt</code> do domínio libera dezoito rastreadores de assistente e declara Content Signals, configuração que <strong>a maioria dos domínios brasileiros do setor ainda desconhece</strong>.</p></div>
+</section>
+<section id="s2b"><div class="wrap">
+<p class="eyebrow">03 · Analytics e comportamento</p>
+<h2>Sete minutos e meio por usuário, com três sessões engajadas cada</h2>
+<p class="lead">Os números de comportamento do Analytics, de 26 de maio a 23 de agosto, descrevem um produto usado com frequência alta e sessões longas. Esse é o contexto que muda a leitura de todo o resto do relatório, porque o site do ConLicitação atende dois públicos ao mesmo tempo: quem chega pela busca para aprender, e quem já é cliente e entra na plataforma para trabalhar.</p>
+<div class="nums">
+<div><div class="v">47.219</div><div class="k">usuários ativos<br>por semana, em média</div></div>
+<div><div class="v">11min57</div><div class="k">tempo de engajamento<br>por usuário ativo</div></div>
+<div><div class="v">3,34</div><div class="k">sessões engajadas<br>por usuário ativo</div></div>
+<div><div class="v">13,4 mi</div><div class="k">visualizações de página<br>no trimestre</div></div>
+</div>
+<p class="corpo">Três minutos e cinco segundos é o tempo médio por sessão, e ele se multiplica por mais de três sessões por usuário. Em conteúdo institucional puro, um número desses seria excepcional. Aqui ele reflete a natureza mista do domínio, e a separação abaixo mostra o tamanho de cada parte.</p>
+
+<h3>Conteúdo e plataforma dentro do mesmo domínio</h3>
+<div class="tw"><table>
+<thead><tr><th>Área</th><th class="n">Visualizações</th><th class="n">Participação</th><th>O que compõe</th></tr></thead>
+<tbody>
+<tr><td><b>Plataforma logada</b></td><td class="n">8,67 mi</td><td class="n">64,7%</td><td>Boletim, Painel, Encontrar Licitações, Boletins de Licitações, gerenciamento de documentos, contratos e histórico</td></tr>
+<tr><td><b>Site, blog e institucional</b></td><td class="n">4,72 mi</td><td class="n">35,2%</td><td>Home, artigos, páginas de plano, ferramentas em vitrine e demais rotas abertas</td></tr>
+<tr class="tot"><td>Total de visualizações</td><td class="n">13,39 mi</td><td class="n">100%</td><td>Contagem do evento <code>page_view</code></td></tr>
+</tbody></table></div>
+<div class="tw"><table>
+<thead><tr><th class="n">#</th><th>Título de página mais visto</th><th class="n">Visualizações</th></tr></thead>
+<tbody><tr><td class="n">1</td><td>Boletim - ConLicitação</td><td class="n">3.967.023</td></tr><tr><td class="n">2</td><td>Boletins de Licitações - ConLicitação</td><td class="n">1.702.608</td></tr><tr><td class="n">3</td><td>Painel - ConLicitação</td><td class="n">1.499.904</td></tr><tr><td class="n">4</td><td>Encontrar Licitações - ConLicitação</td><td class="n">1.434.878</td></tr><tr><td class="n">5</td><td>Conlicitação</td><td class="n">1.136.115</td></tr><tr><td class="n">6</td><td>Monitorar Chat - ConLicitação</td><td class="n">717.495</td></tr><tr><td class="n">7</td><td>Plataforma de Licitações - ConLicitação</td><td class="n">580.435</td></tr><tr><td class="n">8</td><td>Gerenciar Licitações - ConLicitação</td><td class="n">402.797</td></tr><tr><td class="n">9</td><td>Minha conta - ConLicitação</td><td class="n">157.432</td></tr><tr><td class="n">10</td><td>Institucional | ConLicitação</td><td class="n">152.157</td></tr><tr><td class="n">11</td><td>Detalhes da licitação nº undefined - ConLicitação</td><td class="n">84.197</td></tr><tr><td class="n">12</td><td>Encontre licitações em 1 minuto</td><td class="n">58.969</td></tr></tbody></table></div>
+<p class="cap">Período de 26 de maio a 23 de agosto de 2026. A predominância de telas de produto no topo é o comportamento esperado de plataforma com uso recorrente.</p>
+
+<div class="box"><h4>Por que essa separação precisa aparecer no relatório</h4>
+<p>Ler 13,4 milhões de visualizações como resultado de SEO seria inflar o número, porque a maior parte pertence a cliente já pagante usando a ferramenta. O tráfego que o trabalho de busca constrói está nas 4,72 milhões de visualizações da camada aberta e nas 278.638 sessões de busca orgânica da tabela seguinte.</p>
+<p>A separação também protege a leitura no sentido inverso. O engajamento altíssimo do domínio é evidência de produto usado com frequência, e essa é a informação que a diretoria precisa ter ao avaliar qualquer decisão sobre a camada de conteúdo.</p></div>
+
+<h3>De onde vêm as sessões</h3>
+<div class="tw"><table>
+<thead><tr><th>Canal</th><th class="n">Sessões</th><th class="n">Participação</th><th class="n">Novos usuários</th><th>Leitura</th></tr></thead>
+<tbody><tr><td><b>Direct</b></td><td class="n">1.361.613</td><td class="n">57,6%</td><td class="n">156.172</td><td>Cliente logado que volta pelo atalho do navegador. Comportamento típico de plataforma de uso diário.</td></tr><tr><td><b>Paid Other</b></td><td class="n">495.384</td><td class="n">21,0%</td><td class="n">25.015</td><td>Mídia paga de display e descoberta. Volume alto de sessão com custo de aquisição próprio.</td></tr><tr><td><b>Organic Search</b></td><td class="n">278.638</td><td class="n">11,8%</td><td class="n">64.973</td><td>A camada que este relatório constrói. Traz o segundo maior volume de novo usuário do domínio.</td></tr><tr><td><b>Paid Search</b></td><td class="n">108.727</td><td class="n">4,6%</td><td class="n">43.644</td><td>Busca paga, concentrada em campanha de marca e de termos de licitação.</td></tr><tr><td><b>Referral</b></td><td class="n">44.455</td><td class="n">1,9%</td><td class="n">1.483</td><td>Indicação de outros sites, com peso do próprio grupo.</td></tr><tr><td><b>Email</b></td><td class="n">27.899</td><td class="n">1,2%</td><td class="n">2.386</td><td>Base de e-mail e automação.</td></tr><tr><td><b>Paid Social</b></td><td class="n">17.532</td><td class="n">0,7%</td><td class="n">15.569</td><td>Mídia paga em rede social.</td></tr><tr class="tot"><td>Total no período</td><td class="n">2.364.330</td><td class="n">100%</td><td class="n">317.135</td><td>26 de maio a 23 de agosto de 2026</td></tr>
+</tbody></table></div>
+
+<div class="box a"><h4>O número que vale levar para a reunião de aquisição</h4>
+<p>A busca orgânica responde por 11,8% das sessões e por <b>20,5% de todos os novos usuários do domínio</b>, segundo lugar absoluto, atrás apenas do acesso direto. O canal traz 64.973 pessoas novas no trimestre.</p>
+<p>A comparação com mídia paga dá a dimensão do retorno. Somados, os canais pagos entregam 623.726 sessões e 84.491 novos usuários, com custo por clique em cada um. A camada orgânica entrega 64.973 novos usuários com custo marginal zero por visita adicional, e o acervo continua trabalhando depois que a produção do mês termina.</p></div>
+
+<h3>Frequência de uso e retenção</h3>
+<div class="tw"><table>
+<thead><tr><th>Indicador</th><th class="n">Valor</th><th>Leitura</th></tr></thead>
+<tbody>
+<tr><td>Usuários ativos por semana, média das 4 primeiras contra as 4 últimas</td><td class="n">44.295 → 46.307</td><td>Crescimento de 4,5% na base ativa ao longo do trimestre.</td></tr>
+<tr><td>Usuário diário sobre usuário mensal</td><td class="n">9,0%</td><td>Aproximadamente um em cada onze usuários do mês entra em um dia qualquer. Patamar sólido para ferramenta de trabalho consultada por rotina.</td></tr>
+<tr><td>Usuário semanal sobre usuário mensal</td><td class="n">33,7%</td><td>Um terço da base mensal aparece dentro da mesma semana. Confirma o padrão de uso recorrente.</td></tr>
+<tr><td>Tempo médio por sessão</td><td class="n">3min05</td><td>Estável nas treze semanas, com variação pequena entre o mínimo e o máximo.</td></tr>
+<tr><td>Novos usuários no trimestre</td><td class="n">317.135</td><td>Contagem do evento <code>first_visit</code>.</td></tr>
+</tbody></table></div>
+<p class="corpo">Vale um registro de leitura sobre o cruzamento entre esta seção e a seção 02. A busca orgânica entrega ao domínio um público que chega para tirar dúvida técnica, e o Analytics mostra que o domínio inteiro tem sessões de três minutos e retorno semanal. A ponte entre esses dois fatos é o que a frente de intenção transacional da seção 07 pretende encurtar: transformar quem chega pelo artigo em quem experimenta a ferramenta.</p>
+</div></section>
+<section id="s3"><div class="wrap">
+<p class="eyebrow">04 · Saúde do índice</p>
+<h2>O índice ficou 60% mais enxuto e 17% mais povoado</h2>
+<p class="lead">Duas curvas correm juntas no relatório de cobertura do Search Console entre 28 de maio e 20 de agosto, e elas contam a mesma história por dois ângulos: o Google passou a gastar menos rastreamento com endereço que jamais renderia visita e mais rastreamento com página que trabalha.</p>
+<div class="nums">
+<div><div class="v up">−60%</div><div class="k">endereços fora do índice<br><b>18.334 → 7.349</b></div></div>
+<div><div class="v up">+17%</div><div class="k">páginas indexadas<br><b>805 → 940</b></div></div>
+<div><div class="v">10.779</div><div class="k">endereços descartados<br>em <b>12 de junho</b></div></div>
+<div><div class="v">85 mil</div><div class="k">impressões por dia útil<br>estáveis o trimestre inteiro</div></div>
+</div>
+<div class="chart"><svg viewBox="0 0 1000 280" class="chart" role="img" aria-label="Páginas indexadas e fora do índice">
+<defs><linearGradient id="gn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B4670F" stop-opacity=".2"/><stop offset="1" stop-color="#B4670F" stop-opacity="0"/></linearGradient></defs>
+<line x1="64" y1="30.0" x2="942" y2="30.0" class="gl"/><text x="55" y="34.0" class="ax ar">20k</text><line x1="64" y1="84.0" x2="942" y2="84.0" class="gl"/><text x="55" y="88.0" class="ax ar">15k</text><line x1="64" y1="138.0" x2="942" y2="138.0" class="gl"/><text x="55" y="142.0" class="ax ar">10k</text><line x1="64" y1="192.0" x2="942" y2="192.0" class="gl"/><text x="55" y="196.0" class="ax ar">5k</text><line x1="64" y1="246.0" x2="942" y2="246.0" class="gl"/><text x="55" y="250.0" class="ax ar">0k</text><path d="M64.0,49.6 L74.5,51.7 L84.9,51.7 L95.4,51.7 L105.8,53.2 L116.3,53.2 L126.7,53.2 L137.2,53.2 L147.6,53.1 L158.1,53.1 L168.5,53.1 L179.0,53.4 L189.4,53.4 L199.9,53.4 L210.3,53.4 L220.8,168.6 L231.2,168.6 L241.7,168.6 L252.1,168.6 L262.6,168.6 L273.0,168.6 L283.5,168.6 L294.0,168.6 L304.4,168.6 L314.9,168.6 L325.3,168.6 L335.8,168.6 L346.2,168.6 L356.7,168.6 L367.1,168.6 L377.6,168.6 L388.0,168.6 L398.5,168.6 L408.9,172.3 L419.4,172.3 L429.8,172.3 L440.3,172.3 L450.7,172.3 L461.2,172.3 L471.6,172.3 L482.1,172.3 L492.5,172.3 L503.0,172.3 L513.5,174.9 L523.9,174.9 L534.4,174.9 L544.8,174.9 L555.3,174.9 L565.7,174.9 L576.2,174.9 L586.6,174.9 L597.1,174.9 L607.5,174.9 L618.0,174.9 L628.4,174.9 L638.9,174.9 L649.3,174.9 L659.8,164.1 L670.2,164.1 L680.7,164.1 L691.1,164.1 L701.6,164.1 L712.0,164.1 L722.5,164.1 L733.0,164.1 L743.4,164.1 L753.9,164.1 L764.3,164.1 L774.8,164.1 L785.2,163.3 L795.7,163.3 L806.1,163.9 L816.6,163.9 L827.0,163.9 L837.5,165.6 L847.9,165.6 L858.4,165.6 L868.8,165.6 L879.3,166.0 L889.7,166.0 L900.2,166.0 L910.6,167.3 L921.1,167.3 L931.5,167.3 L942.0,167.3 L942.0,246.0 L64.0,246.0 Z" fill="url(#gn)"/><path d="M64.0,49.6 L74.5,51.7 L84.9,51.7 L95.4,51.7 L105.8,53.2 L116.3,53.2 L126.7,53.2 L137.2,53.2 L147.6,53.1 L158.1,53.1 L168.5,53.1 L179.0,53.4 L189.4,53.4 L199.9,53.4 L210.3,53.4 L220.8,168.6 L231.2,168.6 L241.7,168.6 L252.1,168.6 L262.6,168.6 L273.0,168.6 L283.5,168.6 L294.0,168.6 L304.4,168.6 L314.9,168.6 L325.3,168.6 L335.8,168.6 L346.2,168.6 L356.7,168.6 L367.1,168.6 L377.6,168.6 L388.0,168.6 L398.5,168.6 L408.9,172.3 L419.4,172.3 L429.8,172.3 L440.3,172.3 L450.7,172.3 L461.2,172.3 L471.6,172.3 L482.1,172.3 L492.5,172.3 L503.0,172.3 L513.5,174.9 L523.9,174.9 L534.4,174.9 L544.8,174.9 L555.3,174.9 L565.7,174.9 L576.2,174.9 L586.6,174.9 L597.1,174.9 L607.5,174.9 L618.0,174.9 L628.4,174.9 L638.9,174.9 L649.3,174.9 L659.8,164.1 L670.2,164.1 L680.7,164.1 L691.1,164.1 L701.6,164.1 L712.0,164.1 L722.5,164.1 L733.0,164.1 L743.4,164.1 L753.9,164.1 L764.3,164.1 L774.8,164.1 L785.2,163.3 L795.7,163.3 L806.1,163.9 L816.6,163.9 L827.0,163.9 L837.5,165.6 L847.9,165.6 L858.4,165.6 L868.8,165.6 L879.3,166.0 L889.7,166.0 L900.2,166.0 L910.6,167.3 L921.1,167.3 L931.5,167.3 L942.0,167.3" class="ln"/><path d="M64.0,237.4 L74.5,238.1 L84.9,238.1 L95.4,238.1 L105.8,238.1 L116.3,238.1 L126.7,238.1 L137.2,238.1 L147.6,238.0 L158.1,238.0 L168.5,238.0 L179.0,237.9 L189.4,237.9 L199.9,237.9 L210.3,237.9 L220.8,237.5 L231.2,237.5 L241.7,237.5 L252.1,237.5 L262.6,237.5 L273.0,237.5 L283.5,237.5 L294.0,237.5 L304.4,237.5 L314.9,237.5 L325.3,237.5 L335.8,237.5 L346.2,237.5 L356.7,237.5 L367.1,237.5 L377.6,237.5 L388.0,237.5 L398.5,237.5 L408.9,237.1 L419.4,237.1 L429.8,237.1 L440.3,237.1 L450.7,237.1 L461.2,237.1 L471.6,237.1 L482.1,237.1 L492.5,237.1 L503.0,237.1 L513.5,236.6 L523.9,236.6 L534.4,236.6 L544.8,236.6 L555.3,236.6 L565.7,236.6 L576.2,236.6 L586.6,236.6 L597.1,236.6 L607.5,236.6 L618.0,236.6 L628.4,236.6 L638.9,236.6 L649.3,236.6 L659.8,236.0 L670.2,236.0 L680.7,236.0 L691.1,236.0 L701.6,236.0 L712.0,236.0 L722.5,236.0 L733.0,236.0 L743.4,236.0 L753.9,236.0 L764.3,236.0 L774.8,236.0 L785.2,235.9 L795.7,235.9 L806.1,236.0 L816.6,236.0 L827.0,236.0 L837.5,236.0 L847.9,236.0 L858.4,236.0 L868.8,236.0 L879.3,235.9 L889.7,235.9 L900.2,235.9 L910.6,236.0 L921.1,236.0 L931.5,236.0 L942.0,236.0" class="lx"/><text x="105.8" y="268" class="ax am">01/06</text><text x="419.4" y="268" class="ax am">01/07</text><text x="743.4" y="268" class="ax am">01/08</text></svg></div>
+<p class="cap">Páginas indexadas e páginas fora do índice, 28 de maio a 20 de agosto de 2026. As duas linhas usam escalas diferentes de propósito: a intenção é mostrar que elas andaram em sentidos opostos.</p>
+
+<h3>O que aconteceu em 12 de junho</h3>
+<p class="corpo">Em um único dia o volume de endereços fora do índice caiu de 18.004 para 7.225. Movimento dessa magnitude tem uma origem só: o Google concluiu o reprocessamento de um bloco grande de endereços que já estavam consolidados por canônica ou por redirecionamento e parou de contá-los como pendência. Foi reconhecimento de arrumação feita antes, com o conteúdo intacto, e a prova está na linha de impressões, que atravessou a data sem oscilação.</p>
+<p class="corpo">As páginas indexadas seguiram o caminho inverso ao longo de todo o período, de 805 para 940, com avanço em degraus nos dias 30 de junho, 10 de julho e 24 de julho. Cada degrau coincide com publicação e com atualização de artigo estrutural do calendário editorial.</p>
+
+<h3>A composição do que está fora do índice hoje</h3>
+<div class="tw"><table>
+<thead><tr><th>Motivo declarado pelo Search Console</th><th class="n">Endereços</th><th>Leitura</th></tr></thead>
+<tbody>
+<tr><td>Página alternativa com tag canônica adequada</td><td class="n">3.201</td><td>Consolidação funcionando como projetada. Paginação, feed, anexo e variação de parâmetro apontando para a versão principal.</td></tr>
+<tr><td>Rastreada, mas não indexada no momento</td><td class="n">2.197</td><td>O grupo com mais espaço de recuperação. Concentra endereço antigo de baixa profundidade editorial.</td></tr>
+<tr><td>Página com redirecionamento</td><td class="n">1.011</td><td>Resultado direto das consolidações por canibalização feitas desde 2025. Cada 301 aplicado aparece aqui.</td></tr>
+<tr><td>Excluída pela tag <code>noindex</code></td><td class="n">428</td><td>Decisão editorial. Arquivo de tag, página de autor e rota utilitária.</td></tr>
+<tr><td>Não encontrado (404)</td><td class="n">422</td><td>Endereço encerrado sem destino equivalente. Documentação oficial trata 404 como resposta legítima.</td></tr>
+<tr><td>Cópia sem página canônica selecionada pelo usuário</td><td class="n">64</td><td>Único grupo que pede decisão manual. Detalhado na frente técnica.</td></tr>
+<tr><td>Bloqueada pelo robots.txt · 4xx · 5xx · 403</td><td class="n">19</td><td>Volume residual. Nada em rota de conteúdo.</td></tr>
+<tr class="tot"><td>Total fora do índice</td><td class="n">7.349</td><td>Eram 18.334 em 28 de maio.</td></tr>
+</tbody></table></div>
+<p class="cap">Relatório de indexação de páginas, leitura de 23 de agosto de 2026. Fonte declarada "Site" indica regra emitida pelo próprio domínio; fonte "Sistemas do Google" indica decisão do buscador.</p>
+
+<div class="box"><h4>O que isso significa para o plano</h4>
+<p>Cerca de 4.200 dos 7.349 endereços fora do índice estão ali por decisão nossa, entre canônica, redirecionamento e <code>noindex</code>. São o rastro visível de dois anos de consolidação por canibalização e de arrumação de arquitetura. Esse número deve continuar existindo, e cair demais seria sinal ruim.</p>
+<p>O grupo que abre possibilidade nova é o de 2.197 páginas rastreadas sem indexação. Cada uma delas foi visitada pelo Google e ficou de fora por decisão de qualidade. Uma amostragem por profundidade de conteúdo e por proximidade temática com os artigos estruturais atuais diz quais merecem consolidação, quais merecem atualização e quais merecem encerramento com destino declarado.</p></div>
+</div></section>
+<section id="s4"><div class="wrap">
+<p class="eyebrow">05 · A maior oportunidade do trimestre</p>
+<h2>Um milhão e meio de impressões esperando uma porta de entrada</h2>
+<p class="lead">O cruzamento é simples. Quais páginas já aparecem na primeira página do Google, com volume alto de aparição, e ainda assim recebem pouco clique. O resultado concentra a maior reserva de tráfego disponível hoje sem depender de artigo novo.</p>
+<div class="nums">
+<div><div class="v">30</div><div class="k">páginas com mais de 20 mil<br>impressões e <b>posição melhor que 10</b></div></div>
+<div><div class="v">2,12 mi</div><div class="k">impressões que elas somam<br>em 90 dias</div></div>
+<div><div class="v">21.682</div><div class="k">cliques que entregam hoje<br>CTR de <b>1,02%</b></div></div>
+<div><div class="v up">3,79%</div><div class="k">CTR do artigo de certidão<br>a régua interna de comparação</div></div>
+</div>
+<p class="corpo">A régua importa mais que o número absoluto. O artigo de certidão de falência ocupa a quinta posição média e converte 3,79% das aparições em visita. É conteúdo do mesmo domínio, na mesma faixa de posição, escrito pela mesma operação. Ele prova que a taxa é alcançável, e serve de referência honesta para o restante do acervo.</p>
+
+<h3>O bloco de sistemas e portais</h3>
+<p class="corpo">Trinta e quatro por cento de todas as impressões do trimestre vêm de um único conjunto temático: consultas sobre PNCP, SICAF, BLL, Sintegra e Portal de Compras Públicas. São 44 consultas monitoradas que somam 1.366.359 impressões e entregam 2.593 cliques, com posição média 6,79.</p>
+<div class="tw"><table>
+<thead><tr><th>Página</th><th class="n">Impressões</th><th class="n">Cliques</th><th class="n">CTR</th><th class="n">Posição</th></tr></thead>
+<tbody><tr><td class="u">/o-que-e-pncp/</td><td class="n">418.540</td><td class="n">289</td><td class="n">0,07%</td><td class="n">7,25</td></tr><tr><td class="u">/portal-de-compras-publicas-o-que-e-e-como-participar/</td><td class="n">299.036</td><td class="n">285</td><td class="n">0,10%</td><td class="n">6,41</td></tr><tr><td class="u">/o-que-e-sicaf-e-como-se-cadastrar/</td><td class="n">261.519</td><td class="n">485</td><td class="n">0,19%</td><td class="n">5,99</td></tr><tr><td class="u">/bll-compras-guia-para-licitantes/</td><td class="n">130.695</td><td class="n">214</td><td class="n">0,16%</td><td class="n">7,94</td></tr><tr><td class="u">/o-que-e-sintegra/</td><td class="n">64.690</td><td class="n">47</td><td class="n">0,07%</td><td class="n">6,93</td></tr><tr><td class="u">/o-sicaf-e-a-nova-lei-o-que-muda/</td><td class="n">61.688</td><td class="n">117</td><td class="n">0,19%</td><td class="n">6,88</td></tr><tr><td class="u">/como-fazer-consultas-ao-sintegra/</td><td class="n">55.994</td><td class="n">424</td><td class="n">0,76%</td><td class="n">7,27</td></tr><tr><td class="u">/quem-esta-obrigado-a-entregar-o-sintegra/</td><td class="n">28.313</td><td class="n">471</td><td class="n">1,66%</td><td class="n">5,10</td></tr><tr class="tot"><td>Oito páginas de sistema</td><td class="n">1.320.475</td><td class="n">2.332</td><td class="n">0,18%</td><td class="n">—</td></tr>
+</tbody></table></div>
+<p class="cap">Período de 22 de maio a 21 de agosto de 2026. Todas as oito estão na primeira página de resultados.</p>
+
+<h3>Três causas distintas, três correções distintas</h3>
+<p class="corpo">Tratar esse bloco como um problema único levaria esforço para o lugar errado. A separação por causa muda a recomendação de cada grupo.</p>
+<div class="tw"><table>
+<thead><tr><th>Causa</th><th>Como reconhecer</th><th>O que destrava</th><th>Custa artigo?</th></tr></thead>
+<tbody>
+<tr><td><b>1 · Intenção navegacional pura</b></td><td>Quem digita <i>pncp</i> ou <i>sicaf</i> quer chegar ao portal oficial, e o primeiro resultado é o próprio portal. A aparição em quinto ou sétimo lugar acontece, e o clique vai para o destino esperado.</td><td>Bloco utilitário no topo da página, com acesso direto ao que a pessoa foi buscar e a oferta do ConLicitação ao lado. A página deixa de disputar o clique de definição e passa a disputar o clique de atalho.</td><td>Não</td></tr>
+<tr><td><b>2 · Título que responde a outra pergunta</b></td><td>Página relevante, posição boa, e o título descreve o conceito enquanto a consulta pede o procedimento. É o caso de <i>como se cadastrar no SICAF</i> contra <i>o que é SICAF</i>.</td><td>Reescrita de title e meta description com a linguagem da consulta que mais aparece. Uma pessoa faz vinte páginas em dois dias.</td><td>Não</td></tr>
+<tr><td><b>3 · Resposta já entregue na própria página de resultados</b></td><td>Consultas de definição curta, em que o AI Overview e o snippet respondem antes do primeiro link. A impressão acontece e o clique nunca existe.</td><td>Nenhuma correção de CTR muda isso, e perseguir a taxa nesses termos distorce a leitura. O ganho aqui é de citação, medido na seção 06, e já está acontecendo.</td><td>—</td></tr>
+</tbody></table></div>
+
+<div class="box a"><h4>Ressalva que precisa acompanhar o número</h4>
+<p>A conta de "quantos cliques a mais o volume atual entregaria a uma taxa melhor" é aritmética, e jamais previsão. Boa parte dessas impressões pertence à causa 3 e jamais viraria visita, por decisão de quem busca. O compromisso realista para o trimestre é a taxa das páginas da causa 2, que são as que respondem a reescrita, e o indicador que passa a ser lido é o CTR das consultas sem marca, hoje em 0,69%.</p></div>
+
+<h3>As seis páginas em primeira posição com clique a colher</h3>
+<p class="corpo">Um segundo grupo aparece com posição média melhor que 2,5, o que significa presença permanente no topo, geralmente com links de site abaixo do resultado. São páginas comerciais em vez de artigos, e por isso a leitura muda: o clique que falta ali é clique de decisão de compra.</p>
+<div class="tw"><table>
+<thead><tr><th>Página</th><th class="n">Impressões</th><th class="n">Cliques</th><th class="n">CTR</th><th class="n">Posição</th></tr></thead>
+<tbody><tr><td class="u">/ferramentas/boletins-diarios/</td><td class="n">161.502</td><td class="n">245</td><td class="n">0,15%</td><td class="n">1,76</td></tr><tr><td class="u">/planos/</td><td class="n">159.716</td><td class="n">328</td><td class="n">0,21%</td><td class="n">1,62</td></tr><tr><td class="u">/ajuda/</td><td class="n">120.925</td><td class="n">35</td><td class="n">0,03%</td><td class="n">1,77</td></tr><tr><td class="u">/sobre/</td><td class="n">40.931</td><td class="n">20</td><td class="n">0,05%</td><td class="n">1,25</td></tr><tr><td class="u">/triagem-todos-os-planos/</td><td class="n">20.656</td><td class="n">141</td><td class="n">0,68%</td><td class="n">1,47</td></tr><tr><td class="u">/os-beneficios-concedidos-pela-lei-1232006-as-mpes/</td><td class="n">10.991</td><td class="n">26</td><td class="n">0,24%</td><td class="n">2,32</td></tr></tbody></table></div>
+<p class="cap">Páginas com posição média melhor que 2,5 e mais de 10 mil impressões no período.</p>
+<p class="corpo">A leitura mais provável desse conjunto é que boa parte das impressões vem de consulta de marca, em que o resultado principal é a home e essas páginas aparecem como link de site logo abaixo. O clique fica com a home, que sozinha soma 18.375 visitas no trimestre. A aparição continua valendo, porque ocupa área de tela na resposta e reforça a entidade, e a leitura correta é somá-la à home em vez de cobrar taxa própria de cada linha.</p>
+</div></section>
+<section id="s5"><div class="wrap">
+<p class="eyebrow">06 · Ranqueamento</p>
+<h2>Quatro em cada dez termos monitorados estão nas três primeiras posições</h2>
+<p class="lead">O painel de acompanhamento reúne 332 termos do mercado de licitações, somando 1.361.360 buscas por mês. A leitura de 24 de agosto mostra uma base madura, com concentração alta no topo e saldo positivo no trimestre.</p>
+<div class="nums">
+<div><div class="v up">137</div><div class="k">termos nas <b>3 primeiras</b><br>41,3% da base</div></div>
+<div><div class="v">197</div><div class="k">termos no <b>top 10</b><br>59,3% da base</div></div>
+<div><div class="v">252</div><div class="k">termos no <b>top 20</b><br>75,9% da base</div></div>
+<div><div class="v up">+2.411</div><div class="k">saldo de posições ganhas<br>de 27/05 a 24/08</div></div>
+</div>
+<div class="chart"><svg viewBox="0 0 1000 250" class="chart" role="img" aria-label="Distribuição de posições"><rect x="88.0" y="42.3" width="86.4" height="161.7" rx="3" fill="#0E8F63"/><text x="131.2" y="34.3" class="bl">137</text><text x="131.2" y="224" class="ax">1-3º</text><rect x="242.3" y="133.2" width="86.4" height="70.8" rx="3" fill="#3AAE86"/><text x="285.5" y="125.2" class="bl">60</text><text x="285.5" y="224" class="ax">4-10º</text><rect x="396.6" y="139.1" width="86.4" height="64.9" rx="3" fill="#8FCBB4"/><text x="439.8" y="131.1" class="bl">55</text><text x="439.8" y="224" class="ax">11-20º</text><rect x="551.0" y="158.0" width="86.4" height="46.0" rx="3" fill="#C6DED3"/><text x="594.2" y="150.0" class="bl">39</text><text x="594.2" y="224" class="ax">21-50º</text><rect x="705.3" y="199.3" width="86.4" height="4.7" rx="3" fill="#DDE7E2"/><text x="748.5" y="191.3" class="bl">4</text><text x="748.5" y="224" class="ax">51-100º</text><rect x="859.6" y="160.3" width="86.4" height="43.7" rx="3" fill="#E7CDA8"/><text x="902.8" y="152.3" class="bl">37</text><text x="902.8" y="224" class="ax">fora do<tspan x="902.8" dy="13">top 100</tspan></text><line x1="54" y1="204" x2="980" y2="204" class="gl"/></svg></div>
+<p class="cap">Distribuição dos 332 termos por faixa de posição, leitura de 24 de agosto de 2026.</p>
+
+<h3>O movimento do trimestre</h3>
+<p class="corpo">Cento e trinta e oito termos subiram de posição, oitenta e nove recuaram e setenta ficaram estáveis. O saldo líquido de posições ganhas é de 2.411. O número é puxado por um grupo específico, porque o cluster do Sistema S entrou inteiro no painel a partir da primeira posição, junto com termos de alto volume como <i>lei 8666</i> e <i>tce licitações</i>.</p>
+<div class="tw"><table>
+<thead><tr><th>Termo</th><th class="n">Posição</th><th class="n">Ganho</th><th class="n">Volume/mês</th><th>Tipo de resultado</th></tr></thead>
+<tbody><tr><td>licitações online</td><td class="n">1º</td><td class="n">+99</td><td class="n">50</td><td>/editais-de-licitacao-abertos/</td></tr><tr><td>o que significa o sistema s</td><td class="n">1º</td><td class="n">+99</td><td class="n">20</td><td>/licitacao-no-sistema-s/</td></tr><tr><td>o que é o sistema s</td><td class="n">1º</td><td class="n">+99</td><td class="n">260</td><td>/licitacao-no-sistema-s/</td></tr><tr><td>o sistema s é público ou privado</td><td class="n">1º</td><td class="n">+99</td><td class="n">20</td><td>/licitacao-no-sistema-s/</td></tr><tr><td>quando foi criado o sistema s</td><td class="n">1º</td><td class="n">+99</td><td class="n">20</td><td>/licitacao-no-sistema-s/</td></tr><tr><td>sistema s</td><td class="n">1º</td><td class="n">+99</td><td class="n">6.600</td><td>/licitacao-no-sistema-s/</td></tr><tr><td>tce licitações</td><td class="n">1º</td><td class="n">+99</td><td class="n">2.900</td><td>/portais-de-compras-publicas-quais-sao-os-principais-para-licitacoes/</td></tr><tr><td>termo de referencia licitação</td><td class="n">1º</td><td class="n">+99</td><td class="n">320</td><td>/termo-de-referencia-e-projeto-basico-o-que-e/</td></tr></tbody></table></div>
+<p class="cap">Maiores avanços de posição no período. Ganho de 99 posições indica termo que entrou no painel a partir da primeira posição.</p>
+
+<h3>A composição por intenção de busca</h3>
+<p class="corpo">O recorte por intenção é o que mostra onde a base é forte e onde existe território novo. A força está no informacional, e ela é consequência direta da linha editorial de artigos estruturais dos últimos ciclos.</p>
+<div class="tw"><table>
+<thead><tr><th>Intenção</th><th class="n">Termos</th><th class="n">Volume/mês</th><th class="n">No top 3</th><th class="n">No top 10</th><th>Leitura</th></tr></thead>
+<tbody><tr><td><b>Informacional</b></td><td class="n">272</td><td class="n">567.330</td><td class="n">120</td><td class="n">174</td><td>A base do domínio. Cento e vinte termos no topo absoluto, sustentados por artigo estrutural com base legal citada.</td></tr><tr><td><b>Comercial</b></td><td class="n">28</td><td class="n">6.710</td><td class="n">10</td><td class="n">16</td><td>Cobertura boa em volume pequeno. Dezesseis dos vinte e oito no top 10.</td></tr><tr><td><b>Transacional</b></td><td class="n">20</td><td class="n">141.230</td><td class="n">0</td><td class="n">3</td><td>O território com mais espaço aberto. Vinte termos, 141 mil buscas por mês e três no top 10.</td></tr><tr><td><b>Navegacional</b></td><td class="n">42</td><td class="n">743.110</td><td class="n">15</td><td class="n">16</td><td>Marca e nome de sistema. Posição mediana de 1,5, o que confirma domínio da consulta de marca.</td></tr></tbody></table></div>
+<p class="cap">Classificação de intenção do próprio painel de acompanhamento. Um termo pode carregar mais de uma intenção; a contagem usa a principal.</p>
+
+<div class="box"><h4>A leitura que abre o próximo ciclo</h4>
+<p>A cobertura informacional chegou perto do teto do que dá para colher: 174 dos 272 termos já estão no top 10, e 120 no top 3. Cada posição nova nessa faixa custa mais trabalho e devolve menos.</p>
+<p>A intenção transacional é a fronteira oposta. São 20 termos e 141.230 buscas mensais com apenas três no top 10 e posição mediana 16,5. São consultas de quem já decidiu participar e procura ferramenta, acesso a edital, plano ou serviço. A seção 07 traz o desenho dessa frente.</p></div>
+</div></section>
+<section id="s7b"><div class="wrap">
+<p class="eyebrow">07 · Projeto irmão</p>
+<h2>O licitacaopublica.com.br saiu do zero para dez mil páginas indexadas</h2>
+<p class="lead">O projeto de SEO programático entrou em operação dentro deste trimestre, e a primeira leitura completa já está disponível. Ele merece seção própria porque tem dinâmica diferente do site principal e porque a relação entre os dois abre a oportunidade mais direta de aproveitamento de acervo do próximo ciclo.</p>
+<div class="nums">
+<div><div class="v up">10.400</div><div class="k">páginas indexadas<br>partindo de <b>zero</b></div></div>
+<div><div class="v up">7,9%</div><div class="k">taxa de clique<br>contra 1,56% do site principal</div></div>
+<div><div class="v">2.061</div><div class="k">cliques<br>em 26.071 impressões</div></div>
+<div><div class="v">6,0</div><div class="k">posição média<br>no período medido</div></div>
+</div>
+<p class="corpo">A taxa de clique é o dado que salta. Cinco vezes a do site principal, e a explicação é estrutural: cada página responde a uma consulta específica de segmento ou de estado, com correspondência quase exata entre o que a pessoa procura e o que o título entrega. É o comportamento esperado de página programática bem construída, e ele confirma que o modelo funciona.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Mês</th><th class="n">Dias</th><th class="n">Impressões</th><th class="n">Cliques</th><th>Leitura</th></tr></thead>
+<tbody><tr><td>Junho</td><td class="n">16</td><td class="n">0</td><td class="n">0</td><td>Indexação em curso, sem exibição em resultado ainda.</td></tr><tr><td>Julho</td><td class="n">31</td><td class="n">11.295</td><td class="n">1.000</td><td>Primeiro mês com presença em busca. Curva de descoberta em andamento.</td></tr><tr><td>Agosto (até 21)</td><td class="n">21</td><td class="n">14.776</td><td class="n">1.061</td><td>Volume superando julho inteiro em vinte e um dias, com aceleração clara.</td></tr></tbody></table></div>
+
+<h3>As páginas que já colhem</h3>
+<div class="tw"><table>
+<thead><tr><th>Página</th><th class="n">Impressões</th><th class="n">Cliques</th><th class="n">CTR</th><th class="n">Posição</th></tr></thead>
+<tbody><tr><td class="u">/containers</td><td class="n">304</td><td class="n">20</td><td class="n">6,58%</td><td class="n">6,49</td></tr><tr><td class="u">/usinagem-e-mecanica-industrial</td><td class="n">149</td><td class="n">20</td><td class="n">13,42%</td><td class="n">5,08</td></tr><tr><td class="u">/paisagismo-e-jardinagem</td><td class="n">338</td><td class="n">19</td><td class="n">5,62%</td><td class="n">6,10</td></tr><tr><td class="u">/hotelaria-e-hospedagem</td><td class="n">199</td><td class="n">19</td><td class="n">9,55%</td><td class="n">4,61</td></tr><tr><td class="u">/auditoria-independente</td><td class="n">154</td><td class="n">18</td><td class="n">11,69%</td><td class="n">6,91</td></tr><tr><td class="u">/produtos-de-limpeza-e-higiene</td><td class="n">319</td><td class="n">15</td><td class="n">4,70%</td><td class="n">6,79</td></tr><tr><td class="u">/produtos-veterinarios-e-vacinas</td><td class="n">195</td><td class="n">15</td><td class="n">7,69%</td><td class="n">6,05</td></tr><tr><td class="u">/tanques-e-reservatorios-de-agua</td><td class="n">215</td><td class="n">14</td><td class="n">6,51%</td><td class="n">5,83</td></tr><tr><td class="u">/software-e-servicos-de-ti</td><td class="n">276</td><td class="n">13</td><td class="n">4,71%</td><td class="n">6,72</td></tr><tr><td class="u">/fornecimento-de-refeicoes-e-buffet</td><td class="n">172</td><td class="n">13</td><td class="n">7,56%</td><td class="n">5,91</td></tr><tr><td class="u">/livros-e-material-didatico</td><td class="n">126</td><td class="n">13</td><td class="n">10,32%</td><td class="n">6,64</td></tr><tr><td class="u">/playground-e-brinquedos</td><td class="n">223</td><td class="n">12</td><td class="n">5,38%</td><td class="n">6,85</td></tr></tbody></table></div>
+<p class="cap">Páginas de segmento em destaque no período. Mil páginas do projeto já registram ao menos um clique.</p>
+
+<h3>Onde o índice está e o que ele pede</h3>
+<div class="tw"><table>
+<thead><tr><th>Motivo</th><th class="n">Endereços</th><th>Leitura</th></tr></thead>
+<tbody><tr><td>Página com redirecionamento</td><td class="n">2.220</td><td>Consolidação de rota durante a construção do projeto. Esperado em site programático em fase de estabilização.</td></tr><tr><td>Excluída pela tag "noindex"</td><td class="n">1.126</td><td>Decisão editorial de manter fora do índice as combinações de baixa densidade.</td></tr><tr><td>Não encontrado (404)</td><td class="n">9</td><td>Volume residual.</td></tr><tr><td>Rastreada, mas não indexada no momento</td><td class="n">11</td><td>Grupo que pede acompanhamento. Em projeto programático, é o indicador de densidade de conteúdo por página.</td></tr><tr><td>Erro no servidor (5xx)</td><td class="n">1</td><td>Fila natural de descoberta em site que cresceu rápido.</td></tr></tbody></table></div>
+<div class="box"><h4>A oportunidade que a relação entre os dois sites abre</h4>
+<p>O projeto programático entrega oportunidade real por estado e por segmento, com edital e valor estimado visíveis sem cadastro. O site principal tem 137 termos em top 3 e 152 páginas citadas por assistentes, quase todas informacionais.</p>
+<p>A ponte entre os dois é exatamente a intenção transacional que a seção 07 aponta como território aberto. Cada artigo de tema regional ou setorial no site principal ganha um destino natural, e cada página programática ganha um caminho de descoberta que ainda depende só de busca direta.</p>
+<p>O ritmo de indexação sustenta a expectativa. Sair de zero para 10.400 páginas indexadas em um trimestre indica arquitetura reconhecida pelo buscador, e a leitura de outubro dirá se a curva de cliques acompanha a de impressões.</p></div>
+</div></section>
+<section id="s6"><div class="wrap">
+<p class="eyebrow">08 · Presença em resposta generativa</p>
+<h2>O ConLicitação é citado no AI Overview de um terço da base monitorada</h2>
+<p class="lead">Esse é o resultado mais defensável do trimestre e o que menos aparece em relatório de mercado, porque poucos domínios brasileiros do setor têm essa medição. Dos 332 termos acompanhados, 111 devolvem um resumo gerado pelo Google no topo da página, e nesses 111 o domínio aparece entre as fontes.</p>
+<div class="nums">
+<div><div class="v up">111</div><div class="k">termos com <b>citação em AI Overview</b><br>33,4% da base monitorada</div></div>
+<div><div class="v">106</div><div class="k">deles com o site em <b>primeira posição</b><br>abaixo do resumo gerado</div></div>
+<div><div class="v">81.340</div><div class="k">buscas por mês<br>cobertas por essas citações</div></div>
+<div><div class="v">1,0</div><div class="k">posição mediana<br>nos termos com resumo gerado</div></div>
+</div>
+
+<h3>Por que esse número é um ativo real, além de métrica de vitrine</h3>
+<p class="corpo">Quando o Google monta um resumo gerado, ele escolhe um conjunto pequeno de fontes por pergunta. Aparecer nesse conjunto significa que a página foi recuperada, considerada confiável para o assunto e citada com link. O efeito prático se divide em dois movimentos. Parte das pessoas resolve a dúvida na própria resposta, e parte clica na fonte para conferir. A primeira parte constrói reconhecimento de marca sem visita registrada; a segunda vira o clique que aparece no relatório.</p>
+<p class="corpo">A distribuição dentro do painel mostra que a citação tem causa identificável. Ela se concentra exatamente nos temas em que a operação editorial investiu artigo estrutural com base legal citada, resumo no topo, FAQ e definição autônoma de cada termo.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Termo com resumo gerado</th><th class="n">Posição</th><th class="n">Volume/mês</th><th>Página citada</th></tr></thead>
+<tbody><tr><td>licitações</td><td class="n">1º</td><td class="n">14.800</td><td class="u">59</td></tr><tr><td>sistema s</td><td class="n">1º</td><td class="n">6.600</td><td class="u">27</td></tr><tr><td>e licitações</td><td class="n">1º</td><td class="n">4.400</td><td class="u">68</td></tr><tr><td>modalidades de licitação</td><td class="n">1º</td><td class="n">3.600</td><td class="u">22</td></tr><tr><td>tce licitações</td><td class="n">1º</td><td class="n">2.900</td><td class="u">20</td></tr><tr><td>licitacoes</td><td class="n">1º</td><td class="n">1.900</td><td class="u">64</td></tr><tr><td>modalidade de licitação</td><td class="n">1º</td><td class="n">1.300</td><td class="u">29</td></tr><tr><td>tipos de licitação</td><td class="n">1º</td><td class="n">1.300</td><td class="u">28</td></tr><tr><td>antecipagov</td><td class="n">1º</td><td class="n">1.000</td><td class="u">24</td></tr><tr><td>diálogo competitivo</td><td class="n">1º</td><td class="n">1.000</td><td class="u">22</td></tr><tr><td>o que é sintegra</td><td class="n">1º</td><td class="n">1.000</td><td class="u">29</td></tr><tr><td>dispensa de licitação valor</td><td class="n">1º</td><td class="n">880</td><td class="u">20</td></tr><tr><td>como participar de licitações</td><td class="n">1º</td><td class="n">720</td><td class="u">21</td></tr><tr><td>licitação aberta</td><td class="n">1º</td><td class="n">720</td><td class="u">44</td></tr><tr><td>processo licitatório</td><td class="n">1º</td><td class="n">720</td><td class="u">12</td></tr><tr><td>termo de referência</td><td class="n">1º</td><td class="n">720</td><td class="u">16</td></tr><tr class="tot"><td colspan="2">Base completa com citação</td><td class="n">81.340</td><td>111 termos · anexo A2</td></tr>
+</tbody></table></div>
+<p class="cap">Leitura de 24 de agosto de 2026. "Posição" indica a colocação do resultado orgânico do domínio na mesma página, abaixo do resumo gerado.</p>
+
+<h3>A conexão com o trabalho de conteúdo e de marcação</h3>
+<p class="corpo">Três decisões tomadas nos ciclos anteriores aparecem diretamente nesse resultado, e vale registrá-las porque elas orientam o que continuar fazendo.</p>
+<ol class="ach">
+<li><b>Resumo no topo do artigo.</b> O bloco de resumo em lista, logo depois da introdução, entrega definição, base legal e conclusão central em texto curto e autônomo. É o formato que sistemas de recuperação extraem com menos ambiguidade, e ele está presente em praticamente todos os artigos citados na tabela acima.</li>
+<li><b>Autonomia referencial de cada seção.</b> A regra editorial de repetir a base legal e explicar o termo dentro do próprio bloco, em vez de depender do parágrafo anterior, foi adotada pensando no leitor que entra pela metade. Ela funciona pelo mesmo motivo para o mecanismo que recupera um trecho isolado da página.</li>
+<li><b>FAQ com pergunta visível e resposta direta.</b> O Google encerrou o resultado enriquecido de FAQ em 7 de maio de 2026, e a marcação deixou de render acordeão na página de resultados. O valor migrou inteiro para o conteúdo visível, que é o que a operação já vinha escrevendo. A marcação segue no código porque descreve o que está na página, e jamais porque renderia formato.</li>
+</ol>
+
+<div class="box d"><h4>A frase honesta para levar à reunião</h4>
+<p>Inexiste marcação, arquivo ou técnica que garanta citação em resposta gerada. O <strong>guia oficial do Google para busca generativa</strong>, atualizado em maio de 2026, é explícito ao dizer que inexiste schema especial exigido para AI Overviews ou AI Mode e recomenda manter dados estruturados dentro da estratégia geral de SEO.</p>
+<p>O que se compromete é a entrega: conteúdo com definição autônoma, base legal verificável, pergunta e resposta visíveis e identidade de entidade consolidada. <strong>A citação é consequência provável dessa entrega, e os 111 termos acima são a evidência de que a cadeia está funcionando neste domínio.</strong></p></div>
+
+<h3>O que passa a ser medido a partir de setembro</h3>
+<p class="corpo">O painel atual mede a citação apenas onde o Google exibe resumo gerado. Fora dele existem três superfícies com comportamento próprio e nenhuma medição no relatório de hoje. A proposta é abrir esse acompanhamento com escopo pequeno e cadência fixa, para que o número entre como tendência e jamais como censo.</p>
+<div class="tw"><table>
+<thead><tr><th>Superfície</th><th>O que medir</th><th>Como coletar</th><th>Cadência</th></tr></thead>
+<tbody>
+<tr><td><b>Google AI Overview</b></td><td>Termos com citação, posição do orgânico abaixo do resumo, volume coberto</td><td>Painel de acompanhamento já em operação</td><td>Mensal, entre os dias 22 e 25</td></tr>
+<tr><td><b>ChatGPT e Perplexity</b></td><td>Prompts de compra em que a marca é citada, posição da citação na resposta e concorrente citado junto</td><td>Painel novo de 20 prompts, cada um rodado três vezes</td><td>Mensal</td></tr>
+<tr><td><b>Tráfego de assistente</b></td><td>Sessões vindas de chatgpt.com, perplexity.ai, gemini e copilot, com engajamento próprio</td><td>Segmento no GA4 por origem de referência</td><td>Mensal</td></tr>
+<tr><td><b>Rastreamento por bot de IA</b></td><td>Volume de requisição de GPTBot, ClaudeBot, PerplexityBot e Google-Extended</td><td>Log do servidor ou relatório de rastreamento</td><td>Trimestral</td></tr>
+</tbody></table></div>
+<div class="box"><h4>A infraestrutura de acesso já está pronta</h4>
+<p>A verificação de permissão de rastreadores foi feita e está detalhada na seção 10. O <code>robots.txt</code> do domínio autoriza explicitamente dezoito rastreadores de assistente e declara Content Signals com <code>ai-input=yes</code>, que é o sinal que permite o uso do conteúdo em resposta com citação.</p>
+<p>Some-se a isso a diretiva <code>max-snippet:-1</code> com <code>max-image-preview:large</code>, presente em todas as páginas analisadas, que autoriza o Google a usar trecho de qualquer tamanho no resumo gerado. As duas camadas de permissão estão corretas e de pé, o que faz do conteúdo a única variável restante.</p></div>
+</div></section>
+<section id="s6b"><div class="wrap">
+<p class="eyebrow">09 · Painel de visibilidade em IA</p>
+<h2>Cento e cinquenta e duas páginas do domínio já são fonte citada em resposta de IA</h2>
+<p class="lead">O painel de visibilidade em inteligência artificial mede coisa diferente do AI Overview da seção anterior. Ali o recorte é o resumo gerado dentro da própria página de resultados do Google. Aqui a leitura cobre o comportamento de assistentes ao responder perguntas do setor, com registro de qual página do domínio entra como fonte e em quantas perguntas ela aparece.</p>
+<div class="nums">
+<div><div class="v up">152</div><div class="k">páginas do domínio<br>usadas como <b>fonte citada</b></div></div>
+<div><div class="v">1.085</div><div class="k">citações somadas<br>nas perguntas monitoradas</div></div>
+<div><div class="v">27</div><div class="k">temas com menção à marca<br>de 260 monitorados</div></div>
+<div><div class="v">17,7</div><div class="k">visibilidade média<br>nos temas onde é citado</div></div>
+</div>
+
+<h3>As páginas que os assistentes mais usam como fonte</h3>
+<p class="corpo">A concentração conta a história melhor que o total. Dez páginas respondem por 389 das 1.085 citações registradas, e todas as dez são artigo estrutural de base legal, construído dentro da linha editorial dos últimos ciclos.</p>
+<div class="tw"><table>
+<thead><tr><th class="n">#</th><th>Página do domínio</th><th class="n">Perguntas em que aparece</th></tr></thead>
+<tbody><tr><td class="n">1</td><td class="u">/lei-14133-atualizada/</td><td class="n">72</td></tr><tr><td class="n">2</td><td class="u">/checklist-de-documentos-para-habilitacao-em-licitacao/</td><td class="n">49</td></tr><tr><td class="n">3</td><td class="u">/as-fases-da-licitacao-na-nova-lei-de-licitacao/</td><td class="n">43</td></tr><tr><td class="n">4</td><td class="u">/o-que-e-pregao-e-como-ele-funciona/</td><td class="n">42</td></tr><tr><td class="n">5</td><td class="u">/quais-sao-as-modalidades-de-licitacao/</td><td class="n">41</td></tr><tr><td class="n">6</td><td class="u">/passo-a-passo-para-comecar-a-licitar/</td><td class="n">32</td></tr><tr><td class="n">7</td><td class="u">/dispensa-de-licitacao/</td><td class="n">31</td></tr><tr><td class="n">8</td><td class="u">/o-que-e-sicaf-e-como-se-cadastrar/</td><td class="n">29</td></tr><tr><td class="n">9</td><td class="u">/atestado-de-capacidade-tecnica/</td><td class="n">25</td></tr><tr><td class="n">10</td><td class="u">/o-que-e-licitacao/</td><td class="n">25</td></tr><tr><td class="n">11</td><td class="u">/portais-de-compras-publicas-quais-sao-os-principais-para-licitacoes/</td><td class="n">25</td></tr><tr><td class="n">12</td><td class="u">/editais-de-licitacao-abertos/</td><td class="n">23</td></tr><tr><td class="n">13</td><td class="u">/lei-do-pregao/</td><td class="n">23</td></tr><tr><td class="n">14</td><td class="u">/nova-lei-de-licitacoes-2026/</td><td class="n">23</td></tr><tr><td class="n">15</td><td class="u">/diferenca-entre-dispensa-de-licitacao-e-inexigibilidade/</td><td class="n">21</td></tr><tr><td class="n">16</td><td class="u">/licitacao-no-sistema-s/</td><td class="n">21</td></tr><tr><td class="n">17</td><td class="u">/como-participar-de-licitacoes-de-prefeituras/</td><td class="n">19</td></tr><tr><td class="n">18</td><td class="u">/procedimento-licitatorio-tudo-que-voce-precisa-saber/</td><td class="n">19</td></tr><tr class="tot"><td class="n">—</td><td>Cauda com as demais 134 páginas</td><td class="n">522</td></tr>
+</tbody></table></div>
+<p class="cap">Leitura de 24 de agosto de 2026, mercado Brasil. 51 das 152 páginas aparecem em uma pergunta só, o que é o comportamento normal de cauda.</p>
+
+<div class="box"><h4>A leitura que importa nessa tabela</h4>
+<p>O artigo da Lei 14.133 atualizada é fonte em 72 perguntas distintas, e o checklist de documentos para habilitação em 49. São exatamente as duas peças que receberam o tratamento completo da linha editorial, com resumo no topo, base legal repetida em cada bloco, FAQ visível e definição autônoma de termo técnico.</p>
+<p>A conexão entre método e resultado fica explícita aqui. Cada artigo estrutural entregue vira ativo de citação que continua trabalhando meses depois da publicação, e essa é a diferença entre conteúdo que envelhece e conteúdo que acumula.</p></div>
+
+<h3>Os temas em que a marca já é reconhecida</h3>
+<p class="corpo">O painel classifica o mercado em 260 temas. A marca aparece em 27, e a lista mostra onde o reconhecimento está mais firme.</p>
+<div class="tw"><table>
+<thead><tr><th>Tema</th><th class="n">Visibilidade</th><th class="n">Menções</th><th class="n">Volume/mês</th><th class="n">Dific.</th></tr></thead>
+<tbody><tr><td>Compras Públicas do Brasil</td><td class="n">13</td><td class="n">7</td><td class="n">308.809</td><td class="n">70</td></tr><tr><td>Licitações e Compras Públicas</td><td class="n">50</td><td class="n">6</td><td class="n">5.365</td><td class="n">56</td></tr><tr><td>Licitações de Software</td><td class="n">29</td><td class="n">5</td><td class="n">870</td><td class="n">10</td></tr><tr><td>Licitantes Extremos: Leilões e Licitações Online</td><td class="n">18</td><td class="n">3</td><td class="n">121</td><td class="n">22</td></tr><tr><td>Public Tenders</td><td class="n">16</td><td class="n">3</td><td class="n">1.710</td><td class="n">60</td></tr><tr><td>Licitações e Portais Governamentais</td><td class="n">16</td><td class="n">3</td><td class="n">226</td><td class="n">53</td></tr><tr><td>Universo de Licitações</td><td class="n">24</td><td class="n">2</td><td class="n">1.505</td><td class="n">23</td></tr><tr><td>Licitações e Editais de Prefeitura</td><td class="n">16</td><td class="n">2</td><td class="n">5.098</td><td class="n">47</td></tr><tr><td>BBMNet Licitações</td><td class="n">23</td><td class="n">1</td><td class="n">4.400</td><td class="n">53</td></tr><tr><td>Negócios Públicos no Brasil</td><td class="n">23</td><td class="n">1</td><td class="n">1.212</td><td class="n">48</td></tr><tr><td>Licitações e Licitantes</td><td class="n">21</td><td class="n">1</td><td class="n">3.172</td><td class="n">64</td></tr><tr><td>Licitações: Adjudicação e Homologação</td><td class="n">20</td><td class="n">1</td><td class="n">1.790</td><td class="n">57</td></tr><tr><td>Licitações e Pregões (Brasil)</td><td class="n">20</td><td class="n">1</td><td class="n">88</td><td class="n">30</td></tr><tr><td>Cotação Eletrônica Governamental</td><td class="n">19</td><td class="n">1</td><td class="n">1.324</td><td class="n">50</td></tr></tbody></table></div>
+<p class="cap">Visibilidade na escala de 0 a 100 do painel. Menções contam quantas vezes a marca aparece nas respostas geradas para o tema.</p>
+<p class="corpo">Dois números merecem destaque. Em "Licitações e Compras Públicas", que é o tema central do negócio, a visibilidade está em 50 sobre 100, com dificuldade 56. Em "Licitações de Software", tema de nicho e dificuldade baixa, a visibilidade chega a 29 com cinco menções. São posições de partida boas em território que praticamente nenhum concorrente privado ocupa.</p>
+
+<h3>Como a marca se compara aos concorrentes monitorados</h3>
+<p class="corpo">O painel de lacunas registra, para cada tema do setor, quais domínios aparecem citados. O recorte abaixo cobre os 49 temas efetivamente ligados a licitações e compras públicas, deixando de fora temas gerais que o painel também varre.</p>
+<div class="tw"><table>
+<thead><tr><th>Domínio</th><th class="n">Menções nos temas do setor</th><th>Natureza da fonte</th></tr></thead>
+<tbody>
+<tr><td class="u">www.gov.br</td><td class="n">266</td><td>Fonte oficial de governo. Citação esperada e fora de disputa comercial.</td></tr>
+<tr><td class="u">comprasnet.gov.br</td><td class="n">146</td><td>Sistema oficial de compras. Mesma natureza.</td></tr>
+<tr><td class="u">effecti.com.br</td><td class="n">8</td><td><b>Concorrente privado direto.</b></td></tr>
+<tr><td class="u">sigapregao.com.br</td><td class="n">3</td><td>Concorrente privado.</td></tr>
+</tbody></table></div>
+<div class="box"><h4>O que essa comparação revela</h4>
+<p>Entre os players privados, a diferença é ampla e favorável. O concorrente direto soma 8 menções nos temas do setor, enquanto o ConLicitação registra 50 menções no painel da própria marca e 1.085 citações de página em perguntas monitoradas.</p>
+<p>Vale a ressalva metodológica, porque ela sustenta a credibilidade do número. Os dois recortes usam painéis distintos e denominadores distintos, o que torna a comparação direcional em vez de placar exato. O que ela permite afirmar com segurança é a ordem de grandeza: <b>a marca ocupa hoje o espaço privado de citação em IA do setor com folga confortável.</b></p>
+<p>A disputa real acontece com gov.br e comprasnet.gov.br, que são fonte oficial e serão sempre citadas em pergunta sobre regra e sistema. A frente possível ali é de complemento, e nunca de substituição: ser a fonte citada ao lado da oficial quando a pergunta envolve como aplicar, o que preparar e onde encontrar oportunidade.</p></div>
+
+<h3>Os temas do setor ainda em aberto</h3>
+<p class="corpo">São 46 temas ligados a licitações em que algum concorrente ou sistema oficial já é citado e a marca ainda tem espaço a ocupar, somando 534.709 buscas mensais. A lista alimenta diretamente o calendário editorial da seção 12.</p>
+<div class="tw"><table>
+<thead><tr><th>Tema</th><th class="n">Volume/mês</th><th class="n">Dific.</th><th class="n">gov.br</th><th class="n">comprasnet</th><th class="n">Effecti</th></tr></thead>
+<tbody><tr><td>Recibos e Contratos de Compra e Venda (Modelos)</td><td class="n">185.039</td><td class="n">66</td><td class="n">3</td><td class="n">1</td><td class="n">0</td></tr><tr><td>Dispensa e Licitações no Brasil</td><td class="n">94.143</td><td class="n">71</td><td class="n">1</td><td class="n">1</td><td class="n">0</td></tr><tr><td>Cláusulas contratuais</td><td class="n">43.819</td><td class="n">26</td><td class="n">2</td><td class="n">1</td><td class="n">0</td></tr><tr><td>Sicaf e Cadastros Governamentais</td><td class="n">29.714</td><td class="n">57</td><td class="n">26</td><td class="n">18</td><td class="n">0</td></tr><tr><td>Contratos de compra e venda de imóveis</td><td class="n">19.914</td><td class="n">25</td><td class="n">2</td><td class="n">1</td><td class="n">0</td></tr><tr><td>RDC - Regime Diferenciado de Contratações Públicas</td><td class="n">19.495</td><td class="n">43</td><td class="n">8</td><td class="n">1</td><td class="n">0</td></tr><tr><td>Licitações e Pregões</td><td class="n">18.927</td><td class="n">72</td><td class="n">10</td><td class="n">4</td><td class="n">0</td></tr><tr><td>Credenciamento e Licitações</td><td class="n">18.252</td><td class="n">52</td><td class="n">3</td><td class="n">3</td><td class="n">0</td></tr><tr><td>Cursos de Licitação e Contratos</td><td class="n">17.578</td><td class="n">72</td><td class="n">11</td><td class="n">5</td><td class="n">1</td></tr><tr><td>Registro de Preços e Atas</td><td class="n">16.046</td><td class="n">60</td><td class="n">6</td><td class="n">2</td><td class="n">0</td></tr><tr><td>ETP em Licitações Públicas</td><td class="n">10.492</td><td class="n">60</td><td class="n">1</td><td class="n">1</td><td class="n">0</td></tr><tr><td>Licitações e pregões no Brasil</td><td class="n">8.743</td><td class="n">60</td><td class="n">4</td><td class="n">2</td><td class="n">0</td></tr><tr><td>Licitações e Tribunais de Contas do RS</td><td class="n">7.936</td><td class="n">45</td><td class="n">2</td><td class="n">1</td><td class="n">0</td></tr><tr><td>CONDER licitações e desenvolvimento regional</td><td class="n">5.663</td><td class="n">52</td><td class="n">1</td><td class="n">1</td><td class="n">0</td></tr></tbody></table></div>
+<p class="cap">Temas do setor com citação de terceiro registrada. Volume alto em tema amplo indica território de cauda longa, e a leitura correta é de prioridade relativa entre os temas, e nunca de tráfego capturável.</p>
+</div></section>
+<section id="s6c"><div class="wrap">
+<p class="eyebrow">10 · Infraestrutura de acesso para IA</p>
+<h2>O <code>robots.txt</code> do domínio está entre os mais bem preparados do setor</h2>
+<p class="lead">A verificação que estava pendente foi feita, e o resultado inverte a expectativa. O arquivo servido em produção autoriza explicitamente todos os rastreadores de assistente relevantes, e vai além ao declarar Content Signals, padrão publicado em 2025 que a maioria dos domínios brasileiros sequer conhece.</p>
+<div class="tw"><table>
+<thead><tr><th>Camada</th><th>Rastreadores autorizados</th><th class="n">Situação</th></tr></thead>
+<tbody>
+<tr><td><b>Busca e navegação em tempo real</b><br>São os que geram link e citação dentro da resposta</td><td><code>OAI-SearchBot</code>, <code>ChatGPT-User</code>, <code>Claude-SearchBot</code>, <code>Claude-User</code>, <code>PerplexityBot</code>, <code>Perplexity-User</code>, <code>DuckAssistBot</code></td><td class="n"><span class="sev ok">7 · liberados</span></td></tr>
+<tr><td><b>Índice, grounding e treino</b><br>Fazem os modelos conhecerem a marca</td><td><code>GPTBot</code>, <code>ClaudeBot</code>, <code>Google-Extended</code>, <code>meta-externalagent</code>, <code>Meta-ExternalFetcher</code>, <code>Amazonbot</code>, <code>Applebot</code>, <code>Applebot-Extended</code>, <code>Bytespider</code>, <code>CCBot</code>, <code>MistralAI-User</code></td><td class="n"><span class="sev ok">11 · liberados</span></td></tr>
+<tr><td><b>Content Signals</b><br>Declaração de uso permitido</td><td><code>search=yes</code>, <code>ai-input=yes</code>, <code>ai-train=yes</code></td><td class="n"><span class="sev ok">declarado</span></td></tr>
+<tr><td><b>Sitemap</b></td><td><code>sitemap_index.xml</code> declarado no arquivo</td><td class="n"><span class="sev ok">presente</span></td></tr>
+</tbody></table></div>
+
+<div class="box"><h4>Por que isso vale registro na reunião</h4>
+<p>A causa mais comum de ausência de uma marca em assistente, quando o conteúdo existe e ranqueia bem no Google, é bloqueio herdado de configuração de servidor ou de plugin de segurança. Esse cenário está descartado neste domínio, e a permissão explícita de <code>ai-input=yes</code> é justamente o sinal que autoriza o uso do conteúdo em resposta com citação, que é o mecanismo por trás dos 1.085 números da seção anterior.</p>
+<p>O arquivo também deixa preparado o caminho de reserva de direitos. A troca de <code>ai-train=yes</code> para <code>ai-train=no</code> restringe treinamento sem tocar em citação, e a decisão cabe à diretoria, em vez da equipe técnica. Vale colocar em pauta uma vez por ano.</p></div>
+
+<h3>Sobre o <code>llms.txt</code> publicado</h3>
+<p class="corpo">O domínio serve um arquivo <code>llms.txt</code> gerado automaticamente pelo Yoast, com descrição da empresa e listas de páginas, posts, ferramentas, categorias e tags. Ele custa zero de manutenção e sai sozinho a cada atualização do plugin.</p>
+<p class="corpo">O registro honesto sobre ele é o seguinte, e vale ter a resposta pronta caso a pergunta apareça. Inexiste hoje buscador ou assistente relevante que consuma esse arquivo, e o Google já declarou publicamente que o ignora na Busca. A analogia usada por John Mueller compara o arquivo à antiga meta tag de keywords, que o site declara e ninguém lê.</p>
+<p class="corpo">A recomendação, portanto, é mantê-lo. O custo é nulo, o risco é nulo, e existe chance real de adoção futura em camadas agênticas. O que ele jamais deve receber é orçamento de otimização ou lugar em meta de resultado, porque o valor concreto está inteiramente nas outras duas camadas: o <code>robots.txt</code> acima, que libera o acesso, e o conteúdo estruturado, que é o que efetivamente vira citação.</p>
+<div class="box a"><h4>Um ajuste de baixo custo, se quiserem</h4>
+<p>O arquivo lista apenas cinco itens por seção, que é o limite padrão do plugin. Entre os posts listados aparecem quatro das dez páginas mais citadas por assistentes hoje, e ficam de fora o checklist de documentos para habilitação e o artigo de fases da licitação, que ocupam o segundo e o terceiro lugar da tabela anterior.</p>
+<p>Ampliar o limite no painel do Yoast, ou fixar manualmente as dez páginas de maior citação, alinha o arquivo ao que o domínio tem de mais forte. É trabalho de quinze minutos, e a expectativa correta de retorno é nenhuma no curto prazo.</p></div>
+</div></section>
+<section id="s7"><div class="wrap">
+<p class="eyebrow">11 · A fronteira do próximo ciclo</p>
+<h2>O informacional chegou perto do teto. O transacional mal começou.</h2>
+<p class="lead">A base de 332 termos tem 120 colocações no top 3 em intenção informacional e nenhuma em intenção transacional. Isso é o retrato de uma estratégia que atacou primeiro o território de maior volume e menor dificuldade. O território seguinte está identificado e tem tamanho declarado.</p>
+<div class="nums">
+<div><div class="v">20</div><div class="k">termos transacionais<br>no painel de hoje</div></div>
+<div><div class="v">141.230</div><div class="k">buscas por mês<br>que esses termos somam</div></div>
+<div><div class="v">3</div><div class="k">deles no top 10<br>posição mediana <b>16,5</b></div></div>
+<div><div class="v">23</div><div class="k">termos de alto volume<br>fora do top 10 · <b>309.900</b> buscas</div></div>
+</div>
+
+<h3>Onde o volume está parado</h3>
+<p class="corpo">Vinte e três termos monitorados somam 309.900 buscas mensais e aparecem entre a décima primeira e a quinquagésima posição. Cada linha já tem página no site, com histórico de indexação e sinal acumulado, o que significa que a frente é de fortalecimento em vez de criação.</p>
+<div class="tw"><table>
+<thead><tr><th>Termo</th><th class="n">Posição</th><th class="n">Volume/mês</th><th class="n">Dific.</th><th>Página que ranqueia</th></tr></thead>
+<tbody><tr><td>pncp</td><td class="n">11º</td><td class="n">90.500</td><td class="n">29</td><td class="u">/o-que-e-pncp/</td></tr><tr><td>portal de compras publicas</td><td class="n">19º</td><td class="n">49.500</td><td class="n">63</td><td class="u">/portais-de-compras-publicas-quais-sao-os-principais-para-licitacoes/</td></tr><tr><td>bll compras</td><td class="n">13º</td><td class="n">49.500</td><td class="n">36</td><td class="u">/bll-compras-guia-para-licitantes/</td></tr><tr><td>certidão negativa de débitos trabalhistas</td><td class="n">12º</td><td class="n">27.100</td><td class="n">31</td><td class="u">/certidao-negativa-debitos-trabalhistas/</td></tr><tr><td>lei de licitações</td><td class="n">26º</td><td class="n">18.100</td><td class="n">55</td><td class="u">/leis-de-licitacao/</td></tr><tr><td>compras publicas</td><td class="n">14º</td><td class="n">14.800</td><td class="n">60</td><td class="u">/portais-de-compras-publicas-quais-sao-os-principais-para-licitacoes/</td></tr><tr><td>portal de compras públicas</td><td class="n">23º</td><td class="n">14.800</td><td class="n">69</td><td class="u">/portais-de-compras-publicas-quais-sao-os-principais-para-licitacoes/</td></tr><tr><td>lei das licitações</td><td class="n">22º</td><td class="n">5.400</td><td class="n">47</td><td class="u">/leis-de-licitacao/</td></tr><tr><td>dispensa de licitação</td><td class="n">11º</td><td class="n">4.400</td><td class="n">15</td><td class="u">/dispensa-de-licitacao/</td></tr><tr><td>inexigibilidade de licitação</td><td class="n">16º</td><td class="n">4.400</td><td class="n">20</td><td class="u">/inexigibilidade-de-licitacao-na-nova-lei-de-licitacao/</td></tr><tr><td>atestado de capacidade técnica</td><td class="n">12º</td><td class="n">4.400</td><td class="n">18</td><td class="u">/atestado-de-capacidade-tecnica-pode-ser-emitido-por-pessoa-fisica/</td></tr><tr><td>8666/93</td><td class="n">36º</td><td class="n">3.600</td><td class="n">27</td><td class="u">/lei-8666/</td></tr><tr><td>licitações-e</td><td class="n">16º</td><td class="n">3.600</td><td class="n">51</td><td class="u">/</td></tr><tr><td>licitação lei</td><td class="n">16º</td><td class="n">3.600</td><td class="n">56</td><td class="u">/quais-sao-as-modalidades-de-licitacao/</td></tr></tbody></table></div>
+<p class="cap">Termos com mais de mil buscas mensais e posição fora do top 10, leitura de 24 de agosto de 2026. Dificuldade na escala de 0 a 100 do painel.</p>
+
+<h3>As quatro frentes do próximo trimestre</h3>
+<p class="corpo">Uma delas consome orçamento editorial. As outras três trabalham sobre página que já existe, e é aí que está o retorno por hora disponível.</p>
+<div class="tw"><table>
+<thead><tr><th>Frente</th><th>O que é</th><th class="n">Custa artigo?</th><th>Retorno e prazo</th></tr></thead>
+<tbody>
+<tr><td><b>1 · Bloco utilitário nas páginas de sistema</b></td><td>Acesso direto no topo de <code>/o-que-e-pncp/</code>, <code>/o-que-e-sicaf-e-como-se-cadastrar/</code>, <code>/bll-compras-guia-para-licitantes/</code> e <code>/portal-de-compras-publicas-…/</code>, com o caminho que a pessoa foi buscar e a oferta do ConLicitação ao lado. Converte aparição navegacional em atalho.</td><td class="n">Não</td><td><b>Muito alto</b><br>4 a 6 semanas</td></tr>
+<tr><td><b>2 · Reescrita de title e descrição</b></td><td>As trinta páginas com mais de 20 mil impressões e posição melhor que 10, começando pelas dez maiores, com a linguagem da consulta que mais aparece em cada uma.</td><td class="n">Não</td><td><b>Alto</b><br>3 a 5 semanas</td></tr>
+<tr><td><b>3 · Ligação interna dos 23 termos parados</b></td><td>Cada uma das páginas da tabela acima recebe link contextual dos artigos estruturais que já estão no top 3 do mesmo cluster, com âncora descritiva. Transferência de sinal dentro do próprio domínio.</td><td class="n">Não</td><td><b>Médio</b><br>6 a 10 semanas</td></tr>
+<tr><td><b>4 · Peças novas de intenção transacional</b></td><td>Conteúdo para quem já decidiu participar, entre como encontrar edital aberto por segmento, como montar a primeira proposta, o que a empresa precisa ter antes do primeiro pregão. Uma peça nova e uma consolidação por mês, alternadas.</td><td class="n">Sim</td><td><b>Médio</b><br>3 a 6 meses</td></tr>
+</tbody></table></div>
+
+<div class="box"><h4>Por que quase metade do orçamento editorial vai para atualização</h4>
+<p>Página que já existe carrega histórico de indexação, links recebidos e sinais de engajamento acumulados. Página nova começa do zero e leva de seis a doze meses para amadurecer.</p>
+<p>Com a capacidade de cinco peças por semana, dá para atacar as quatro frentes ao mesmo tempo, e a divisão das vinte entregas mensais está desenhada na seção 12. Nove delas trabalham sobre acervo existente e devolvem movimento em semanas, enquanto as onze restantes constroem território novo.</p></div>
+</div></section>
+<section id="s7c"><div class="wrap">
+<p class="eyebrow">12 · Calendário editorial</p>
+<h2>Vinte peças por mês, distribuídas por onde o dado aponta</h2>
+<p class="lead">A capacidade de cinco peças por semana muda completamente o desenho. Com vinte entregas mensais, dá para atacar simultaneamente as quatro frentes que este relatório identificou, e ainda sobra folga para pauta de oportunidade. A distribuição abaixo parte dos números das seções anteriores, e nunca de volume genérico de palavra-chave.</p>
+
+<h3>A divisão das vinte peças</h3>
+<div class="tw"><table>
+<thead><tr><th class="n">Peças<br>por mês</th><th>Faixa</th><th>De onde sai a pauta</th><th>Métrica que reage e quando</th></tr></thead>
+<tbody>
+<tr><td class="n"><b>6</b></td><td><b>Atualização de acervo que já colhe</b></td><td>As 152 páginas citadas por assistentes e as 30 páginas de maior impressão do anexo A1. Prioridade para quem já é fonte de IA, porque atualizar ativo citado protege citação existente.</td><td>CTR e citação. 4 a 8 semanas.</td></tr>
+<tr><td class="n"><b>5</b></td><td><b>Intenção transacional</b></td><td>Os 20 termos transacionais com posição mediana 16,5 e os 23 termos de alto volume do anexo A3. Território com 141.230 buscas mensais e três colocações no top 10.</td><td>Termos transacionais no top 10. 3 a 6 meses.</td></tr>
+<tr><td class="n"><b>4</b></td><td><b>Temas de IA em aberto</b></td><td>Os 46 temas do setor em que concorrente ou fonte oficial já é citado. Cada peça segue o método que produziu as dez páginas mais citadas de hoje.</td><td>Menções no painel de IA. 2 a 4 meses.</td></tr>
+<tr><td class="n"><b>3</b></td><td><b>Consolidação por canibalização</b></td><td>Amostragem das 2.197 páginas rastreadas sem indexação, agrupadas por proximidade temática com artigo estrutural que já está em top 3.</td><td>Páginas indexadas, hoje 940. 8 a 12 semanas.</td></tr>
+<tr><td class="n"><b>2</b></td><td><b>Ponte com o projeto programático</b></td><td>Tema regional e setorial que conecta artigo do site principal às páginas de estado e de segmento do licitacaopublica.com.br.</td><td>Sessões de referência entre os domínios. 6 a 10 semanas.</td></tr>
+<tr class="tot"><td class="n">20</td><td>Total mensal</td><td>Cinco por semana, com quatro semanas cheias</td><td>—</td></tr>
+</tbody></table></div>
+
+<div class="box"><h4>A lógica da divisão</h4>
+<p>Nove das vinte peças, entre atualização e consolidação, trabalham sobre página que já existe. Essa metade responde em semanas, porque carrega histórico de indexação e links recebidos. As outras onze constroem território novo e amadurecem em meses.</p>
+<p>A proporção protege o relatório do mês seguinte. Um calendário inteiramente novo entregaria zero movimento em outubro e todo o resultado em janeiro. A mistura entrega leitura contínua, e é ela que permite ajustar rota antes do fim do trimestre.</p></div>
+
+<h3>Como cada peça é escolhida dentro da faixa</h3>
+<div class="tw"><table>
+<thead><tr><th>Faixa</th><th>Critério de ordenação</th><th>Corte</th></tr></thead>
+<tbody>
+<tr><td>Atualização de acervo</td><td>Citações em prompt de IA, depois impressões no trimestre, depois distância entre o CTR da página e os 3,79% do artigo de certidão</td><td>Página com menos de 10 mil impressões fica para o ciclo seguinte</td></tr>
+<tr><td>Intenção transacional</td><td>Volume mensal dividido pela dificuldade, priorizando dificuldade abaixo de 35</td><td>Termo com dificuldade acima de 60 entra apenas como seção interna de peça maior</td></tr>
+<tr><td>Temas de IA em aberto</td><td>Proximidade com tema em que a marca já tem visibilidade, porque expandir vizinhança rende mais que abrir frente isolada</td><td>Tema com volume vindo de cauda genérica fica de fora</td></tr>
+<tr><td>Consolidação</td><td>Quantidade de páginas do grupo somada à sobreposição de intenção com artigo que já está em top 3</td><td>Grupo com menos de três páginas vira atualização simples</td></tr>
+<tr><td>Ponte programática</td><td>Estados e segmentos com maior volume de edital ativo no projeto irmão</td><td>Segmento sem página correspondente no licitacaopublica fica de fora</td></tr>
+</tbody></table></div>
+
+<h3>O mês de setembro, peça a peça</h3>
+<div class="tw"><table>
+<thead><tr><th class="n">Sem.</th><th>Pauta</th><th>Faixa</th><th>Por que esta</th></tr></thead>
+<tbody>
+<tr class="grp"><td colspan="4">Semana 1 · proteger o que já é citado</td></tr>
+<tr><td class="n">1</td><td>Atualizar <code>/lei-14133-atualizada/</code></td><td>Acervo</td><td>Fonte em 72 perguntas de IA, o maior ativo de citação do domínio. Revisão de vigência e de valores.</td></tr>
+<tr><td class="n">1</td><td>Atualizar <code>/checklist-de-documentos-para-habilitacao-em-licitacao/</code></td><td>Acervo</td><td>Segundo maior ativo de citação, com 49 perguntas.</td></tr>
+<tr><td class="n">1</td><td>Reescrever topo de <code>/o-que-e-pncp/</code> com bloco utilitário</td><td>Acervo</td><td>418 mil impressões em primeira página com 0,07% de clique. Maior reserva isolada do domínio.</td></tr>
+<tr><td class="n">1</td><td>Como encontrar edital aberto no seu segmento</td><td>Transacional</td><td>Abre a frente transacional e liga ao projeto programático.</td></tr>
+<tr><td class="n">1</td><td>Consolidar grupo de páginas antigas sobre modalidades</td><td>Consolidação</td><td>Primeira amostragem das páginas rastreadas sem indexação.</td></tr>
+<tr class="grp"><td colspan="4">Semana 2 · converter aparição em atalho</td></tr>
+<tr><td class="n">2</td><td>Bloco utilitário em <code>/o-que-e-sicaf-e-como-se-cadastrar/</code></td><td>Acervo</td><td>261 mil impressões, posição 5,99, taxa de 0,19%.</td></tr>
+<tr><td class="n">2</td><td>Bloco utilitário em <code>/portal-de-compras-publicas-…/</code></td><td>Acervo</td><td>299 mil impressões com 0,10% de clique.</td></tr>
+<tr><td class="n">2</td><td>O que a empresa precisa ter antes do primeiro pregão</td><td>Transacional</td><td>Consulta de quem já decidiu participar, dificuldade baixa.</td></tr>
+<tr><td class="n">2</td><td>Cotação eletrônica governamental na prática</td><td>Tema de IA</td><td>Tema com menção registrada e visibilidade 19, vizinho de território já ocupado.</td></tr>
+<tr><td class="n">2</td><td>Licitações de software e serviços de TI</td><td>Tema de IA</td><td>Visibilidade 29 com dificuldade 10. Melhor relação de retorno do painel.</td></tr>
+<tr class="grp"><td colspan="4">Semana 3 · abrir território transacional</td></tr>
+<tr><td class="n">3</td><td>Bloco utilitário em <code>/bll-compras-guia-para-licitantes/</code></td><td>Acervo</td><td>130 mil impressões, posição 7,94.</td></tr>
+<tr><td class="n">3</td><td>Como montar a primeira proposta e o que ela precisa conter</td><td>Transacional</td><td>Núcleo da intenção transacional.</td></tr>
+<tr><td class="n">3</td><td>Quanto custa participar de uma licitação</td><td>Transacional</td><td>Consulta de decisão comercial sem cobertura no acervo atual.</td></tr>
+<tr><td class="n">3</td><td>Licitações em Santa Catarina e no Paraná</td><td>Ponte</td><td>Estados com página correspondente no projeto irmão.</td></tr>
+<tr><td class="n">3</td><td>Consolidar grupo de páginas sobre certidões</td><td>Consolidação</td><td>Cluster de maior CTR do domínio, com páginas antigas dispersas.</td></tr>
+<tr class="grp"><td colspan="4">Semana 4 · vizinhança de IA e fechamento</td></tr>
+<tr><td class="n">4</td><td>CatMAT e CatSER na prática do licitante</td><td>Tema de IA</td><td>Tema com menção registrada, dificuldade 15.</td></tr>
+<tr><td class="n">4</td><td>Adjudicação e homologação, o que muda para o vencedor</td><td>Tema de IA</td><td>Visibilidade 20 com menção existente. Expansão de vizinhança.</td></tr>
+<tr><td class="n">4</td><td>Atualizar <code>/as-fases-da-licitacao-na-nova-lei-de-licitacao/</code></td><td>Acervo</td><td>Terceiro ativo de citação, com 43 perguntas.</td></tr>
+<tr><td class="n">4</td><td>Atualizar <code>/o-que-e-pregao-e-como-ele-funciona/</code></td><td>Acervo</td><td>Quarto ativo de citação e 101 mil impressões.</td></tr>
+<tr><td class="n">4</td><td>Consolidar grupo de páginas sobre dispensa e inexigibilidade</td><td>Consolidação</td><td>Tema com duas páginas fortes e cauda antiga sobreposta.</td></tr>
+</tbody></table></div>
+
+<div class="box a"><h4>Ritmo, e o que ele exige de estrutura</h4>
+<p>Vinte peças mensais só sustentam qualidade com pauta decidida antes do mês começar. A proposta é fechar o calendário do mês seguinte na última semana de cada mês, usando a leitura do relatório como fonte única de priorização.</p>
+<p>Vale também um teto de segurança. Peça de atualização e de consolidação precisa de aprovação de conteúdo do especialista quando toca base legal, e esse é o gargalo real do ritmo. Reservar as peças de tema de IA e de ponte programática para as semanas de maior disponibilidade da equipe jurídica evita fila.</p></div>
+</div></section>
+<section id="s8"><div class="wrap">
+<p class="eyebrow">13 · Dados estruturados · inventário</p>
+<h2>A camada de identidade já está construída, e ela é incomum no setor</h2>
+<p class="lead">A leitura foi feita sobre o HTML servido em produção de três páginas representativas: a home, a listagem do blog e um artigo recém-publicado. O primeiro registro importante é que toda a marcação sai renderizada pelo servidor, dentro do HTML, e atravessa a camada de cache do NitroPack sem depender de JavaScript. Rastreador sem execução de script continua enxergando o schema inteiro, e isso vale tanto para o Googlebot quanto para os rastreadores de assistente.</p>
+
+<h3>O que cada página emite hoje</h3>
+<div class="tw"><table>
+<thead><tr><th>Nó</th><th>Tipo</th><th><code>@id</code></th><th>Origem</th><th class="n">Situação</th></tr></thead>
+<tbody>
+<tr class="grp"><td colspan="5">Home · conlicitacao.com.br/</td></tr>
+<tr><td>Organização</td><td>Organization</td><td class="u">/#organization</td><td>Bloco custom</td><td class="n"><span class="sev ok">completo</span></td></tr>
+<tr><td>Site</td><td>WebSite</td><td class="u">/#website</td><td>Bloco custom</td><td class="n"><span class="sev ok">completo</span></td></tr>
+<tr><td>Página</td><td>WebPage</td><td class="u">/#webpage</td><td>Bloco custom</td><td class="n"><span class="sev ok">completo</span></td></tr>
+<tr><td>Serviço</td><td>Service</td><td class="u">/#service</td><td>Bloco custom</td><td class="n"><span class="sev ok">10 ofertas</span></td></tr>
+<tr><td>Perguntas frequentes</td><td>FAQPage</td><td class="u">/#faq</td><td>Bloco custom</td><td class="n"><span class="sev ok">8 · confere</span></td></tr>
+<tr><td>Organização</td><td>Corporation</td><td class="u">#Organization</td><td>Padrão do plugin</td><td class="n"><span class="sev s2">consolidar</span></td></tr>
+<tr><td>Site</td><td>WebSite</td><td class="u">#website</td><td>Padrão do plugin</td><td class="n"><span class="sev s2">consolidar</span></td></tr>
+<tr><td>Navegação</td><td>SiteNavigationElement</td><td class="u">20 nós</td><td>Padrão do plugin</td><td class="n"><span class="sev ok">válido</span></td></tr>
+<tr class="grp"><td colspan="5">Artigo · /inteligencia-artificial-para-licitacoes/</td></tr>
+<tr><td>Trilha</td><td>BreadcrumbList</td><td class="u">…/#breadcrumb</td><td>Padrão do plugin</td><td class="n"><span class="sev ok">confere</span></td></tr>
+<tr><td>Perguntas frequentes</td><td>FAQPage</td><td class="u">…/#FAQPage</td><td>Bloco do editor</td><td class="n"><span class="sev ok">5 · confere</span></td></tr>
+<tr><td>Vídeo</td><td>VideoObject</td><td class="u">…/#videoobject</td><td>Padrão do plugin</td><td class="n"><span class="sev s2">alinhar</span></td></tr>
+<tr><td>Artigo</td><td>Article</td><td class="u">sem <code>@id</code></td><td>Padrão do plugin</td><td class="n"><span class="sev s0">preencher</span></td></tr>
+<tr><td>Perfil de autoria</td><td>ProfilePage</td><td class="u">/author/…/#profilepage</td><td>Bloco custom</td><td class="n"><span class="sev ok">completo</span></td></tr>
+<tr class="grp"><td colspan="5">Listagem · /blog/</td></tr>
+<tr><td>Lista de posts</td><td>ItemList</td><td class="u">sem <code>@id</code></td><td>Padrão do plugin</td><td class="n"><span class="sev ok">9 itens</span></td></tr>
+<tr><td>Vídeo do último post</td><td>VideoObject</td><td class="u">…/inteligencia-artificial…/#videoobject</td><td>Padrão do plugin</td><td class="n"><span class="sev s2">restringir</span></td></tr>
+</tbody></table></div>
+<p class="cap">Leitura do HTML de produção em 24 de agosto de 2026. "Bloco custom" indica marcação escrita à mão pela operação; "padrão do plugin" indica saída automática do SASWP.</p>
+
+<h3>Sete coisas que já estão certas e merecem registro</h3>
+<ol class="ach">
+<li><b>Organização com identidade rara de encontrar.</b> O nó Organization declara razão social, CNPJ, telefone, endereço postal completo, ano de fundação, ponto de contato com idioma e área atendida, mais 32 entradas em <code>knowsAbout</code> e quatro departamentos vinculados por URL própria, entre Jurídico ConLicitação, Instituto Licitar, ConLicitantes e ConLicita Go. É a camada de maior retorno defensável em desambiguação de entidade, e ela está de pé.</li>
+<li><b>Serviço com catálogo de dez ofertas.</b> O nó Service na home descreve banco de dados, boletins, gestão de documentos, gerenciamento, monitoramento de chat, análise de mercado, análise de concorrentes, consultoria jurídica, assessoria cadastral e ConLicita IA. Cada oferta tem nome e descrição próprios. É o que permite a um sistema de recuperação responder "o que o ConLicitação faz" sem inventar.</li>
+<li><b>FAQ correspondendo ao conteúdo visível.</b> As oito perguntas da home e as cinco do artigo existem no texto da página, com a mesma redação. Marcação que descola do visível é pior que marcação ausente, e esse risco inexiste aqui.</li>
+<li><b>Trilha de navegação com correspondência visual.</b> O BreadcrumbList do artigo reproduz a trilha que aparece na tela, com três níveis e categoria editorial correta.</li>
+<li><b>Article como tipo principal, em vez de BlogPosting.</b> Decisão da operação, mantida com consistência. Article é o tipo mais amplo e o que o Google documenta para elegibilidade.</li>
+<li><b>Diretivas de indexação abertas ao máximo.</b> Todas as páginas servem <code>max-snippet:-1</code>, <code>max-image-preview:large</code> e <code>max-video-preview:-1</code>. É a configuração que autoriza o Google a usar trecho de qualquer tamanho no resumo gerado, e ela é pré-requisito da citação medida na seção 06.</li>
+<li><b>Canônica correta e única em todas as páginas conferidas.</b> Sem conflito entre plugin de SEO e tema, sem parâmetro vazando para a tag.</li>
+</ol>
+
+<div class="box"><h4>O que o inventário revela sobre o próximo passo</h4>
+<p>A construção manual feita nos últimos ciclos entregou uma camada de identidade que a maioria dos concorrentes do setor deixa a descoberto. O que abre agora é uma oportunidade de arrumação, e ela nasce de convivência: o bloco escrito à mão e a saída automática do plugin descrevem as mesmas duas entidades ao mesmo tempo, com identificadores diferentes.</p>
+<p>Resolver isso é trabalho de meia hora de desenvolvimento e tem o maior retorno da lista, porque unifica o sinal de marca justamente na camada que os assistentes usam para decidir de quem estão falando.</p></div>
+</div></section>
+<section id="s9"><div class="wrap">
+<p class="eyebrow">14 · Dados estruturados · entregas</p>
+<h2>Quatro ajustes que consolidam a entidade e destravam o Article</h2>
+<p class="lead">Estão em ordem de impacto. O primeiro vale por si só; os outros três são de esforço baixo e entram no mesmo lote de publicação.</p>
+
+<h3>Entrega 1 · Um identificador por entidade</h3>
+<p class="corpo">Hoje as mesmas duas entidades saem com dois identificadores cada, porque o bloco escrito à mão e a saída automática do plugin convivem na mesma página. A diferença está na barra final e na caixa da letra, e para o buscador isso significa quatro entidades em vez de duas.</p>
+<div class="tw"><table>
+<thead><tr><th>Entidade</th><th>Identificador do plugin</th><th>Identificador do bloco custom</th><th>Divergência</th></tr></thead>
+<tbody>
+<tr><td>Organização</td><td class="u">https://conlicitacao.com.br#Organization</td><td class="u">https://conlicitacao.com.br/#organization</td><td>Barra final, caixa da letra e tipo declarado (<code>Corporation</code> contra <code>Organization</code>)</td></tr>
+<tr><td>Site</td><td class="u">https://conlicitacao.com.br#website</td><td class="u">https://conlicitacao.com.br/#website</td><td>Barra final</td></tr>
+</tbody></table></div>
+<p class="corpo">Há ainda três divergências menores dentro do próprio bloco custom, todas resolvidas pela mesma consolidação. O identificador <code>/#logo</code> aponta para o avatar quadrado de 300 pixels em uma página e para o logotipo horizontal em outra; <code>alternateName</code> traz "Con Licitação, ConLicitacao, Plataforma ConLicitação" na home e "Grupo ConLicitação, Redação ConLicitação" no artigo; e <code>sameAs</code> lista quatro perfis na home contra onze no artigo.</p>
+<p class="corpo">A correção é emitir a organização e o site uma única vez por página, com um identificador só, e fazer todos os demais nós apontarem para ele por referência. O identificador recomendado é o que já está no bloco custom, com barra e em caixa baixa, porque é o que o <code>ProfilePage.isPartOf</code> já referencia e o que corresponde à canônica da home.</p>
+
+<h4>Bloco de identidade · emitir uma vez por página</h4>
+<pre><code>{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://conlicitacao.com.br/#organization",
+      "name": "ConLicitação",
+      "legalName": "Consórcio Nacional de Licitação Hqz Ltda",
+      "alternateName": [
+        "Con Licitação",
+        "ConLicitacao",
+        "Grupo ConLicitação",
+        "Plataforma ConLicitação",
+        "Redação ConLicitação"
+      ],
+      "url": "https://conlicitacao.com.br/",
+      "foundingDate": "1999",
+      "slogan": "O maior portal de licitações para fornecedores do Brasil",
+      "taxID": "03.635.879/0001-36",
+      "telephone": "+55-0800-11-14133",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://conlicitacao.com.br/#logo",
+        "url": "https://conlicitacao.com.br/wp-content/uploads/2023/01/logo-cnl-azul-2024.png",
+        "contentUrl": "https://conlicitacao.com.br/wp-content/uploads/2023/01/logo-cnl-azul-2024.png",
+        "width": 496,
+        "height": 80,
+        "caption": "ConLicitação"
+      },
+      "image": { "@id": "https://conlicitacao.com.br/#logo" },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Estrada do Jaguaré, 422",
+        "addressLocality": "São Paulo",
+        "addressRegion": "SP",
+        "postalCode": "05525-080",
+        "addressCountry": "BR"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+55-0800-11-14133",
+        "contactType": "customer support",
+        "areaServed": "BR",
+        "availableLanguage": "pt-BR"
+      },
+      "sameAs": [
+        "https://br.linkedin.com/company/conlicitacao",
+        "https://www.instagram.com/conlicitacao/",
+        "https://www.youtube.com/grupoconlicitacao",
+        "https://www.facebook.com/conlicitacao/",
+        "https://x.com/conlicitacao",
+        "https://institutolicitar.com.br/",
+        "https://conlicitantes.com.br/",
+        "https://conlicitago.com.br/",
+        "https://juridico.conlicitacao.com.br/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://conlicitacao.com.br/#website",
+      "url": "https://conlicitacao.com.br/",
+      "name": "ConLicitação",
+      "alternateName": "Plataforma de Licitações ConLicitação",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "https://conlicitacao.com.br/#organization" }
+    }
+  ]
+}</code></pre>
+<p class="cap">As propriedades <code>knowsAbout</code>, <code>hasOfferCatalog</code> e <code>department</code>, que já existem no bloco atual, seguem no mesmo nó e foram omitidas acima apenas para manter o exemplo legível. O logotipo escolhido é o horizontal do cabeçalho, com dimensões declaradas, e essa é a única decisão do bloco que pede confirmação de vocês.</p>
+
+<div class="box a"><h4>Como aplicar sem quebrar o que funciona</h4>
+<p>A ordem importa. Primeiro desativar a saída automática de Organization e de WebSite no painel do plugin, que é onde nascem os identificadores sem barra. Depois publicar o bloco acima como schema global. Por último conferir uma página de cada tipo no Schema Markup Validator, procurando por um nó Organization e um nó WebSite, e nunca dois.</p>
+<p>Nada além desses dois tipos sai do plugin nessa mudança. SiteNavigationElement, BreadcrumbList, ItemList e VideoObject continuam sendo gerados normalmente.</p></div>
+
+<h3>Entrega 2 · Preencher o Article da página de artigo</h3>
+<p class="corpo">A saída automática do plugin entrega, na página de artigo, um nó Article com a estrutura correta e todos os valores em branco: <code>headline</code>, <code>datePublished</code>, <code>author.name</code>, <code>articleBody</code> e as demais propriedades saem como texto vazio. O conteúdo existe na página e existe nas metatags Open Graph da mesma página, o que indica configuração de mapeamento do plugin em vez de ausência de dado.</p>
+<p class="corpo">Vale registrar que a página segue elegível e ranqueando bem sem isso, porque o Google lê o conteúdo visível de qualquer forma. O ganho da correção é de compreensão de entidade e de autoria, que é a camada que os assistentes usam para decidir a quem atribuir a informação.</p>
+<p class="corpo">O mesmo nó carrega hoje um <code>speakable</code> em <code>xpath</code> apontando para o <code>title</code> e para a meta description dentro do <code>head</code>. A propriedade exige conteúdo visível, e a correção é trocar para <code>cssSelector</code> mirando o bloco de resumo do artigo.</p>
+
+<h4>Article e vídeo da página · substitui o nó vazio</h4>
+<pre><code>{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://conlicitacao.com.br/inteligencia-artificial-para-licitacoes/#article",
+      "url": "https://conlicitacao.com.br/inteligencia-artificial-para-licitacoes/",
+      "mainEntityOfPage": "https://conlicitacao.com.br/inteligencia-artificial-para-licitacoes/",
+      "headline": "Inteligência artificial para licitações | o que ela faz, onde ela falha e o que diz a lei",
+      "description": "Entenda o que a inteligência artificial para licitações já faz, quais riscos jurídicos ela cria e o que muda no futuro das licitações.",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-08-11T21:20:42-03:00",
+      "dateModified": "2026-08-11T21:32:39-03:00",
+      "articleSection": "Processo Licitatório",
+      "author": { "@id": "https://conlicitacao.com.br/#organization" },
+      "publisher": { "@id": "https://conlicitacao.com.br/#organization" },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://conlicitacao.com.br/wp-content/uploads/2025/01/Futuro-das-licitacoes.jpeg",
+        "width": 1216,
+        "height": 832
+      },
+      "video": { "@id": "https://conlicitacao.com.br/inteligencia-artificial-para-licitacoes/#videoobject" },
+      "isPartOf": { "@id": "https://conlicitacao.com.br/#website" },
+      "about": [
+        { "@type": "Thing", "name": "Inteligência artificial aplicada a licitações" },
+        { "@type": "Thing", "name": "Lei nº 14.133/2021" },
+        { "@type": "Thing", "name": "Sanções administrativas em licitação" }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [ ".wp-block-heading", ".wp-block-list" ]
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://conlicitacao.com.br/inteligencia-artificial-para-licitacoes/#videoobject",
+      "name": "A Inteligência Artificial pode ser uma grande aliada de quem atua com compras públicas.",
+      "description": "Debate jurídico do ConLicitação sobre o uso de inteligência artificial na rotina de licitações e o risco sancionatório de peças com fundamento inexistente.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/xpCx-78ikTg/hqdefault.jpg",
+      "uploadDate": "PREENCHER_COM_A_DATA_DE_PUBLICACAO_NO_YOUTUBE",
+      "contentUrl": "https://www.youtube.com/watch?v=xpCx-78ikTg",
+      "embedUrl": "https://www.youtube.com/embed/xpCx-78ikTg",
+      "publisher": { "@id": "https://conlicitacao.com.br/#organization" },
+      "isPartOf": { "@id": "https://conlicitacao.com.br/inteligencia-artificial-para-licitacoes/#article" }
+    }
+  ]
+}</code></pre>
+<p class="cap"><code>PREENCHER_COM_A_DATA_DE_PUBLICACAO_NO_YOUTUBE</code> é o único campo que depende de dado externo. O formato é <code>2026-08-05T14:30:00-03:00</code> e o valor está na página do vídeo no canal.</p>
+
+<h3>Entrega 3 · Alinhar o VideoObject ao vídeo</h3>
+<p class="corpo">O nó de vídeo tem quatro pontos de alinhamento com o conteúdo real, todos visíveis na comparação entre o bloco acima e o que está no ar hoje.</p>
+<div class="tw"><table>
+<thead><tr><th>Propriedade</th><th>Como sai hoje</th><th>Comportamento esperado</th></tr></thead>
+<tbody>
+<tr><td><code>uploadDate</code></td><td>Data de publicação do artigo</td><td>Data real de publicação do vídeo no canal. É a propriedade que o Google usa para ordenar resultado de vídeo.</td></tr>
+<tr><td><code>embedUrl</code></td><td>Endereço de assistir, <code>watch?v=</code></td><td>Endereço de incorporação, <code>/embed/</code>. É o que o iframe da página realmente carrega.</td></tr>
+<tr><td><code>author</code></td><td><code>Person</code> com nome ConLicitação</td><td><code>publisher</code> referenciando a organização. A marca é entidade jurídica, e declará-la como pessoa cria um terceiro nó concorrendo com os outros dois.</td></tr>
+<tr><td><code>transcript</code></td><td>Texto integral do artigo</td><td>Transcrição do que é falado no vídeo, ou a propriedade sai. O artigo e a fala do vídeo são conteúdos diferentes, e a divergência é o tipo de coisa que a validação de qualidade pega.</td></tr>
+</tbody></table></div>
+<p class="corpo">A transcrição real existe, foi usada como insumo na atualização deste artigo e pode voltar para a propriedade em vez de sair. Fica a critério de vocês. Manter a transcrição verdadeira agrega, e o corpo do artigo no lugar dela apenas ocupa espaço.</p>
+
+<h3>Entrega 4 · Restringir o nó de vídeo à página do post</h3>
+<p class="corpo">A listagem em <code>/blog/</code> serve hoje o VideoObject completo do último artigo publicado, com identificador apontando para a página do post e com a transcrição inteira. A listagem deixa esse vídeo de fora da tela, e o nó descreve conteúdo de outro endereço.</p>
+<p class="corpo">O ajuste é uma opção do próprio plugin, na definição de onde cada tipo de schema é aplicado: o VideoObject passa a sair apenas em post individual. O ItemList da listagem, que descreve os nove posts exibidos, continua como está e é a marcação correta para aquela página.</p>
+
+<h3>O que fica de fora, e por quê</h3>
+<div class="tw"><table>
+<thead><tr><th>Tipo cogitado</th><th>Decisão</th><th>Fundamento</th></tr></thead>
+<tbody>
+<tr><td><code>SearchAction</code> no WebSite</td><td>Fora</td><td>A caixa de pesquisa de links de site foi encerrada pelo Google em novembro de 2024. A propriedade valida e não gera formato nenhum.</td></tr>
+<tr><td><code>FAQPage</code> em páginas novas</td><td>Manter onde já existe, sem expandir por causa de formato</td><td>O resultado enriquecido de FAQ acabou em 7 de maio de 2026. O valor migrou para o conteúdo visível, que a operação já escreve. A marcação segue porque descreve a página.</td></tr>
+<tr><td><code>Product</code> ou <code>Offer</code> com preço nos planos</td><td>Fora por ora</td><td>A página de planos não exibe preço em texto visível. Marcação com preço que a página não mostra é divergência, e o risco supera o ganho.</td></tr>
+<tr><td><code>Review</code> ou <code>AggregateRating</code></td><td>Fora</td><td>Avaliação precisa vir de fonte real e verificável, e review da própria marca sobre si mesma é vedado pela política.</td></tr>
+<tr><td>Marcação "especial para IA" e <code>llms.txt</code></td><td>Fora</td><td>Nenhum tipo, propriedade ou arquivo existe para esse fim. O guia do Google para busca generativa é explícito, e o arquivo é ignorado pela Busca.</td></tr>
+</tbody></table></div>
+
+<h3>Checklist de validação antes de publicar</h3>
+<div class="tw"><table>
+<thead><tr><th>Verificação</th><th>Ferramenta</th><th>Resultado esperado</th></tr></thead>
+<tbody>
+<tr><td>JSON sintaticamente válido</td><td>Validador de JSON</td><td>Sem erro de vírgula, aspas ou chave</td></tr>
+<tr><td>Validade Schema.org</td><td>Schema Markup Validator</td><td>Zero erro; avisos de propriedade recomendada são aceitáveis</td></tr>
+<tr><td>Um nó Organization e um nó WebSite por página</td><td>Schema Markup Validator</td><td>Contagem exata de um cada</td></tr>
+<tr><td>Elegibilidade a resultado enriquecido</td><td>Rich Results Test</td><td>Artigo e Vídeo detectados; FAQPage não aparece, e isso é esperado desde maio de 2026</td></tr>
+<tr><td>Marcação chegando ao rastreador</td><td>Inspeção de URL, HTML renderizado</td><td>Blocos presentes no HTML servido, com a camada de cache ativa</td></tr>
+<tr><td>Correspondência com o visível</td><td>Leitura da página</td><td>Toda pergunta, data, trilha e nome do schema existem na tela</td></tr>
+</tbody></table></div>
+
+<div class="box d"><h4>Expectativa calibrada, para levar à reunião</h4>
+<p>Dados estruturados deixaram de ser fator direto de ranqueamento. <strong>O que a marcação faz é melhorar a chance de a máquina entender quem vocês são e do que a página trata.</strong> Posição, resultado enriquecido e citação por assistente dependem de outros fatores, e o principal deles é o conteúdo, que já está sendo entregue.</p>
+<p>O retorno destas quatro entregas é de compreensão de entidade, e ele aparece devagar. A leitura correta é de três a seis meses, na consistência com que a marca é descrita nas respostas geradas, e nunca em salto de posição em quatro semanas.</p></div>
+</div></section>
+<section id="s9b"><div class="wrap">
+<p class="eyebrow">15 · Autoridade e perfil de links</p>
+<h2>Oitocentos e três domínios apontam para o site, com vinte deles em autoridade máxima</h2>
+<p class="lead">O perfil de backlinks foi lido junto com o de quatro concorrentes, o que permite separar o que é conquista, o que é herança de estrutura e onde existe território disponível.</p>
+<div class="nums">
+<div><div class="v">803</div><div class="k">domínios de referência<br>20.593 links somados</div></div>
+<div><div class="v up">20</div><div class="k">domínios com autoridade<br><b>60 ou mais</b></div></div>
+<div><div class="v">174</div><div class="k">domínios vistos pela<br>primeira vez em 90 dias</div></div>
+<div><div class="v">792</div><div class="k">domínios externos<br>fora do próprio grupo</div></div>
+</div>
+
+<h3>Separando link externo de estrutura do grupo</h3>
+<p class="corpo">Onze domínios do perfil pertencem ao próprio grupo, entre licitacaopublica.com.br, subdomínios do ConLicitação e sites das empresas irmãs. Eles somam 13.782 links, ou 67% do total de backlinks contados pela ferramenta, e a maior parte vem da ligação estrutural entre o projeto de SEO programático e o site principal.</p>
+<div class="tw"><table>
+<thead><tr><th>Origem</th><th class="n">Domínios</th><th class="n">Backlinks</th><th>Leitura</th></tr></thead>
+<tbody>
+<tr><td><b>Domínios do próprio grupo</b></td><td class="n">11</td><td class="n">13.782</td><td>Ligação estrutural entre propriedades. Vale para navegação e para fluxo de usuário, e tem peso pequeno como sinal de autoridade externa.</td></tr>
+<tr><td><b>Domínios externos</b></td><td class="n">792</td><td class="n">6.811</td><td>É a base real de autoridade conquistada, e é sobre ela que a leitura de perfil deve ser feita.</td></tr>
+</tbody></table></div>
+<p class="corpo">A separação evita uma armadilha comum de relatório. Contar os 20.593 links como conquista externa inflaria o número em três vezes, e a leitura correta dos 6.811 links externos vindos de 792 domínios distintos já é um perfil saudável para o setor, com diversidade alta e concentração baixa.</p>
+
+<h3>Os domínios de maior autoridade que já apontam para o site</h3>
+<div class="tw"><table>
+<thead><tr><th>Domínio</th><th class="n">Autoridade</th><th class="n">Links</th></tr></thead>
+<tbody><tr><td class="u">yahoo.com</td><td class="n">100</td><td class="n">141</td></tr><tr><td class="u">google.com</td><td class="n">100</td><td class="n">4</td></tr><tr><td class="u">wikipedia.org</td><td class="n">100</td><td class="n">7</td></tr><tr><td class="u">uol.com.br</td><td class="n">98</td><td class="n">1</td></tr><tr><td class="u">bing.com</td><td class="n">94</td><td class="n">5</td></tr><tr><td class="u">estadao.com.br</td><td class="n">85</td><td class="n">1</td></tr><tr><td class="u">reclameaqui.com.br</td><td class="n">81</td><td class="n">7</td></tr><tr><td class="u">autodesk.com</td><td class="n">77</td><td class="n">1</td></tr><tr><td class="u">r7.com</td><td class="n">77</td><td class="n">3</td></tr><tr><td class="u">jusbrasil.com.br</td><td class="n">76</td><td class="n">7</td></tr><tr><td class="u">ig.com.br</td><td class="n">75</td><td class="n">2</td></tr><tr><td class="u">scielo.br</td><td class="n">73</td><td class="n">74</td></tr><tr><td class="u">band.com.br</td><td class="n">72</td><td class="n">1</td></tr><tr><td class="u">vice.com</td><td class="n">71</td><td class="n">1</td></tr></tbody></table></div>
+<p class="cap">Domínios externos com autoridade 45 ou superior, na escala de 0 a 100 da ferramenta.</p>
+
+<h3>O território disponível</h3>
+<p class="corpo">O cruzamento com os perfis de effecti.com.br, portaldecompraspublicas.com.br, joinsy.com.br e forseti.com.br identifica 1.635 domínios que apontam para pelo menos um concorrente e ainda deixam de apontar para o ConLicitação. Entre eles, 341 têm autoridade 30 ou mais e 51 passam de 50.</p>
+<div class="tw"><table>
+<thead><tr><th>Domínio</th><th class="n">Autoridade</th><th class="n">Links p/ Effecti</th><th class="n">Links p/ Portal de Compras</th></tr></thead>
+<tbody><tr><td class="u">apple.com</td><td class="n">100</td><td class="n">3</td><td class="n">1</td></tr><tr><td class="u">indeed.com</td><td class="n">100</td><td class="n">0</td><td class="n">0</td></tr><tr><td class="u">www.gov.br</td><td class="n">96</td><td class="n">0</td><td class="n">1</td></tr><tr><td class="u">linktr.ee</td><td class="n">89</td><td class="n">0</td><td class="n">3</td></tr><tr><td class="u">g1.globo.com</td><td class="n">89</td><td class="n">1</td><td class="n">10</td></tr><tr><td class="u">substack.com</td><td class="n">86</td><td class="n">0</td><td class="n">1</td></tr><tr><td class="u">abril.com.br</td><td class="n">85</td><td class="n">2</td><td class="n">0</td></tr><tr><td class="u">shopify.com</td><td class="n">85</td><td class="n">0</td><td class="n">1</td></tr><tr><td class="u">clicrbs.com.br</td><td class="n">85</td><td class="n">0</td><td class="n">19</td></tr><tr><td class="u">terra.com.br</td><td class="n">85</td><td class="n">0</td><td class="n">3</td></tr><tr><td class="u">zendesk.com</td><td class="n">79</td><td class="n">0</td><td class="n">439</td></tr><tr><td class="u">glassdoor.com</td><td class="n">77</td><td class="n">0</td><td class="n">2</td></tr><tr><td class="u">metropoles.com</td><td class="n">74</td><td class="n">1</td><td class="n">0</td></tr><tr><td class="u">prefeitura.sp.gov.br</td><td class="n">73</td><td class="n">11</td><td class="n">0</td></tr></tbody></table></div>
+<p class="cap">Domínios com autoridade 45 ou superior que já linkam concorrente do setor.</p>
+
+<div class="box"><h4>Como transformar essa lista em pauta, sem prometer o impossível</h4>
+<p>A lista precisa de triagem antes de virar meta. Boa parte desses domínios de autoridade muito alta são agregadores, diretórios e perfis corporativos em que o link é subproduto de cadastro, em vez de relação editorial. Eles entram como higiene de presença, e o retorno de autoridade é pequeno.</p>
+<p>O grupo que interessa de verdade é o de veículo editorial brasileiro do segmento de negócios e de gestão pública, em que a citação nasce de conteúdo. Ali o caminho é o mesmo programa de artigo convidado que já está em operação, agora orientado por essa lista em vez de por prospecção aberta.</p>
+<p>A meta honesta para o trimestre é de cinco a oito domínios novos com autoridade acima de 40, vindos de relação editorial. O ritmo de 174 domínios novos nos últimos noventa dias mostra que o fluxo existe, e o que muda é a seletividade.</p></div>
+</div></section>
+<section id="s10"><div class="wrap">
+<p class="eyebrow">16 · Frentes técnicas</p>
+<h2>O que está aberto, ordenado por severidade</h2>
+<p class="lead">A régua é a mesma de sempre. P0 bloqueia indexação ou receita agora; P1 degrada colheita ou conversão; P2 dilui sinal; P3 é higiene. Cada linha tem dono e métrica que precisa reagir, e item sem métrica que reaja fica fora do plano do mês.</p>
+<p class="corpo">Vale abrir com o registro que o quadro deixa claro. <b>Inexiste item P0 aberto neste domínio.</b> Nenhuma seção bloqueada por <code>robots.txt</code>, nenhuma canônica apontando para endereço errado em massa, nenhum <code>noindex</code> acidental em template, nenhum erro de servidor recorrente. Os quatro registros de 5xx e os quatro de 403 no relatório de cobertura são volume residual, fora de rota de conteúdo.</p>
+<div class="tw"><table>
+<thead><tr><th class="n">Sev.</th><th>Frente</th><th>Situação</th><th>Dono</th><th>Métrica que reage</th></tr></thead>
+<tbody>
+<tr><td class="n"><span class="sev s2">P2</span></td><td><b>Identificador duplicado de entidade</b><br>Organization e WebSite com dois <code>@id</code> cada</td><td>Bloco custom e saída automática do plugin descrevem as mesmas entidades. Correção detalhada na seção 09, entrega 1.</td><td>Dev · 30 min</td><td>Contagem de nós no Schema Markup Validator. Imediata.</td></tr>
+<tr><td class="n"><span class="sev s2">P2</span></td><td><b>Article sem valores na página de artigo</b></td><td>Estrutura correta com propriedades em branco. Mapeamento do plugin. Seção 09, entrega 2.</td><td>Dev · 1 h</td><td>Detecção de Artigo no Rich Results Test. 1 a 2 semanas.</td></tr>
+<tr><td class="n"><span class="sev s2">P2</span></td><td><b>64 páginas como cópia sem canônica escolhida</b></td><td>Único grupo do relatório de cobertura que pede decisão manual. Amostragem de dez endereços diz se é paginação, variação de parâmetro ou conteúdo a consolidar.</td><td>Estratégia · 3 h</td><td>Queda do grupo no relatório de indexação. 4 a 6 semanas.</td></tr>
+<tr><td class="n"><span class="sev s2">P2</span></td><td><b>2.197 páginas rastreadas sem indexação</b></td><td>Cada uma foi visitada e ficou de fora por decisão de qualidade. Amostragem por profundidade editorial separa consolidação, atualização e encerramento com destino.</td><td>Estratégia · 1 dia</td><td>Páginas indexadas, hoje em 940. 8 a 12 semanas.</td></tr>
+<tr><td class="n"><span class="sev s2">P2</span></td><td><b>CTR das trinta páginas de cabeça</b></td><td>Mais de 20 mil impressões, posição melhor que 10, taxa abaixo de 1,5%. Seção 04 separa as três causas.</td><td>Conteúdo · 2 dias</td><td>CTR das consultas sem marca, hoje 0,69%. 4 a 6 semanas.</td></tr>
+<tr><td class="n"><span class="sev s2">P2</span></td><td><b>VideoObject na listagem do blog</b></td><td>Nó de outro endereço servido em <code>/blog/</code>. Opção de escopo do próprio plugin. Seção 09, entrega 4.</td><td>Dev · 15 min</td><td>Marcação da listagem no validador. Imediata.</td></tr>
+<tr><td class="n"><span class="sev ok">P3</span></td><td><b>Speakable em xpath para o head</b></td><td>Propriedade exige conteúdo visível e hoje aponta para <code>title</code> e meta description. Troca por <code>cssSelector</code>.</td><td>Dev · 15 min</td><td>Correspondência com o visível. Imediata.</td></tr>
+<tr><td class="n"><span class="sev ok">P3</span></td><td><b>Ampliar o <code>llms.txt</code> além de cinco itens por seção</b></td><td>O limite padrão do Yoast deixa de fora o segundo e o terceiro maiores ativos de citação do domínio. Detalhado na seção 10. Expectativa correta de retorno é nenhuma no curto prazo.</td><td>Dev · 15 min</td><td>Sem métrica associada. Higiene.</td></tr>
+<tr><td class="n"><span class="sev ok">P3</span></td><td><b>Logotipo com dois destinos no mesmo <code>@id</code></b></td><td><code>/#logo</code> aponta para o avatar quadrado em uma página e para o logotipo horizontal em outra. Resolve junto com a entrega 1.</td><td>Dev</td><td>Consistência no validador. Imediata.</td></tr>
+<tr><td class="n"><span class="sev ok">P3</span></td><td><b>422 endereços com 404</b></td><td>Sem ação obrigatória. A documentação oficial de rastreamento trata 404 como resposta legítima e desestimula redirecionar em massa para a home. Vale conferir apenas os que ainda recebem link externo.</td><td>Estratégia · 2 h</td><td>Links recuperados. 6 a 8 semanas.</td></tr>
+</tbody></table></div>
+
+<div class="box"><h4>Sobre o que jamais será prometido neste documento</h4>
+<p>Correção técnica é condição, em vez de fator de posição. Rastreamento e marcação permitem que a página seja vista, entendida e reavaliada, sem empurrar ninguém para cima sozinhos. Nada deste quadro deve ser lido como ganho de colocação garantido.</p>
+<p>Da mesma forma, reescrever título e descrição muda quem clica, e preserva quem ranqueia. É por isso que a métrica declarada dessa frente é CTR, e nunca posição.</p></div>
+</div></section>
+<section id="s11"><div class="wrap">
+<p class="eyebrow">17 · Execução</p>
+<h2>O que entra em setembro e o desenho dos noventa dias</h2>
+<p class="lead">O trimestre fecha com um domínio saudável, sem item P0 aberto, com índice enxuto e com citação em resposta gerada em um terço da base monitorada. O plano abaixo protege esse patamar e ataca a única frente ainda inexplorada, que é a intenção transacional.</p>
+
+<h3>Sprint de setembro</h3>
+<div class="tw"><table>
+<thead><tr><th>Prazo</th><th>Ação</th><th>Dono</th><th class="n">Esforço</th><th>Por que agora</th></tr></thead>
+<tbody>
+<tr><td>1ª semana</td><td><b>Publicar o bloco de identidade consolidado</b> e desativar a saída automática de Organization e WebSite no plugin</td><td>Dev</td><td class="n">30 min</td><td>Unifica o sinal de marca na camada que os assistentes usam para decidir de quem estão falando. Menor esforço e maior retorno da lista.</td></tr>
+<tr><td>1ª semana</td><td><b>Preencher o Article</b> da página de artigo, trocar <code>speakable</code> para <code>cssSelector</code> e restringir o VideoObject ao post</td><td>Dev</td><td class="n">1 h</td><td>Encerra três achados de uma vez e vale para todo artigo publicado daqui para frente.</td></tr>
+<tr><td>1ª e 2ª semanas</td><td><b>Bloco utilitário no topo das quatro páginas de sistema</b><br>PNCP, SICAF, BLL e Portal de Compras Públicas</td><td>Conteúdo + Dev</td><td class="n">Médio</td><td>São 1,1 milhão de impressões em primeira página. Converte aparição navegacional em atalho, que é a única correção que funciona nesse tipo de consulta.</td></tr>
+<tr><td>2ª e 3ª semanas</td><td><b>Reescrever título e descrição das dez páginas de maior impressão</b> com a linguagem da consulta que mais aparece em cada uma</td><td>Conteúdo</td><td class="n">Baixo</td><td>Publicado até o dia 20, o efeito aparece na leitura de outubro.</td></tr>
+<tr><td>3ª semana</td><td><b>Conferir permissão dos rastreadores de assistente</b> no <code>robots.txt</code></td><td>Dev</td><td class="n">30 min</td><td>Verificação que precede o painel de prompts. Sem ela, um resultado ruim de citação fica sem explicação.</td></tr>
+<tr><td>3ª e 4ª semanas</td><td><b>Montar o painel de 20 prompts</b> de compra do setor, cada um rodado três vezes, em ChatGPT e Perplexity</td><td>Estratégia</td><td class="n">Médio</td><td>Abre a medição das superfícies que hoje ficam fora do relatório. Entra como tendência, e nunca como censo.</td></tr>
+<tr><td>4ª semana</td><td><b>Amostrar 10 dos 64 endereços</b> marcados como cópia sem canônica escolhida</td><td>Estratégia</td><td class="n">3 h</td><td>Único grupo do relatório de cobertura que pede decisão manual. Uma tarde responde se é paginação, parâmetro ou conteúdo a consolidar.</td></tr>
+<tr><td>Todo o mês</td><td><b>As vinte peças do calendário da seção 12</b>, distribuídas em cinco faixas</td><td>Conteúdo</td><td class="n">Alto</td><td>Mantém o modelo que produziu os 137 termos em top 3, agora apontado para todas as frentes ao mesmo tempo.</td></tr>
+</tbody></table></div>
+
+<div class="box a"><h4>O que esperar da leitura de outubro</h4>
+<p>Os indicadores que devem reagir primeiro são o <b>CTR das consultas sem marca</b>, hoje em 0,69%, e os <b>cliques por dia</b>, hoje em 1.091. São quatro a seis semanas de leitura.</p>
+<p>Nada de posição deve mudar nesse prazo, e isso é o esperado. As entregas de identidade e de marcação têm janela de três a seis meses e aparecem na consistência da descrição da marca, e nunca em salto de colocação.</p></div>
+
+<h3>O desenho dos noventa dias</h3>
+<div class="tw"><table>
+<thead><tr><th class="n">Sev.</th><th>Ação</th><th>Dono</th><th>Métrica que reage e quando</th></tr></thead>
+<tbody>
+<tr class="grp"><td colspan="4">Setembro · consolidar identidade e converter o que já aparece</td></tr>
+<tr><td class="n"><span class="sev s2">P2</span></td><td>Bloco de identidade, Article preenchido, VideoObject alinhado e escopo do vídeo corrigido</td><td>Dev</td><td>Contagem de nós no validador, imediata. Detecção de Artigo, 1 a 2 semanas.</td></tr>
+<tr><td class="n"><span class="sev s2">P2</span></td><td>Bloco utilitário nas quatro páginas de sistema e reescrita das dez páginas de cabeça</td><td>Conteúdo</td><td>CTR das consultas sem marca. 4 a 6 semanas.</td></tr>
+<tr><td class="n"><span class="sev ok">P3</span></td><td>Painel de prompts em ChatGPT e Perplexity, com verificação prévia de <code>robots.txt</code></td><td>Estratégia</td><td>Base de referência para o relatório de outubro.</td></tr>
+<tr class="grp"><td colspan="4">Outubro · recuperar índice e transferir sinal interno</td></tr>
+<tr><td class="n"><span class="sev s2">P2</span></td><td>Amostragem das 2.197 páginas rastreadas sem indexação, com destino declarado para cada grupo</td><td>Estratégia</td><td>Páginas indexadas, hoje em 940. 8 a 12 semanas.</td></tr>
+<tr><td class="n"><span class="sev s2">P2</span></td><td>Ligação interna dos 23 termos parados fora do top 10, com âncora descritiva vinda dos artigos que já estão em top 3 do mesmo cluster</td><td>Conteúdo</td><td>Posição desses 23 termos no painel. 6 a 10 semanas.</td></tr>
+<tr><td class="n"><span class="sev s2">P2</span></td><td>Decisão sobre os 64 endereços de cópia sem canônica escolhida</td><td>Estratégia + Dev</td><td>Queda do grupo no relatório de indexação. 4 a 6 semanas.</td></tr>
+<tr class="grp"><td colspan="4">Novembro · ocupar a intenção transacional</td></tr>
+<tr><td class="n"><span class="sev s2">P2</span></td><td>Peças de intenção transacional: encontrar edital aberto por segmento, montar a primeira proposta, o que a empresa precisa antes do primeiro pregão</td><td>Conteúdo</td><td>Termos transacionais no top 10, hoje 3 de 20. 3 a 6 meses.</td></tr>
+<tr><td class="n"><span class="sev ok">P3</span></td><td>Reescrita de título e descrição do segundo lote, as vinte páginas restantes do anexo A1</td><td>Conteúdo</td><td>CTR do conjunto. 4 a 6 semanas.</td></tr>
+<tr><td class="n"><span class="sev ok">P3</span></td><td>Segunda leitura do painel de prompts, com o mesmo protocolo de três rodadas</td><td>Estratégia</td><td>Variação contra a base de setembro.</td></tr>
+</tbody></table></div>
+
+<h3>Como cada entrega é validada</h3>
+<div class="tw"><table>
+<thead><tr><th>Frente</th><th>Fonte de verificação</th></tr></thead>
+<tbody>
+<tr><td><b>Identidade e marcação</b></td><td>Schema Markup Validator para validade e contagem de nós; Rich Results Test para elegibilidade; Inspeção de URL para confirmar que o HTML servido com cache ativo carrega os blocos.</td></tr>
+<tr><td><b>Indexação</b></td><td>Relatório de indexação de páginas, acompanhando o grupo "rastreada mas não indexada" e a curva de páginas indexadas.</td></tr>
+<tr><td><b>CTR e cliques</b></td><td>Desempenho na Busca, com filtro de consulta contendo e não contendo o nome da marca, comparando janelas de 28 dias.</td></tr>
+<tr><td><b>Posição</b></td><td>Painel de acompanhamento, sempre na mesma fonte e entre os dias 22 e 25 de cada mês. Fontes diferentes dão números diferentes para o mesmo termo, e por isso a leitura é sempre comparada com ela mesma.</td></tr>
+<tr><td><b>Resposta generativa</b></td><td>Termos com citação em AI Overview no painel atual, mais o painel novo de prompts com três rodadas por pergunta.</td></tr>
+</tbody></table></div>
+
+<h3>As cinco regras que tornam a meta honesta</h3>
+<ol class="ach">
+<li><b>Meta de posição é meta de trabalho.</b> A entrega é controlável, entre correção técnica, texto, marcação e ligação interna. A colocação depende também de concorrente e de algoritmo. A meta serve para medir a entrega.</li>
+<li><b>A base de 332 termos permanece fechada dentro do trimestre.</b> Trocar termo no meio do caminho e comparar é fabricar resultado. Revisão fixa na primeira semana de janeiro, abril, julho e outubro.</li>
+<li><b>Toda posição é medida na mesma fonte e na mesma janela do mês.</b> Entre os dias 22 e 25.</li>
+<li><b>Correção publicada hoje aparece no dado em quatro semanas.</b> A reindexação depende de rastreamento. Um mês sem movimento depois de uma entrega é o esperado.</li>
+<li><b>Citação em resposta gerada jamais é prometida.</b> O guia oficial do Google é explícito ao dizer que inexiste schema ou técnica que garanta aparição. O que se compromete é a entrega de conteúdo e de estrutura.</li>
+</ol>
+</div></section>
+<section id="a1"><div class="wrap">
+<p class="eyebrow">Anexo A1 · Planilha completa</p>
+<h2>Fila de reescrita de título e descrição</h2>
+<p class="lead">Páginas com mais de 20 mil impressões, posição média melhor que 10 e taxa de clique abaixo de 1,5%, no período de 22 de maio a 21 de agosto de 2026. Ordenadas pelo tamanho da oportunidade.</p>
+<div class="tw"><table><thead><tr><th>Página</th><th class="n">Impressões</th><th class="n">Cliques</th><th class="n">CTR</th><th class="n">Posição</th><th class="n">Cliques a 3%</th></tr></thead><tbody><tr><td class="u">/o-que-e-pncp/</td><td class="n">418.540</td><td class="n">289</td><td class="n">0,07%</td><td class="n">7,25</td><td class="n">+12.267</td></tr><tr><td class="u">/portal-de-compras-publicas-o-que-e-e-como-participar/</td><td class="n">299.036</td><td class="n">285</td><td class="n">0,10%</td><td class="n">6,41</td><td class="n">+8.686</td></tr><tr><td class="u">/o-que-e-sicaf-e-como-se-cadastrar/</td><td class="n">261.519</td><td class="n">485</td><td class="n">0,19%</td><td class="n">5,99</td><td class="n">+7.361</td></tr><tr><td class="u">/o-que-e-licitacao/</td><td class="n">207.692</td><td class="n">942</td><td class="n">0,45%</td><td class="n">6,39</td><td class="n">+5.289</td></tr><tr><td class="u">/dispensa-de-licitacao/</td><td class="n">171.785</td><td class="n">2.072</td><td class="n">1,21%</td><td class="n">5,30</td><td class="n">+3.082</td></tr><tr><td class="u">https://consulteonline.conlicitacao.com.br/banco_de_dados</td><td class="n">163.567</td><td class="n">727</td><td class="n">0,44%</td><td class="n">1,40</td><td class="n">+4.180</td></tr><tr><td class="u">/ferramentas/boletins-diarios/</td><td class="n">161.502</td><td class="n">245</td><td class="n">0,15%</td><td class="n">1,76</td><td class="n">+4.600</td></tr><tr><td class="u">/empenho/</td><td class="n">161.482</td><td class="n">976</td><td class="n">0,60%</td><td class="n">4,88</td><td class="n">+3.868</td></tr><tr><td class="u">/planos/</td><td class="n">159.716</td><td class="n">328</td><td class="n">0,21%</td><td class="n">1,62</td><td class="n">+4.463</td></tr><tr><td class="u">/bll-compras-guia-para-licitantes/</td><td class="n">130.695</td><td class="n">214</td><td class="n">0,16%</td><td class="n">7,94</td><td class="n">+3.707</td></tr><tr><td class="u">/nova-lei-de-licitacoes-2026/</td><td class="n">127.767</td><td class="n">1.556</td><td class="n">1,22%</td><td class="n">5,05</td><td class="n">+2.277</td></tr><tr><td class="u">/as-fases-da-licitacao-na-nova-lei-de-licitacao/</td><td class="n">126.385</td><td class="n">1.745</td><td class="n">1,38%</td><td class="n">5,68</td><td class="n">+2.047</td></tr><tr><td class="u">/ajuda/</td><td class="n">120.925</td><td class="n">35</td><td class="n">0,03%</td><td class="n">1,77</td><td class="n">+3.593</td></tr><tr><td class="u">/o-que-e-pregao-e-como-ele-funciona/</td><td class="n">101.219</td><td class="n">1.035</td><td class="n">1,02%</td><td class="n">3,82</td><td class="n">+2.002</td></tr><tr><td class="u">/o-que-e-crf-e-como-emitir/</td><td class="n">94.767</td><td class="n">397</td><td class="n">0,42%</td><td class="n">7,29</td><td class="n">+2.446</td></tr><tr><td class="u">/inexigibilidade-de-licitacao-na-nova-lei-de-licitacao/</td><td class="n">94.597</td><td class="n">468</td><td class="n">0,49%</td><td class="n">5,83</td><td class="n">+2.370</td></tr><tr><td class="u">/quais-sao-as-modalidades-de-licitacao/</td><td class="n">92.712</td><td class="n">749</td><td class="n">0,81%</td><td class="n">5,55</td><td class="n">+2.032</td></tr><tr><td class="u">/lei-14133-atualizada/</td><td class="n">76.880</td><td class="n">495</td><td class="n">0,64%</td><td class="n">6,30</td><td class="n">+1.811</td></tr><tr><td class="u">/o-que-e-sintegra/</td><td class="n">64.690</td><td class="n">47</td><td class="n">0,07%</td><td class="n">6,93</td><td class="n">+1.894</td></tr><tr><td class="u">/o-sicaf-e-a-nova-lei-o-que-muda/</td><td class="n">61.688</td><td class="n">117</td><td class="n">0,19%</td><td class="n">6,88</td><td class="n">+1.734</td></tr><tr><td class="u">/licitacao-no-sistema-s/</td><td class="n">57.372</td><td class="n">574</td><td class="n">1,00%</td><td class="n">5,19</td><td class="n">+1.147</td></tr><tr><td class="u">/como-fazer-consultas-ao-sintegra/</td><td class="n">55.994</td><td class="n">424</td><td class="n">0,76%</td><td class="n">7,27</td><td class="n">+1.256</td></tr><tr><td class="u">/certidao-negativa-debitos-trabalhistas/</td><td class="n">53.436</td><td class="n">68</td><td class="n">0,13%</td><td class="n">8,17</td><td class="n">+1.535</td></tr><tr><td class="u">/portal-nacional-de-contratacoes-publicas-o-que-e-para-que-serve/</td><td class="n">51.721</td><td class="n">22</td><td class="n">0,04%</td><td class="n">8,42</td><td class="n">+1.530</td></tr><tr><td class="u">/termo-de-referencia-e-projeto-basico-o-que-e/</td><td class="n">42.065</td><td class="n">291</td><td class="n">0,69%</td><td class="n">4,34</td><td class="n">+971</td></tr><tr><td class="u">/o-que-e-revogar-uma-licitacao/</td><td class="n">41.481</td><td class="n">92</td><td class="n">0,22%</td><td class="n">7,83</td><td class="n">+1.152</td></tr><tr><td class="u">/sobre/</td><td class="n">40.931</td><td class="n">20</td><td class="n">0,05%</td><td class="n">1,25</td><td class="n">+1.208</td></tr><tr><td class="u">/adjudicacao-licitacao/</td><td class="n">40.028</td><td class="n">291</td><td class="n">0,73%</td><td class="n">4,45</td><td class="n">+910</td></tr><tr><td class="u">https://www.conlicitacao.com.br/</td><td class="n">38.865</td><td class="n">79</td><td class="n">0,20%</td><td class="n">8,19</td><td class="n">+1.087</td></tr><tr><td class="u">/lei-do-pregao/</td><td class="n">33.840</td><td class="n">219</td><td class="n">0,65%</td><td class="n">5,85</td><td class="n">+796</td></tr><tr><td class="u">/dispensa-de-licitacao-valor-atualizado-em-2025/</td><td class="n">33.518</td><td class="n">368</td><td class="n">1,10%</td><td class="n">5,69</td><td class="n">+638</td></tr><tr><td class="u">/qual-a-diferenca-entre-me-e-epp/</td><td class="n">32.354</td><td class="n">57</td><td class="n">0,18%</td><td class="n">7,39</td><td class="n">+914</td></tr><tr><td class="u">/diferenca-entre-dispensa-de-licitacao-e-inexigibilidade/</td><td class="n">31.778</td><td class="n">231</td><td class="n">0,73%</td><td class="n">4,29</td><td class="n">+722</td></tr><tr><td class="u">/hipoteses-de-inexigibilidade-de-licitacao-na-nova-lei/</td><td class="n">31.726</td><td class="n">296</td><td class="n">0,93%</td><td class="n">4,32</td><td class="n">+656</td></tr><tr><td class="u">/lei-das-estatais/</td><td class="n">30.701</td><td class="n">71</td><td class="n">0,23%</td><td class="n">7,92</td><td class="n">+850</td></tr><tr><td class="u">/certificado-de-registro-cadastral-o-que-e-e-como-tirar/</td><td class="n">30.487</td><td class="n">234</td><td class="n">0,77%</td><td class="n">6,66</td><td class="n">+681</td></tr><tr><td class="u">/licitar-digital-plataforma-de-licitacoes-online-como-participar/</td><td class="n">27.146</td><td class="n">37</td><td class="n">0,14%</td><td class="n">7,58</td><td class="n">+777</td></tr><tr><td class="u">/como-buscar-editais-e-descobrir-licitacoes-abertas/</td><td class="n">26.005</td><td class="n">284</td><td class="n">1,09%</td><td class="n">6,26</td><td class="n">+496</td></tr><tr><td class="u">/credenciamento-na-nova-lei-de-licitacoes/</td><td class="n">24.375</td><td class="n">222</td><td class="n">0,91%</td><td class="n">6,22</td><td class="n">+509</td></tr><tr><td class="u">/portais-de-compras-publicas-quais-sao-os-principais-para-licitacoes/</td><td class="n">23.762</td><td class="n">283</td><td class="n">1,19%</td><td class="n">9,04</td><td class="n">+430</td></tr><tr><td class="u">/o-que-e-a-prova-de-regularidade-fiscal/</td><td class="n">23.602</td><td class="n">125</td><td class="n">0,53%</td><td class="n">6,80</td><td class="n">+583</td></tr><tr><td class="u">/registro-de-precos-como-funciona-o-que-mudou-com-a-nova-lei/</td><td class="n">23.092</td><td class="n">133</td><td class="n">0,58%</td><td class="n">7,67</td><td class="n">+560</td></tr><tr><td class="u">/tudo-que-voce-precisa-saber-para-cobrar-a-administracao-publica/</td><td class="n">22.761</td><td class="n">161</td><td class="n">0,71%</td><td class="n">7,00</td><td class="n">+522</td></tr><tr><td class="u">/reajuste-e-repactuacao-de-precos/</td><td class="n">22.229</td><td class="n">143</td><td class="n">0,64%</td><td class="n">7,40</td><td class="n">+524</td></tr><tr><td class="u">/pregoeiro-o-que-e-e-quais-sao-suas-atribuicoes/</td><td class="n">21.744</td><td class="n">178</td><td class="n">0,82%</td><td class="n">4,66</td><td class="n">+474</td></tr><tr><td class="u">/passo-a-passo-para-comecar-a-licitar/</td><td class="n">21.713</td><td class="n">192</td><td class="n">0,88%</td><td class="n">5,35</td><td class="n">+459</td></tr><tr><td class="u">/homologacao/</td><td class="n">21.689</td><td class="n">152</td><td class="n">0,70%</td><td class="n">6,53</td><td class="n">+499</td></tr><tr><td class="u">/conheca-a-plataforma-de-representantes-de-licitacoes/</td><td class="n">21.441</td><td class="n">11</td><td class="n">0,05%</td><td class="n">4,44</td><td class="n">+632</td></tr><tr><td class="u">/o-que-e-subcontratacao/</td><td class="n">21.113</td><td class="n">135</td><td class="n">0,64%</td><td class="n">6,19</td><td class="n">+498</td></tr><tr><td class="u">/triagem-todos-os-planos/</td><td class="n">20.656</td><td class="n">141</td><td class="n">0,68%</td><td class="n">1,47</td><td class="n">+479</td></tr><tr><td class="u">/pesquisa-de-precos-para-licitacao-como-fazer/</td><td class="n">20.627</td><td class="n">227</td><td class="n">1,10%</td><td class="n">8,11</td><td class="n">+392</td></tr><tr><td class="u">/o-que-acontece-se-o-licitante-vencedor-recusar-assinar-o-contrato-ou-assinar-o-contrato-e-nao-executa-lo-ou-ainda-iniciar-execucao-e-injustificadamente-nao-o-executar-ate-o-fim/</td><td class="n">20.626</td><td class="n">192</td><td class="n">0,93%</td><td class="n">6,42</td><td class="n">+427</td></tr></tbody></table></div>
+<p class="cap">São 52 páginas somando 4.106.042 impressões e 19.160 cliques. A última coluna é aritmética simples, jamais previsão, e responde quantos cliques a mais o volume atual entregaria a 3% de taxa. Boa parte dessas impressões pertence a consulta navegacional pura e jamais viraria visita, conforme a separação por causa da seção 04.</p>
+</div></section>
+<section id="a2"><div class="wrap">
+<p class="eyebrow">Anexo A2 · Planilha completa</p>
+<h2>Os 111 termos com citação em AI Overview</h2>
+<p class="lead">Todos os termos do painel em que o Google exibe resumo gerado no topo e o conlicitacao.com.br aparece entre as fontes. Leitura de 24 de agosto de 2026, ordenada por volume de busca.</p>
+<div class="tw"><table><thead><tr><th>Termo</th><th class="n">Posição</th><th class="n">Volume/mês</th><th class="n">Dific.</th><th>Página citada</th></tr></thead><tbody><tr><td class="">lei 8666</td><td class="n">4º</td><td class="n">18.100</td><td class="n">26</td><td class="">/lei-8666/</td></tr><tr><td class="">licitações</td><td class="n">1º</td><td class="n">14.800</td><td class="n">59</td><td class="">/o-que-e-licitacao/</td></tr><tr><td class="">portal nacional de contratações públicas</td><td class="n">5º</td><td class="n">12.100</td><td class="n">33</td><td class="">/o-que-e-pncp/</td></tr><tr><td class="">sistema s</td><td class="n">1º</td><td class="n">6.600</td><td class="n">27</td><td class="">/licitacao-no-sistema-s/</td></tr><tr><td class="">e licitações</td><td class="n">1º</td><td class="n">4.400</td><td class="n">68</td><td class="">/empenho/</td></tr><tr><td class="">modalidades de licitação</td><td class="n">1º</td><td class="n">3.600</td><td class="n">22</td><td class="">/quais-sao-as-modalidades-de-licitacao/</td></tr><tr><td class="">tce licitações</td><td class="n">1º</td><td class="n">2.900</td><td class="n">20</td><td class="">/portais-de-compras-publicas-quais-sao-os-principais-para-licitacoes/</td></tr><tr><td class="">licitacoes</td><td class="n">1º</td><td class="n">1.900</td><td class="n">64</td><td class="">/o-que-e-licitacao/</td></tr><tr><td class="">tipos de licitação</td><td class="n">1º</td><td class="n">1.300</td><td class="n">28</td><td class="">/quais-sao-as-modalidades-de-licitacao/</td></tr><tr><td class="">modalidade de licitação</td><td class="n">1º</td><td class="n">1.300</td><td class="n">29</td><td class="">/quais-sao-as-modalidades-de-licitacao/</td></tr><tr><td class="">antecipagov</td><td class="n">1º</td><td class="n">1.000</td><td class="n">24</td><td class="">/antecipagov-o-que-e-e-como-funciona/</td></tr><tr><td class="">o que é sintegra</td><td class="n">1º</td><td class="n">1.000</td><td class="n">29</td><td class="">/o-que-e-sintegra/</td></tr><tr><td class="">diálogo competitivo</td><td class="n">1º</td><td class="n">1.000</td><td class="n">22</td><td class="">/dialogo-competitivo/</td></tr><tr><td class="">dispensa de licitação valor</td><td class="n">1º</td><td class="n">880</td><td class="n">20</td><td class="">/nova-lei-de-licitacoes-2026/</td></tr><tr><td class="">termo de referência</td><td class="n">1º</td><td class="n">720</td><td class="n">16</td><td class="">/termo-de-referencia-e-projeto-basico-o-que-e/</td></tr><tr><td class="">processo licitatório</td><td class="n">1º</td><td class="n">720</td><td class="n">12</td><td class="">/procedimento-licitatorio-tudo-que-voce-precisa-saber/</td></tr><tr><td class="">licitação aberta</td><td class="n">1º</td><td class="n">720</td><td class="n">44</td><td class="">/portais-de-compras-publicas-quais-sao-os-principais-para-licitacoes/</td></tr><tr><td class="">como participar de licitações</td><td class="n">1º</td><td class="n">720</td><td class="n">21</td><td class="">/licitacoes-em-sao-paulo/</td></tr><tr><td class="">principios da licitação</td><td class="n">1º</td><td class="n">590</td><td class="n">16</td><td class="">/principios-da-licitacao/</td></tr><tr><td class="">concorrência licitação</td><td class="n">1º</td><td class="n">390</td><td class="n">13</td><td class="">/modalidade-de-licitacao-concorrencia/</td></tr><tr><td class="">agente de contratação</td><td class="n">1º</td><td class="n">390</td><td class="n">10</td><td class="">/agente-de-contratacao/</td></tr><tr><td class="">com licitação</td><td class="n">1º</td><td class="n">320</td><td class="n">64</td><td class="">/</td></tr><tr><td class="">princípio da vinculação ao instrumento convocatório</td><td class="n">1º</td><td class="n">320</td><td class="n">12</td><td class="">/principio-da-vinculacao-ao-instrumento-convocatorio-2/</td></tr><tr><td class="">ata srp</td><td class="n">3º</td><td class="n">320</td><td class="n">21</td><td class="">/o-que-e-licitacao/sistema-de-registro-de-precos-srp/</td></tr><tr><td class="">termo de referencia licitação</td><td class="n">1º</td><td class="n">320</td><td class="n">10</td><td class="">/termo-de-referencia-e-projeto-basico-o-que-e/</td></tr><tr><td class="">empresa de licitação</td><td class="n">4º</td><td class="n">320</td><td class="n">69</td><td class="">/</td></tr><tr><td class="">o que é inexigibilidade de licitação</td><td class="n">1º</td><td class="n">320</td><td class="n">10</td><td class="">/inexigibilidade-de-licitacao-na-nova-lei-de-licitacao/</td></tr><tr><td class="">processo de licitação</td><td class="n">1º</td><td class="n">260</td><td class="n">22</td><td class="">/procedimento-licitatorio-tudo-que-voce-precisa-saber/</td></tr><tr><td class="">mei pode participar de licitação</td><td class="n">1º</td><td class="n">260</td><td class="n">14</td><td class="">/montar-empresa-para-participar-de-licitacao-publica/</td></tr><tr><td class="">o que é termo de referência</td><td class="n">1º</td><td class="n">260</td><td class="n">10</td><td class="">/termo-de-referencia-e-projeto-basico-o-que-e/</td></tr><tr><td class="">o que é o sistema s</td><td class="n">1º</td><td class="n">260</td><td class="n">14</td><td class="">/licitacao-no-sistema-s/</td></tr><tr><td class="">princípio da vinculação ao edital</td><td class="n">1º</td><td class="n">210</td><td class="n">19</td><td class="">/principio-da-vinculacao-ao-instrumento-convocatorio-2/</td></tr><tr><td class="">lei do pregão eletrônico</td><td class="n">1º</td><td class="n">210</td><td class="n">16</td><td class="">/lei-do-pregao/</td></tr><tr><td class="">licitações prefeitura</td><td class="n">1º</td><td class="n">170</td><td class="n">34</td><td class="">/portais-de-compras-publicas-quais-sao-os-principais-para-licitacoes/</td></tr><tr><td class="">procedimento licitatório</td><td class="n">1º</td><td class="n">140</td><td class="n">14</td><td class="">/procedimento-licitatorio-tudo-que-voce-precisa-saber/</td></tr><tr><td class="">como trabalhar com licitações</td><td class="n">1º</td><td class="n">110</td><td class="n">7</td><td class="">/trabalhar-com-licitacoes/</td></tr><tr><td class="">software licitação</td><td class="n">1º</td><td class="n">110</td><td class="n">17</td><td class="">/</td></tr><tr><td class="">como participar de licitações sendo mei</td><td class="n">1º</td><td class="n">110</td><td class="n">12</td><td class="">/montar-empresa-para-participar-de-licitacao-publica/</td></tr><tr><td class="">dispensa licitação valor</td><td class="n">1º</td><td class="n">110</td><td class="n">26</td><td class="">/nova-lei-de-licitacoes-2026/</td></tr><tr><td class="">pesquisar licitações</td><td class="n">1º</td><td class="n">90</td><td class="n">55</td><td class="">/editais-de-licitacao-abertos/</td></tr><tr><td class="">carona em licitação</td><td class="n">1º</td><td class="n">90</td><td class="n">11</td><td class="">/carona-em-sistema-de-registro-de-precos-o-que-e-e-como-funciona/</td></tr><tr><td class="">modalidade de licitação concorrência</td><td class="n">1º</td><td class="n">90</td><td class="n">9</td><td class="">/modalidade-de-licitacao-concorrencia/</td></tr><tr><td class="">licitação privada</td><td class="n">1º</td><td class="n">90</td><td class="n">11</td><td class="">/licitacoes-privadas-onde-encontrar-e-como-participar/</td></tr><tr><td class="">mercado de licitações</td><td class="n">1º</td><td class="n">70</td><td class="n">49</td><td class="">/</td></tr><tr><td class="">dispensa de licitação nova lei</td><td class="n">1º</td><td class="n">70</td><td class="n">15</td><td class="">/dispensa-de-licitacao/</td></tr><tr><td class="">sistema de licitações</td><td class="n">1º</td><td class="n">70</td><td class="n">79</td><td class="">/</td></tr><tr><td class="">modalidades de licitação nova lei</td><td class="n">1º</td><td class="n">70</td><td class="n">26</td><td class="">/modalidade-de-licitacao-concorrencia/</td></tr><tr><td class="">como participar de pregão eletronico</td><td class="n">1º</td><td class="n">70</td><td class="n">18</td><td class="">/como-ganhar-licitacoes-eletronicas/</td></tr><tr><td class="">diálogo competitivo exemplos</td><td class="n">1º</td><td class="n">50</td><td class="n">11</td><td class="">/dialogo-competitivo/</td></tr><tr><td class="">busca licitação</td><td class="n">1º</td><td class="n">50</td><td class="n">67</td><td class="">/editais-de-licitacao-abertos/</td></tr><tr><td class="">como concorrer a licitações</td><td class="n">1º</td><td class="n">50</td><td class="n">21</td><td class="">/licitacoes-em-sao-paulo/</td></tr><tr><td class="">participar de licitação</td><td class="n">1º</td><td class="n">50</td><td class="n">21</td><td class="">/procedimento-licitatorio-tudo-que-voce-precisa-saber/</td></tr><tr><td class="">licitações online</td><td class="n">1º</td><td class="n">50</td><td class="n">71</td><td class="">/editais-de-licitacao-abertos/</td></tr><tr><td class="">documentos para participar de licitação</td><td class="n">1º</td><td class="n">50</td><td class="n">15</td><td class="">/checklist-de-documentos-para-habilitacao-em-licitacao/</td></tr><tr><td class="">editais de licitações</td><td class="n">1º</td><td class="n">50</td><td class="n">64</td><td class="">/editais-de-licitacao-abertos/</td></tr><tr><td class="">busca de licitações</td><td class="n">1º</td><td class="n">40</td><td class="n">62</td><td class="">/</td></tr><tr><td class="">pedido de reequilíbrio econômico financeiro</td><td class="n">1º</td><td class="n">40</td><td class="n">11</td><td class="">/pedido-de-reequilibrio-economico-financeiro-como-fazer/</td></tr><tr><td class="">como participar de uma licitação</td><td class="n">1º</td><td class="n">40</td><td class="n">18</td><td class="">/licitacoes-em-sao-paulo/</td></tr><tr><td class="">credenciamento nova lei de licitações</td><td class="n">1º</td><td class="n">40</td><td class="n">12</td><td class="">/credenciamento-na-nova-lei-de-licitacoes/</td></tr><tr><td class="">bens e serviços comuns</td><td class="n">1º</td><td class="n">40</td><td class="n">11</td><td class="">/bens-e-servicos-comuns-em-licitacao/</td></tr><tr><td class="">robô de lances</td><td class="n">1º</td><td class="n">40</td><td class="n">11</td><td class="">/robo-de-lances-para-licitacao-pode-usar-e-como-funciona/</td></tr><tr><td class="">licitação passo a passo</td><td class="n">1º</td><td class="n">40</td><td class="n">19</td><td class="">/as-fases-da-licitacao-na-nova-lei-de-licitacao/</td></tr><tr><td class="">editais de licitação abertos</td><td class="n">1º</td><td class="n">40</td><td class="n">61</td><td class="">/editais-de-licitacao-abertos/</td></tr><tr><td class="">o que é edital de licitação</td><td class="n">1º</td><td class="n">40</td><td class="n">9</td><td class="">/o-que-e-edital-de-licitacao/</td></tr><tr><td class="">acompanhar pregão eletronico</td><td class="n">3º</td><td class="n">30</td><td class="n">34</td><td class="">/pregao-em-andamento/</td></tr><tr><td class="">edital pregão</td><td class="n">1º</td><td class="n">30</td><td class="n">51</td><td class="">/editais-de-licitacao-abertos/</td></tr><tr><td class="">site pregão</td><td class="n">1º</td><td class="n">30</td><td class="n">66</td><td class="">/passo-a-passo-para-comecar-a-licitar/</td></tr><tr><td class="">vantagens do pregão eletrônico</td><td class="n">1º</td><td class="n">30</td><td class="n">0</td><td class="">/vantagens-de-participar-do-pregao-eletronico/</td></tr><tr><td class="">dispensa de licitação 2026</td><td class="n">1º</td><td class="n">30</td><td class="n">19</td><td class="">/nova-lei-de-licitacoes-2026/</td></tr><tr><td class="">buscar editais</td><td class="n">1º</td><td class="n">30</td><td class="n">64</td><td class="">/editais-de-licitacao-abertos/</td></tr><tr><td class="">como começar a trabalhar com licitações</td><td class="n">1º</td><td class="n">30</td><td class="n">14</td><td class="">/o-que-e-preciso-para-trabalhar-com-licitacao/</td></tr><tr><td class="">dever de diligência</td><td class="n">1º</td><td class="n">30</td><td class="n">16</td><td class="">/o-que-o-tcu-tem-decidido-sobre-o-dever-de-diligencia-do-pregoeiro/</td></tr><tr><td class="">como acompanhar um pregão eletrônico</td><td class="n">1º</td><td class="n">30</td><td class="n">19</td><td class="">/pregao-em-andamento/</td></tr><tr><td class="">licitação sistema s</td><td class="n">1º</td><td class="n">30</td><td class="n">15</td><td class="">/licitacao-no-sistema-s/</td></tr><tr><td class="">licitação empresa privada</td><td class="n">1º</td><td class="n">30</td><td class="n">16</td><td class="">/licitacoes-privadas-onde-encontrar-e-como-participar/</td></tr><tr><td class="">empenho licitação</td><td class="n">1º</td><td class="n">30</td><td class="n">20</td><td class="">/empenho/</td></tr><tr><td class="">função do pregoeiro</td><td class="n">1º</td><td class="n">20</td><td class="n">14</td><td class="">/pregoeiro-o-que-e-e-quais-sao-suas-atribuicoes/</td></tr><tr><td class="">critérios de desempate licitação</td><td class="n">1º</td><td class="n">20</td><td class="n">16</td><td class="">/criterios-de-desempate-na-nova-lei-de-licitacoes/</td></tr><tr><td class="">como se tornar um pregoeiro</td><td class="n">1º</td><td class="n">20</td><td class="n">16</td><td class="">/como-se-tornar-um-pregoeiro/</td></tr><tr><td class="">desempate licitação</td><td class="n">1º</td><td class="n">20</td><td class="n">20</td><td class="">/criterios-de-desempate-na-nova-lei-de-licitacoes/</td></tr><tr><td class="">como elaborar um projeto básico para licitação</td><td class="n">1º</td><td class="n">20</td><td class="n">15</td><td class="">/o-que-e-projeto-basico/</td></tr><tr><td class="">como entrar no mercado de licitações</td><td class="n">1º</td><td class="n">20</td><td class="n">12</td><td class="">/licitacoes-em-sao-paulo/</td></tr><tr><td class="">como participar de licitações municipais</td><td class="n">1º</td><td class="n">20</td><td class="n">15</td><td class="">/como-participar-de-licitacoes-de-prefeituras/</td></tr><tr><td class="">balanço patrimonial para licitação</td><td class="n">1º</td><td class="n">20</td><td class="n">14</td><td class="">/balanco-patrimonial-para-licitacao-na-forma-da-lei/</td></tr><tr><td class="">quando foi criado o sistema s</td><td class="n">1º</td><td class="n">20</td><td class="n">25</td><td class="">/licitacao-no-sistema-s/</td></tr><tr><td class="">o que é diálogo competitivo</td><td class="n">1º</td><td class="n">20</td><td class="n">22</td><td class="">/dialogo-competitivo/</td></tr><tr><td class="">o que o pregoeiro faz</td><td class="n">1º</td><td class="n">20</td><td class="n">13</td><td class="">/pregoeiro-o-que-e-e-quais-sao-suas-atribuicoes/</td></tr><tr><td class="">o que significa o sistema s</td><td class="n">1º</td><td class="n">20</td><td class="n">32</td><td class="">/licitacao-no-sistema-s/</td></tr><tr><td class="">vantagens de vender para o governo</td><td class="n">1º</td><td class="n">20</td><td class="n">13</td><td class="">/vale-a-pena-participar-de-licitacoes/</td></tr><tr><td class="">o sistema s é público ou privado</td><td class="n">1º</td><td class="n">20</td><td class="n">24</td><td class="">/licitacao-no-sistema-s/</td></tr><tr><td class="">como funciona diálogo competitivo</td><td class="n">1º</td><td class="n">10</td><td class="n">20</td><td class="">/dialogo-competitivo/</td></tr><tr><td class="">mercado de licitação</td><td class="n">1º</td><td class="n">10</td><td class="n">32</td><td class="">/</td></tr><tr><td class="">como o pregoeiro trabalha</td><td class="n">1º</td><td class="n">—</td><td class="n">14</td><td class="">/pregoeiro-o-que-e-e-quais-sao-suas-atribuicoes/</td></tr><tr><td class="">critério de sustentabilidade nova lei</td><td class="n">1º</td><td class="n">—</td><td class="n">13</td><td class="">/o-que-e-licitacao-sustentavel/</td></tr><tr><td class="">dever do pregoeiro</td><td class="n">1º</td><td class="n">—</td><td class="n">13</td><td class="">/o-que-o-tcu-tem-decidido-sobre-o-dever-de-diligencia-do-pregoeiro/</td></tr><tr><td class="">deveres do pregoeiro</td><td class="n">1º</td><td class="n">—</td><td class="n">13</td><td class="">/pregoeiro-o-que-e-e-quais-sao-suas-atribuicoes/</td></tr><tr><td class="">edital de licitação aberto em tempo real</td><td class="n">1º</td><td class="n">—</td><td class="n">61</td><td class="">/editais-de-licitacao-abertos/</td></tr><tr><td class="">ferramentas de licitação</td><td class="n">1º</td><td class="n">—</td><td class="n">41</td><td class="">/</td></tr><tr><td class="">ferramentas para licitantes</td><td class="n">1º</td><td class="n">—</td><td class="n">35</td><td class="">/</td></tr><tr><td class="">homologar licitação</td><td class="n">1º</td><td class="n">—</td><td class="n">17</td><td class="">/homologacao/</td></tr><tr><td class="">inteligência artificial para licitação</td><td class="n">1º</td><td class="n">—</td><td class="n">13</td><td class="">/ia/</td></tr><tr><td class="">lei de licitacão 2026</td><td class="n">1º</td><td class="n">—</td><td class="n">25</td><td class="">/lei-14133-atualizada/</td></tr><tr><td class="">lei de licitações 2026</td><td class="n">1º</td><td class="n">—</td><td class="n">25</td><td class="">/lei-14133-atualizada/</td></tr><tr><td class="">licitação consultor</td><td class="n">1º</td><td class="n">—</td><td class="n">18</td><td class="">/o-que-e-preciso-para-trabalhar-com-licitacao/</td></tr><tr><td class="">licitação de concorrência</td><td class="n">1º</td><td class="n">—</td><td class="n">17</td><td class="">/modalidade-de-licitacao-concorrencia/</td></tr><tr><td class="">melhor plataforma de licitação</td><td class="n">1º</td><td class="n">—</td><td class="n">73</td><td class="">/</td></tr><tr><td class="">nova lei de licitação 2026</td><td class="n">1º</td><td class="n">—</td><td class="n">26</td><td class="">/lei-14133-atualizada/</td></tr><tr><td class="">por que vender para o governo</td><td class="n">1º</td><td class="n">—</td><td class="n">13</td><td class="">/vale-a-pena-participar-de-licitacoes/</td></tr><tr><td class="">prazo para homologar licitação</td><td class="n">1º</td><td class="n">—</td><td class="n">12</td><td class="">/prazo-para-homologar-uma-licitacao/</td></tr><tr><td class="">princípio da isonomia nas licitações</td><td class="n">1º</td><td class="n">—</td><td class="n">15</td><td class="">/principio-da-isonomia-nas-licitacoes/</td></tr><tr><td class="">robô de lance para licitação</td><td class="n">1º</td><td class="n">—</td><td class="n">7</td><td class="">/robo-de-lances-para-licitacao-pode-usar-e-como-funciona/</td></tr></tbody></table></div>
+<p class="cap">"Posição" indica a colocação do resultado orgânico do domínio na mesma página, abaixo do resumo gerado. Volume somado do conjunto: 81.340 buscas por mês.</p>
+</div></section>
+<section id="a3"><div class="wrap">
+<p class="eyebrow">Anexo A3 · Planilha completa</p>
+<h2>Alto volume fora do top 10</h2>
+<p class="lead">Termos com mais de mil buscas mensais posicionados entre a décima primeira e a centésima colocação. Cada linha já tem página no site, com histórico de indexação e sinal acumulado, o que faz da frente um trabalho de fortalecimento.</p>
+<div class="tw"><table><thead><tr><th>Termo</th><th class="n">Posição</th><th class="n">Volume/mês</th><th class="n">Dific.</th><th>Página que ranqueia</th></tr></thead><tbody><tr><td class="">pncp</td><td class="n">11º</td><td class="n">90.500</td><td class="n">29</td><td class="">/o-que-e-pncp/</td></tr><tr><td class="">portal de compras publicas</td><td class="n">19º</td><td class="n">49.500</td><td class="n">63</td><td class="">/portais-de-compras-publicas-quais-sao-os-principais-para-licitacoes/</td></tr><tr><td class="">bll compras</td><td class="n">13º</td><td class="n">49.500</td><td class="n">36</td><td class="">/bll-compras-guia-para-licitantes/</td></tr><tr><td class="">certidão negativa de débitos trabalhistas</td><td class="n">12º</td><td class="n">27.100</td><td class="n">31</td><td class="">/certidao-negativa-debitos-trabalhistas/</td></tr><tr><td class="">lei de licitações</td><td class="n">26º</td><td class="n">18.100</td><td class="n">55</td><td class="">/leis-de-licitacao/</td></tr><tr><td class="">compras publicas</td><td class="n">14º</td><td class="n">14.800</td><td class="n">60</td><td class="">/portais-de-compras-publicas-quais-sao-os-principais-para-licitacoes/</td></tr><tr><td class="">portal de compras públicas</td><td class="n">23º</td><td class="n">14.800</td><td class="n">69</td><td class="">/portais-de-compras-publicas-quais-sao-os-principais-para-licitacoes/</td></tr><tr><td class="">lei das licitações</td><td class="n">22º</td><td class="n">5.400</td><td class="n">47</td><td class="">/leis-de-licitacao/</td></tr><tr><td class="">dispensa de licitação</td><td class="n">11º</td><td class="n">4.400</td><td class="n">15</td><td class="">/dispensa-de-licitacao/</td></tr><tr><td class="">inexigibilidade de licitação</td><td class="n">16º</td><td class="n">4.400</td><td class="n">20</td><td class="">/inexigibilidade-de-licitacao-na-nova-lei-de-licitacao/</td></tr><tr><td class="">atestado de capacidade técnica</td><td class="n">12º</td><td class="n">4.400</td><td class="n">18</td><td class="">/atestado-de-capacidade-tecnica-pode-ser-emitido-por-pessoa-fisica/</td></tr><tr><td class="">8666/93</td><td class="n">36º</td><td class="n">3.600</td><td class="n">27</td><td class="">/lei-8666/</td></tr><tr><td class="">licitações-e</td><td class="n">16º</td><td class="n">3.600</td><td class="n">51</td><td class="">/</td></tr><tr><td class="">licitação lei</td><td class="n">16º</td><td class="n">3.600</td><td class="n">56</td><td class="">/quais-sao-as-modalidades-de-licitacao/</td></tr><tr><td class="">lei licitação</td><td class="n">22º</td><td class="n">2.900</td><td class="n">56</td><td class="">/quais-sao-as-modalidades-de-licitacao/</td></tr><tr><td class="">bll licitações</td><td class="n">11º</td><td class="n">2.400</td><td class="n">36</td><td class="">/bll-compras-guia-para-licitantes/</td></tr><tr><td class="">licitações publicas</td><td class="n">11º</td><td class="n">1.900</td><td class="n">65</td><td class="">/o-que-e-licitacao/</td></tr><tr><td class="">14133/21</td><td class="n">31º</td><td class="n">1.900</td><td class="n">50</td><td class="">/dispensa-de-licitacao/</td></tr><tr><td class="">curso de licitação</td><td class="n">46º</td><td class="n">1.900</td><td class="n">24</td><td class="">/curso-de-licitacao/</td></tr><tr><td class="">licitações banco do brasil</td><td class="n">12º</td><td class="n">1.600</td><td class="n">18</td><td class="">/licitacoes-e-o-site-de-licitacoes-do-banco-do-brasil/</td></tr><tr><td class="">programa de integridade</td><td class="n">16º</td><td class="n">1.300</td><td class="n">21</td><td class="">/programa-de-integridade-conceito-e-aplicacao-em-licitacoes-e-empresas-privadas/</td></tr><tr><td class="">licitações web</td><td class="n">30º</td><td class="n">1.300</td><td class="n">59</td><td class="">/</td></tr><tr><td class="">portal de licitações</td><td class="n">36º</td><td class="n">1.000</td><td class="n">60</td><td class="">/</td></tr></tbody></table></div>
+<p class="cap">São 23 termos somando 309.900 buscas por mês. Dificuldade na escala de 0 a 100 do painel de acompanhamento.</p>
+</div></section>
+<section id="a4"><div class="wrap">
+<p class="eyebrow">Anexo A4 · Planilha completa</p>
+<h2>Termos do painel ainda fora das cem primeiras posições</h2>
+<p class="lead">Trinta e sete termos monitorados ficam fora de todas as faixas acompanhadas. A ausência é a evidência de que eles seguem além das cem primeiras colocações, e o conjunto soma 803.690 buscas por mês, quase todas concentradas em poucos termos de volume muito alto.</p>
+<div class="tw"><table><thead><tr><th>Termo</th><th class="n">Volume/mês</th><th class="n">Dific.</th><th class="n">Variação no trimestre</th></tr></thead><tbody><tr><td class="">sintegra</td><td class="n">550.000</td><td class="n">25</td><td class="n">-61</td></tr><tr><td class="">lei 14133</td><td class="n">165.000</td><td class="n">51</td><td class="n">—</td></tr><tr><td class="">tcu</td><td class="n">49.500</td><td class="n">79</td><td class="n">—</td></tr><tr><td class="">tribunal de contas</td><td class="n">8.100</td><td class="n">73</td><td class="n">—</td></tr><tr><td class="">compras governamentais</td><td class="n">6.600</td><td class="n">59</td><td class="n">—</td></tr><tr><td class="">caixa licitações</td><td class="n">4.400</td><td class="n">31</td><td class="n">—</td></tr><tr><td class="">licitações caixa</td><td class="n">4.400</td><td class="n">36</td><td class="n">—</td></tr><tr><td class="">licitações tce</td><td class="n">1.900</td><td class="n">35</td><td class="n">—</td></tr><tr><td class="">licitações bb</td><td class="n">1.900</td><td class="n">22</td><td class="n">-73</td></tr><tr><td class="">bbmnet licitações</td><td class="n">1.600</td><td class="n">30</td><td class="n">—</td></tr><tr><td class="">tce ce licitações</td><td class="n">1.600</td><td class="n">20</td><td class="n">—</td></tr><tr><td class="">dnit licitações</td><td class="n">1.300</td><td class="n">21</td><td class="n">—</td></tr><tr><td class="">sanepar licitações</td><td class="n">1.300</td><td class="n">16</td><td class="n">—</td></tr><tr><td class="">licitações ce</td><td class="n">880</td><td class="n">31</td><td class="n">—</td></tr><tr><td class="">comprasnet licitações</td><td class="n">880</td><td class="n">36</td><td class="n">—</td></tr><tr><td class="">copasa licitações</td><td class="n">720</td><td class="n">12</td><td class="n">—</td></tr><tr><td class="">mural de licitações pi</td><td class="n">720</td><td class="n">12</td><td class="n">—</td></tr><tr><td class="">licitação sesc</td><td class="n">480</td><td class="n">16</td><td class="n">—</td></tr><tr><td class="">correios licitações</td><td class="n">390</td><td class="n">34</td><td class="n">—</td></tr><tr><td class="">licitações correios</td><td class="n">320</td><td class="n">26</td><td class="n">—</td></tr><tr><td class="">tcm ce licitações</td><td class="n">320</td><td class="n">17</td><td class="n">—</td></tr><tr><td class="">compras governo federal</td><td class="n">260</td><td class="n">55</td><td class="n">—</td></tr><tr><td class="">sabesp licitações</td><td class="n">260</td><td class="n">19</td><td class="n">—</td></tr><tr><td class="">tcm licitações</td><td class="n">210</td><td class="n">10</td><td class="n">—</td></tr><tr><td class="">carta convite licitação</td><td class="n">170</td><td class="n">11</td><td class="n">—</td></tr><tr><td class="">prefeitura licitação</td><td class="n">140</td><td class="n">37</td><td class="n">—</td></tr><tr><td class="">curso nova lei de licitações</td><td class="n">90</td><td class="n">12</td><td class="n">—</td></tr><tr><td class="">licitação transporte escolar</td><td class="n">70</td><td class="n">7</td><td class="n">—</td></tr><tr><td class="">advogado de licitação</td><td class="n">50</td><td class="n">10</td><td class="n">—</td></tr><tr><td class="">licitações pe</td><td class="n">40</td><td class="n">23</td><td class="n">—</td></tr><tr><td class="">buscar edital comprasnet</td><td class="n">20</td><td class="n">22</td><td class="n">—</td></tr><tr><td class="">licitação topografia</td><td class="n">20</td><td class="n">13</td><td class="n">—</td></tr><tr><td class="">licitação engenharia</td><td class="n">20</td><td class="n">15</td><td class="n">—</td></tr><tr><td class="">licitação casa lotérica</td><td class="n">20</td><td class="n">30</td><td class="n">—</td></tr><tr><td class="">licitações paraná 2021</td><td class="n">10</td><td class="n">0</td><td class="n">—</td></tr><tr><td class="">advogado para licitante</td><td class="n">—</td><td class="n">7</td><td class="n">—</td></tr><tr><td class="">advogado para licitação</td><td class="n">—</td><td class="n">7</td><td class="n">—</td></tr></tbody></table></div>
+<p class="cap">Variação negativa indica termo que estava no painel em 27 de maio e saiu da faixa monitorada. Termos como <i>sintegra</i>, com 550 mil buscas mensais, são consulta navegacional de sistema de terceiro e entram aqui como referência de mercado, em vez de meta de posição.</p>
+</div></section>
+<footer><div class="wrap"><div>
+<strong>ConLicitação · Relatório de SEO, GEO e dados estruturados</strong>
+<p>Período de busca: 22 de maio a 21 de agosto de 2026, dados do Search Console. Cobertura de índice: 28 de maio a 20 de agosto de 2026. Painel de posições: leitura de 24 de agosto de 2026, série iniciada em 27 de maio. Auditoria de dados estruturados: HTML de produção de 24 de agosto de 2026, três páginas representativas.</p>
+<p>As amostras de consultas e de páginas do Search Console trazem mil linhas cada, limite da própria ferramenta. Elas cobrem 35,9% dos cliques e 33,4% das impressões do período; o restante é cauda anonimizada pelo Google e entra apenas nos totais.</p>
+<p>Estimativa de volume de busca e de dificuldade vem do painel de acompanhamento e é estimativa, em vez de medição. Toda projeção de clique marcada como aritmética no texto é conta sobre o volume atual, e nunca previsão de resultado.</p>
+</div></div></footer>
+</body></html>
