@@ -1,4 +1,12 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<!DOCTYPE html><html lang="pt-BR"><head><script>
+  const senhaCorreta = "ConLicitacao1000"; // Altere para a senha desejada
+  let tentativa = prompt("Digite a senha para acessar o relatório:");
+  
+  if (tentativa !== senhaCorreta) {
+    alert("Senha incorreta!");
+    window.location.href = "about:blank"; // Redireciona e impede visualização
+  }
+</script><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ConLicitação · SEO, GEO e dados estruturados · Agosto 2026</title>
 <meta name="description" content="Relatório de busca orgânica, presença em respostas generativas e arquitetura de dados estruturados do conlicitacao.com.br. Período de 22/05/2026 a 21/08/2026.">
